@@ -3,764 +3,418 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="Student life at Light High School Uganda — clubs, sports, boarding, pastoral care, and student council." />
-  <title>Student Life | Light High School Uganda</title>
+  <title>Student Life | Boarding, Sports &amp; Clubs | Light High School Seguku</title>
+  <meta name="description" content="Discover student life at Light High School Seguku: boarding and day school, SDA faith life, national champion football teams, clubs, ICT, music and creative arts." />
+  <meta name="theme-color" content="#0d3b26" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Light High School Seguku" />
+  <meta property="og:title" content="Student Life | Boarding, Sports &amp; Clubs | Light High School Seguku" />
+  <meta property="og:description" content="Discover student life at Light High School Seguku: boarding and day school, SDA faith life, national champion football teams, clubs, ICT, music and creative arts." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Student Life | Boarding, Sports &amp; Clubs | Light High School Seguku" />
+  <meta name="twitter:description" content="Discover student life at Light High School Seguku: boarding and day school, SDA faith life, national champion football teams, clubs, ICT, music and creative arts." />
 
   <link rel="icon" type="image/jpeg" href="images/logo.jpeg" />
+  <link rel="apple-touch-icon" href="images/logo.jpeg" />
+
+  <!-- Fonts & Vendors -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
   <link href="css/style.css" rel="stylesheet" />
-  <style>
-    /* ---- Student Life specific styles ---- */
-    .club-card {
-      border-radius: 14px; overflow: hidden; background: #fff;
-      box-shadow: 0 2px 16px rgba(0,0,0,.06); transition: transform .25s, box-shadow .25s;
-      height: 100%;
-    }
-    .club-card:hover { transform: translateY(-5px); box-shadow: 0 10px 32px rgba(0,0,0,.12); }
-    .club-card-header {
-      padding: 2rem 1.5rem; text-align: center;
-    }
-    .club-icon {
-      width: 64px; height: 64px; border-radius: 16px; display: flex; align-items: center;
-      justify-content: center; font-size: 1.6rem; margin: 0 auto 1rem;
-    }
-    .club-card-body { padding: 0 1.5rem 1.5rem; }
-    .club-card-body h5 { font-family: var(--ff-heading); font-weight: 700; font-size: 1rem; margin-bottom: .4rem; }
-    .club-card-body p { font-size: .87rem; color: #666; margin-bottom: .75rem; }
-    .club-members { font-size: .78rem; color: #888; display: flex; align-items: center; gap: .4rem; }
-
-    /* Sports grid */
-    .sport-item {
-      display: flex; align-items: center; gap: 1rem; padding: 1rem;
-      background: #fff; border-radius: 10px; box-shadow: 0 2px 10px rgba(0,0,0,.05);
-      transition: transform .2s;
-    }
-    .sport-item:hover { transform: translateX(4px); }
-    .sport-icon {
-      width: 48px; height: 48px; background: var(--clr-primary-lt); border-radius: 10px;
-      display: flex; align-items: center; justify-content: center;
-      font-size: 1.3rem; flex-shrink: 0;
-    }
-    .sport-info h6 { font-weight: 700; margin-bottom: .1rem; font-size: .92rem; }
-    .sport-info p { font-size: .78rem; color: #888; margin: 0; }
-    .sport-badge {
-      margin-left: auto; font-size: .7rem; padding: .2rem .6rem; border-radius: 12px;
-      font-weight: 700; white-space: nowrap;
-    }
-
-    /* House colours */
-    .house-card {
-      border-radius: 12px; overflow: hidden; text-align: center; padding: 2rem 1rem;
-      color: #fff; transition: transform .25s;
-    }
-    .house-card:hover { transform: scale(1.04); }
-    .house-card h4 { font-family: var(--ff-heading); font-weight: 800; margin-bottom: .3rem; }
-    .house-card p { font-size: .88rem; opacity: .85; margin: 0; }
-
-    /* Boarding timeline */
-    .schedule-table { font-size: .9rem; }
-    .schedule-table th { background: var(--clr-primary); color: #fff; }
-    .schedule-table tr:nth-child(even) { background: var(--clr-primary-lt); }
-    .schedule-table .highlight { font-weight: 700; color: var(--clr-primary-dk); }
-
-    /* Student council card */
-    .council-card {
-      background: #fff; border-radius: 12px; box-shadow: 0 2px 16px rgba(0,0,0,.07);
-      padding: 1.5rem; text-align: center; transition: transform .25s;
-    }
-    .council-card:hover { transform: translateY(-4px); }
-    .council-img {
-      width: 80px; height: 80px; border-radius: 50%; object-fit: cover;
-      border: 3px solid var(--clr-primary); margin: 0 auto 1rem;
-    }
-    .council-card h6 { font-weight: 700; margin-bottom: .2rem; font-size: .95rem; }
-    .council-card span { font-size: .8rem; color: var(--clr-primary); font-weight: 600; }
-    .council-card p { font-size: .82rem; color: #777; margin-top: .5rem; margin-bottom: 0; }
-
-    /* Welfare highlight strip */
-    .welfare-strip {
-      background: var(--clr-dark); border-radius: 14px; overflow: hidden;
-    }
-    .welfare-item { padding: 1.5rem; border-right: 1px solid rgba(255,255,255,.1); }
-    .welfare-item:last-child { border-right: none; }
-    .welfare-item i { font-size: 1.8rem; color: var(--clr-gold); margin-bottom: .75rem; display: block; }
-    .welfare-item h6 { color: #fff; font-weight: 700; margin-bottom: .3rem; }
-    .welfare-item p { color: rgba(255,255,255,.6); font-size: .83rem; margin: 0; }
-  </style>
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <div id="preloader">
-    <div class="preloader-logo">
-      <div class="preloader-spinner"></div>
-      <p class="fw-semibold text-primary-custom mb-0">Light High School</p>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-inner">
+        <div class="topbar-group">
+          <span class="topbar-item topbar-location"><i class="fa-solid fa-location-dot"></i> Seguku Hill, off Entebbe Road, Wakiso</span>
+          <span class="topbar-item topbar-email"><i class="fa-solid fa-envelope"></i> <a href="mailto:lighthighschoolseguku@gmail.com">lighthighschoolseguku@gmail.com</a></span>
+        </div>
+        <div class="topbar-group">
+          <a class="topbar-item" href="tel:+256705199900"><i class="fa-solid fa-phone"></i> +256 705 199 900</a>
+          <span class="topbar-item d-none d-sm-inline-flex"><i class="fa-solid fa-phone"></i> <a href="tel:+256783304150">+256 783 304 150</a></span>
+          <span class="topbar-socials">
+            <a href="https://www.facebook.com/Lighthighschseguku/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/lighthighschoolseguku/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@lighthighschoolseguku" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://www.youtube.com/@lighthighschoolseguku8284" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </span>
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- NAVBAR -->
-  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top navbar-solid">
+  <!-- Main navigation -->
+  <nav class="navbar navbar-expand-lg" id="mainNav" aria-label="Main navigation">
     <div class="container">
       <a class="navbar-brand" href="index.html">
-        <img src="images/logo.jpeg" alt="Light High School Seguku" class="nav-logo" />
-        <span class="brand-name">Light High School<span class="brand-sub">Seguku</span></span>
+        <img src="images/logo.jpeg" alt="Light High School Seguku crest" class="nav-logo" width="50" height="50" />
+        <span>
+          <span class="brand-name">Light High School</span>
+          <span class="brand-sub">Seguku &middot; Creativity is the Way Forward</span>
+        </span>
       </a>
-      <button class="navbar-toggler border-0 p-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <i class="fa-solid fa-bars"></i>
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="about.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Academics</a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="about.html"><i class="fa-solid fa-school me-2 text-primary-custom"></i>Our School</a></li>
-              <li><a class="dropdown-item" href="about.html"><i class="fa-solid fa-bullseye me-2 text-primary-custom"></i>Mission &amp; Vision</a></li>
-              <li><a class="dropdown-item" href="about.html"><i class="fa-solid fa-users me-2 text-primary-custom"></i>Leadership</a></li>
-              <li><a class="dropdown-item" href="about.html"><i class="fa-solid fa-building me-2 text-primary-custom"></i>Facilities</a></li>
+              <li><a class="dropdown-item" href="academics.html"><i class="fa-solid fa-book-open"></i> Academics Overview</a></li>
+              <li><a class="dropdown-item" href="academics.html#olevel"><i class="fa-solid fa-graduation-cap"></i> O-Level (UCE)</a></li>
+              <li><a class="dropdown-item" href="academics.html#alevel"><i class="fa-solid fa-flask"></i> A-Level (UACE)</a></li>
+              <li><a class="dropdown-item" href="academics.html#results"><i class="fa-solid fa-chart-simple"></i> Academic Results</a></li>
             </ul>
           </li>
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="academics.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Academics</a>
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Student Life</a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="academics.html"><i class="fa-solid fa-book-open me-2 text-primary-custom"></i>Overview</a></li>
-              <li><a class="dropdown-item" href="academics.html"><i class="fa-solid fa-graduation-cap me-2 text-primary-custom"></i>O-Level (UCE)</a></li>
-              <li><a class="dropdown-item" href="academics.html"><i class="fa-solid fa-graduation-cap me-2 text-primary-custom"></i>A-Level (UACE)</a></li>
-              <li><a class="dropdown-item" href="academics.html"><i class="fa-solid fa-flask me-2 text-primary-custom"></i>Departments</a></li>
+              <li><a class="dropdown-item" href="student-life.html"><i class="fa-solid fa-users"></i> Life at LHSS</a></li>
+              <li><a class="dropdown-item" href="student-life.html#boarding"><i class="fa-solid fa-bed"></i> Boarding &amp; Day</a></li>
+              <li><a class="dropdown-item" href="student-life.html#sports"><i class="fa-solid fa-futbol"></i> Sports &amp; Games</a></li>
+              <li><a class="dropdown-item" href="student-life.html#clubs"><i class="fa-solid fa-palette"></i> Clubs &amp; Faith</a></li>
             </ul>
           </li>
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">School Life</a>
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Admissions</a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="news.html"><i class="fa-solid fa-newspaper me-2 text-primary-custom"></i>News &amp; Events</a></li>
-              <li><a class="dropdown-item" href="gallery.html"><i class="fa-solid fa-images me-2 text-primary-custom"></i>Gallery</a></li>
-              <li><a class="dropdown-item" href="student-life.html"><i class="fa-solid fa-heart me-2 text-primary-custom"></i>Student Life</a></li>
+              <li><a class="dropdown-item" href="admissions.html"><i class="fa-solid fa-clipboard-list"></i> How to Join</a></li>
+              <li><a class="dropdown-item" href="admissions.html#fees"><i class="fa-solid fa-coins"></i> School Fees</a></li>
+              <li><a class="dropdown-item" href="admissions.html#faq"><i class="fa-solid fa-circle-question"></i> Admissions FAQs</a></li>
+              <li><a class="dropdown-item" href="admissions.html#apply"><i class="fa-solid fa-pen-to-square"></i> Apply Online</a></li>
             </ul>
           </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="admissions.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Admissions</a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="admissions.html"><i class="fa-solid fa-file-alt me-2 text-primary-custom"></i>How to Apply</a></li>
-              <li><a class="dropdown-item" href="admissions.html"><i class="fa-solid fa-list-check me-2 text-primary-custom"></i>Requirements</a></li>
-              <li><a class="dropdown-item" href="admissions.html"><i class="fa-solid fa-money-bill me-2 text-primary-custom"></i>Fees Structure</a></li>
-              <li><hr class="dropdown-divider" /></li>
-              <li><a class="dropdown-item" href="contact.html"><i class="fa-solid fa-envelope me-2 text-primary-custom"></i>Contact Us</a></li>
-            </ul>
-          </li>
-          <li class="nav-item ms-lg-2">
-            <a class="nav-link nav-btn" href="admissions.html">Apply Now</a>
-          </li>
+          <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2"><a class="nav-link nav-btn" href="admissions.html#apply"><i class="fa-solid fa-pen-to-square"></i> Apply Now</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <!-- PAGE HERO -->
+  <main id="main-content">
+    
   <section class="page-hero">
     <div class="container">
-      <h1 data-aos="fade-up">Student Life</h1>
-      <nav aria-label="breadcrumb" data-aos="fade-up" data-aos-delay="100">
-        <ol class="breadcrumb justify-content-center mb-0">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item active">Student Life</li>
-        </ol>
-      </nav>
+      <ol class="breadcrumb-custom"><li><a href="index.html">Home</a></li><li class="sep"><i class="fa-solid fa-chevron-right"></i></li><li class="current" aria-current="page">Student Life</li></ol>
+      <h1>Student Life at Light High School Seguku</h1>
+      <p>Learning, faith, sport and friendship beyond the classroom.</p>
     </div>
   </section>
 
-  <!-- ===================== INTRO ===================== -->
-  <section class="section-pad bg-white">
-    <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6" data-aos="fade-right">
-          <span class="section-label">Life at Light HS</span>
-          <h2 class="section-title">More Than Just <span>Classrooms</span></h2>
-          <div class="divider"></div>
-          <p class="text-secondary">
-            At Light High School we believe that true education goes far beyond textbooks.
-            Our vibrant school community provides every student with opportunities to discover
-            their passions, build character, develop leadership skills, and forge lasting friendships
-            in a safe and nurturing environment.
-          </p>
-          <p class="text-secondary">
-            From award-winning drama groups and competitive sports teams to community service
-            initiatives and a strong student council — life at Light HS is full, purposeful, and fun.
-          </p>
-          <div class="row g-3 mt-2">
-            <div class="col-6">
-              <div class="d-flex align-items-center gap-2">
-                <i class="fa-solid fa-circle-check text-primary-custom fs-5"></i>
-                <span class="fw-semibold" style="font-size:.9rem;">30+ Active Clubs</span>
-              </div>
-            </div>
-            <div class="col-6">
-              <div class="d-flex align-items-center gap-2">
-                <i class="fa-solid fa-circle-check text-primary-custom fs-5"></i>
-                <span class="fw-semibold" style="font-size:.9rem;">10 Sports Disciplines</span>
-              </div>
-            </div>
-            <div class="col-6">
-              <div class="d-flex align-items-center gap-2">
-                <i class="fa-solid fa-circle-check text-primary-custom fs-5"></i>
-                <span class="fw-semibold" style="font-size:.9rem;">4 School Houses</span>
-              </div>
-            </div>
-            <div class="col-6">
-              <div class="d-flex align-items-center gap-2">
-                <i class="fa-solid fa-circle-check text-primary-custom fs-5"></i>
-                <span class="fw-semibold" style="font-size:.9rem;">24/7 Pastoral Care</span>
-              </div>
+
+    <!-- Overview -->
+    <section class="section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="image-frame">
+              <img src="images/gallery/school-03.jpg" alt="Students and staff at an outdoor gathering at Light High School Seguku" width="1600" height="1200" loading="lazy" />
+              <div class="image-frame-badge"><i class="fa-solid fa-camera"></i> From the school archive</div>
             </div>
           </div>
-        </div>
-        <div class="col-lg-6" data-aos="fade-left">
-          <div style="border-radius:16px; overflow:hidden;">
-            <img src="https://picsum.photos/seed/stlife-intro/800/550" alt="Students at Light High School" class="img-fluid" loading="lazy" style="width:100%; height:400px; object-fit:cover;" />
+          <div class="col-lg-6" data-aos="fade-left">
+            <span class="eyebrow">Life at LHSS</span>
+            <h2 class="section-title">A community where every learner <span>belongs and grows</span></h2>
+            <p class="text-muted-custom">School life at Light High School Seguku extends well beyond lessons. As an SDA-affiliated school, we care about the whole student: their faith, character, friendships, talents, health and academic progress.</p>
+            <p class="text-muted-custom">Whether a student is a day scholar or a boarder, they become part of a supportive community on Seguku Hill where teachers know their learners by name and encourage them to try new things.</p>
+            <ul class="list-check mb-0">
+              <li>Daily worship, prayer and pastoral care in an SDA community</li>
+              <li>Competitive football, netball, volleyball and athletics</li>
+              <li>Clubs &mdash; including a student-led ICT Club &mdash; music, drama and creative arts</li>
+              <li>Leadership, service and the Samson Mukalazi Child Education initiative</li>
+            </ul>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===================== CLUBS & SOCIETIES ===================== -->
-  <section class="section-pad bg-light-custom">
-    <div class="container">
-      <div class="text-center mb-5" data-aos="fade-up">
-        <span class="section-label">Co-Curricular</span>
-        <h2 class="section-title">Clubs &amp; <span>Societies</span></h2>
-        <div class="divider divider-center"></div>
-        <p class="section-subtitle mx-auto">
-          We offer over 30 clubs across arts, STEM, leadership, culture, and service.
-          Every student is encouraged to join at least one.
-        </p>
+    <!-- Boarding & Day -->
+    <section class="section bg-cream" id="boarding">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="eyebrow">Boarding &amp; Day</span>
+          <h2 class="section-title">Two ways to be part of <span>the Light High family</span></h2>
+          <p class="section-subtitle mx-auto">Families can choose day or boarding placement depending on their needs and location.</p>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up">
+            <div class="feature-card">
+              <div class="icon-badge"><i class="fa-solid fa-bed"></i></div>
+              <h3>Boarding Life</h3>
+              <p>Boarders live on campus in a structured, supervised environment with meals, study time and pastoral care. Boarding is available across the school, with a full uniform set that includes the Sabbath uniform for boarders.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="feature-card">
+              <div class="icon-badge gold"><i class="fa-solid fa-house-chimney"></i></div>
+              <h3>Day School</h3>
+              <p>Day students attend lessons and co-curricular activities from home each day, staying fully involved in school life, clubs, sports and worship. Our Seguku Hill campus is conveniently located off Entebbe Road.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="feature-card">
+              <div class="icon-badge"><i class="fa-solid fa-utensils"></i></div>
+              <h3>Care &amp; Wellbeing</h3>
+              <p>Class teachers, wardens and school leaders work together to ensure learners are safe, settled and supported. Parents and guardians are kept informed about progress and school activities.</p>
+            </div>
+          </div>
+        </div>
+        <div class="row g-4 mt-4 align-items-center">
+          <div class="col-lg-7" data-aos="fade-up">
+            <div class="info-panel">
+              <h3>Uniform &amp; daily life</h3>
+              <p class="text-muted-custom">The school uniform is fully labelled and supplied when joining. The set includes:</p>
+              <ul class="list-check mb-0">
+                <li>Pair of school uniform and sweater</li>
+                <li>Sports-wear</li>
+                <li>House T-shirt / white T-shirt</li>
+                <li>Sabbath uniform for boarders</li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-5" data-aos="fade-up" data-aos-delay="100">
+            <div class="note-box">
+              <i class="fa-solid fa-circle-info"></i> Curious about boarding or day fees? See the <a href="admissions.html#fees">fees structure</a> or call the Accounts office on <a href="tel:+256200940601">0200 940 601</a>.
+            </div>
+            <div class="image-frame mt-3">
+              <img src="images/gallery/school-06.jpg" alt="Students at a school celebration on the paved grounds at Light High School Seguku" width="1600" height="1200" loading="lazy" />
+              <div class="image-frame-badge"><i class="fa-solid fa-camera"></i> School celebration (archive)</div>
+            </div>
+          </div>
+        </div>
       </div>
-      <div class="row g-4">
+    </section>
 
-        <div class="col-md-6 col-lg-4" data-aos="fade-up">
-          <div class="club-card">
-            <div class="club-card-header">
-              <div class="club-icon" style="background:#e8f5ee; color:var(--clr-primary);">
-                <i class="fa-solid fa-masks-theater"></i>
+    <!-- Sports -->
+    <section class="section" id="sports">
+      <div class="container">
+        <div class="row align-items-end mb-5">
+          <div class="col-lg-8" data-aos="fade-up">
+            <span class="eyebrow">Sports &amp; Games</span>
+            <h2 class="section-title">A proud <span>football tradition</span></h2>
+            <p class="section-subtitle">Sport is a big part of life at Light High School Seguku. Our teams have made a mark in school competitions at zonal, national and SDA schools levels, and students also take part in netball, volleyball, athletics, Bible quizzes and music.</p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="result-card h-100">
+              <div class="result-head">
+                <h3><i class="fa-solid fa-trophy text-gold me-2"></i>National SDA Schools Football Champions</h3>
+                <span class="news-tag gold">2023/24</span>
               </div>
-            </div>
-            <div class="club-card-body">
-              <h5>Drama &amp; Performing Arts</h5>
-              <p>Award-winning drama club producing annual school plays, talent shows, and competing at district and national festivals. Gold award holders 2026.</p>
-              <div class="club-members"><i class="fa-solid fa-users"></i> 65 members &nbsp;|&nbsp; <i class="fa-solid fa-calendar"></i> Meets Tues &amp; Fri</div>
+              <p class="text-muted-custom">Our boys&rsquo; team travelled to Bugema University and returned as national champions, finishing the tournament unbeaten. In the final, Light High School Seguku defeated Kampala Adventist Secondary School 2&ndash;0.</p>
+              <ul class="list-check">
+                <li>Coach: David Kigozi</li>
+                <li>Best Goalkeeper: Peter Nsubuga</li>
+                <li>Best Midfielder: Joshua Ssenkumba</li>
+                <li>Top Scorer: Brian Ssenyonjo</li>
+                <li>Awarded &ldquo;Best Conducted Team&rdquo;</li>
+              </ul>
             </div>
           </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
-          <div class="club-card">
-            <div class="club-card-header">
-              <div class="club-icon" style="background:#fdf4dc; color:var(--clr-gold);">
-                <i class="fa-solid fa-flask"></i>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="result-card h-100">
+              <div class="result-head">
+                <h3><i class="fa-solid fa-medal text-gold me-2"></i>USSSA Kitende Zone Double</h3>
+                <span class="news-tag">2025</span>
               </div>
-            </div>
-            <div class="club-card-body">
-              <h5>Science &amp; Innovation Club</h5>
-              <p>Students design and build projects in robotics, renewable energy, biology, and chemistry. Winners at the National Science Fair 2026.</p>
-              <div class="club-members"><i class="fa-solid fa-users"></i> 48 members &nbsp;|&nbsp; <i class="fa-solid fa-calendar"></i> Meets Wed &amp; Sat</div>
+              <p class="text-muted-custom">Both our boys&rsquo; and girls&rsquo; football teams won their Kitende Zone finals in 2025:</p>
+              <ul class="list-check">
+                <li><strong>Boys:</strong> defeated St Mary&rsquo;s Kitende 5&ndash;4 on penalties after a 1&ndash;1 draw, with Kizza Ikoona scoring for Light High School.</li>
+                <li><strong>Girls:</strong> beat Kings Way 2&ndash;0, with Viola Namugabi on the scoresheet.</li>
+              </ul>
+              <p class="result-note">The USSSA games bring schools together across football, netball, volleyball, athletics, Bible quizzes and music.</p>
             </div>
           </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
-          <div class="club-card">
-            <div class="club-card-header">
-              <div class="club-icon" style="background:#e8f0fe; color:#3c5dc9;">
-                <i class="fa-solid fa-microphone-lines"></i>
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="result-card h-100">
+              <div class="result-head">
+                <h3><i class="fa-solid fa-star text-gold me-2"></i>U20 Girls Champions &amp; Boys Runners-Up</h3>
+                <span class="news-tag">2026</span>
               </div>
-            </div>
-            <div class="club-card-body">
-              <h5>Debate Society</h5>
-              <p>Developing critical thinking and public speaking through weekly debates, inter-school competitions, and the annual Model Parliament.</p>
-              <div class="club-members"><i class="fa-solid fa-users"></i> 40 members &nbsp;|&nbsp; <i class="fa-solid fa-calendar"></i> Meets Mon &amp; Thu</div>
+              <p class="text-muted-custom">Our U20 girls were crowned USSSA Kitende Zone champions in 2026, while the boys finished as runners-up after a penalty shoot-out against St Mary&rsquo;s Kitende (5&ndash;4). Reaching the final marked a <strong>fourth consecutive Kitende Zone final</strong> for the boys&rsquo; team.</p>
+              <p class="text-muted-custom mb-0">At the Wakiso Zone games, the girls&rsquo; football team earned bronze after beating Boston High School Mpala 1&ndash;0.</p>
             </div>
           </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4" data-aos="fade-up">
-          <div class="club-card">
-            <div class="club-card-header">
-              <div class="club-icon" style="background:#fce8e8; color:#c0392b;">
-                <i class="fa-solid fa-music"></i>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="result-card h-100">
+              <div class="result-head">
+                <h3><i class="fa-solid fa-futbol text-gold me-2"></i>Pathways &amp; Partnerships</h3>
+                <span class="news-tag">Talent</span>
               </div>
+              <p class="text-muted-custom">We work with <strong>Ebenezer Soccer Academy</strong>, based in Seguku on Katale Road, to support young footballers in developing their talent alongside their studies.</p>
+              <p class="text-muted-custom mb-0">In 2025, Senior 3 student <strong>Gilbert Mazige</strong> was featured by NEC FC, a proud moment for our school and its football programme.</p>
             </div>
-            <div class="club-card-body">
-              <h5>Music &amp; Choir</h5>
-              <p>School choir and band performing at events, worship services, and competitions. Instruments include piano, guitar, drums, and traditional Ugandan instruments.</p>
-              <div class="club-members"><i class="fa-solid fa-users"></i> 55 members &nbsp;|&nbsp; <i class="fa-solid fa-calendar"></i> Meets Tues &amp; Thu</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="80">
-          <div class="club-card">
-            <div class="club-card-header">
-              <div class="club-icon" style="background:#e8f5ee; color:var(--clr-primary);">
-                <i class="fa-solid fa-earth-africa"></i>
-              </div>
-            </div>
-            <div class="club-card-body">
-              <h5>Environmental Club</h5>
-              <p>Championing sustainability through tree planting, waste management campaigns, and partnerships with the National Environment Management Authority.</p>
-              <div class="club-members"><i class="fa-solid fa-users"></i> 70 members &nbsp;|&nbsp; <i class="fa-solid fa-calendar"></i> Meets Fri</div>
-            </div>
-          </div>
-        </div>
-
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="160">
-          <div class="club-card">
-            <div class="club-card-header">
-              <div class="club-icon" style="background:#f3e8fe; color:#7c3aed;">
-                <i class="fa-solid fa-computer"></i>
-              </div>
-            </div>
-            <div class="club-card-body">
-              <h5>ICT &amp; Coding Club</h5>
-              <p>Teaching web design, app development, and digital literacy. Students build real websites and apps presented at the annual tech showcase.</p>
-              <div class="club-members"><i class="fa-solid fa-users"></i> 52 members &nbsp;|&nbsp; <i class="fa-solid fa-calendar"></i> Meets Wed &amp; Sat</div>
-            </div>
-          </div>
-        </div>
-
-      </div><!-- /row -->
-
-      <div class="text-center mt-4" data-aos="fade-up">
-        <p class="text-secondary">Plus 24 more clubs including Young Farmers, Red Cross, Business Club, Chess Club, Photography Club, and more.</p>
-        <a href="contact.html" class="btn btn-outline-primary px-4 py-2 rounded-pill fw-semibold">
-          <i class="fa-solid fa-plus me-2"></i>Ask About Joining a Club
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== SPORTS ===================== -->
-  <section class="section-pad bg-white">
-    <div class="container">
-      <div class="text-center mb-5" data-aos="fade-up">
-        <span class="section-label">Athletics &amp; Recreation</span>
-        <h2 class="section-title">Sports at <span>Light HS</span></h2>
-        <div class="divider divider-center"></div>
-        <p class="section-subtitle mx-auto">We compete at district, regional, and national level across multiple disciplines.</p>
-      </div>
-      <div class="row g-3">
-        <div class="col-md-6 col-lg-4" data-aos="fade-up">
-          <div class="sport-item">
-            <div class="sport-icon"><i class="fa-solid fa-futbol" style="color:var(--clr-primary);"></i></div>
-            <div class="sport-info">
-              <h6>Football (Boys &amp; Girls)</h6>
-              <p>District champions 2024 &amp; 2025</p>
-            </div>
-            <span class="sport-badge" style="background:var(--clr-primary-lt); color:var(--clr-primary-dk);">District Level</span>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="60">
-          <div class="sport-item">
-            <div class="sport-icon"><i class="fa-solid fa-basketball" style="color:#e67e22;"></i></div>
-            <div class="sport-info">
-              <h6>Basketball</h6>
-              <p>Active team, regional competition</p>
-            </div>
-            <span class="sport-badge" style="background:#fde9d9; color:#c0392b;">Regional</span>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120">
-          <div class="sport-item">
-            <div class="sport-icon"><i class="fa-solid fa-volleyball" style="color:#f39c12;"></i></div>
-            <div class="sport-info">
-              <h6>Volleyball</h6>
-              <p>Girls team — runners-up 2025</p>
-            </div>
-            <span class="sport-badge" style="background:#fdf4dc; color:#b7791f;">Regional</span>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up">
-          <div class="sport-item">
-            <div class="sport-icon"><i class="fa-solid fa-person-running" style="color:var(--clr-primary);"></i></div>
-            <div class="sport-info">
-              <h6>Athletics &amp; Track</h6>
-              <p>5 national qualifiers in 2025</p>
-            </div>
-            <span class="sport-badge" style="background:#e8f5ee; color:var(--clr-primary-dk);">National</span>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="60">
-          <div class="sport-item">
-            <div class="sport-icon"><i class="fa-solid fa-table-tennis-paddle-ball" style="color:#3498db;"></i></div>
-            <div class="sport-info">
-              <h6>Table Tennis</h6>
-              <p>Mixed doubles team, active competitor</p>
-            </div>
-            <span class="sport-badge" style="background:#e8f0fe; color:#2c5cc5;">District Level</span>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120">
-          <div class="sport-item">
-            <div class="sport-icon"><i class="fa-solid fa-chess" style="color:#6c757d;"></i></div>
-            <div class="sport-info">
-              <h6>Chess</h6>
-              <p>National scholastic chess finalists</p>
-            </div>
-            <span class="sport-badge" style="background:#f8f9fa; color:#495057;">National</span>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up">
-          <div class="sport-item">
-            <div class="sport-icon"><i class="fa-solid fa-hand-fist" style="color:#c0392b;"></i></div>
-            <div class="sport-info">
-              <h6>Taekwondo</h6>
-              <p>Mixed team, regional medalists</p>
-            </div>
-            <span class="sport-badge" style="background:#fce8e8; color:#c0392b;">Regional</span>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="60">
-          <div class="sport-item">
-            <div class="sport-icon"><i class="fa-solid fa-water" style="color:#2980b9;"></i></div>
-            <div class="sport-info">
-              <h6>Swimming</h6>
-              <p>Partnered with local aquatic centre</p>
-            </div>
-            <span class="sport-badge" style="background:#d6eaf8; color:#1a5276;">District Level</span>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120">
-          <div class="sport-item">
-            <div class="sport-icon"><i class="fa-solid fa-cricket-bat-ball" style="color:#27ae60;"></i></div>
-            <div class="sport-info">
-              <h6>Netball</h6>
-              <p>Girls team — district silver 2025</p>
-            </div>
-            <span class="sport-badge" style="background:#e8f5ee; color:var(--clr-primary-dk);">District Level</span>
           </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===================== SCHOOL HOUSES ===================== -->
-  <section class="section-pad bg-light-custom">
-    <div class="container">
-      <div class="text-center mb-5" data-aos="fade-up">
-        <span class="section-label">House System</span>
-        <h2 class="section-title">The Four <span>Houses</span></h2>
-        <div class="divider divider-center"></div>
-        <p class="section-subtitle mx-auto">
-          Every student belongs to one of four houses, fostering team spirit, friendly rivalry, and a sense of belonging throughout their school life.
-        </p>
-      </div>
-      <div class="row g-4">
-        <div class="col-6 col-lg-3" data-aos="fade-up">
-          <div class="house-card" style="background:linear-gradient(135deg, #c0392b, #e74c3c);">
-            <i class="fa-solid fa-fire fa-2x mb-3"></i>
-            <h4>Nile House</h4>
-            <p>Strength &amp; Resilience</p>
-            <div class="mt-2" style="font-size:.75rem; opacity:.7;">Colour: Red</div>
-          </div>
+    <!-- Clubs & faith -->
+    <section class="section bg-green-deep" id="clubs">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="eyebrow eyebrow-light">Clubs, Creativity &amp; Faith</span>
+          <h2 class="section-title section-title-light">Room to discover <span>your talents</span></h2>
+          <p class="section-subtitle section-subtitle-light mx-auto">Co-curricular life gives students the chance to lead, serve, perform and explore new interests.</p>
         </div>
-        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
-          <div class="house-card" style="background:linear-gradient(135deg, #1b6b45, #27ae60);">
-            <i class="fa-solid fa-leaf fa-2x mb-3"></i>
-            <h4>Kampala House</h4>
-            <p>Wisdom &amp; Growth</p>
-            <div class="mt-2" style="font-size:.75rem; opacity:.7;">Colour: Green</div>
-          </div>
-        </div>
-        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
-          <div class="house-card" style="background:linear-gradient(135deg, #2471a3, #2980b9);">
-            <i class="fa-solid fa-shield fa-2x mb-3"></i>
-            <h4>Victoria House</h4>
-            <p>Honour &amp; Integrity</p>
-            <div class="mt-2" style="font-size:.75rem; opacity:.7;">Colour: Blue</div>
-          </div>
-        </div>
-        <div class="col-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
-          <div class="house-card" style="background:linear-gradient(135deg, #b7791f, #d4a017);">
-            <i class="fa-solid fa-star fa-2x mb-3"></i>
-            <h4>Rwenzori House</h4>
-            <p>Excellence &amp; Ambition</p>
-            <div class="mt-2" style="font-size:.75rem; opacity:.7;">Colour: Gold</div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== BOARDING LIFE ===================== -->
-  <section class="section-pad bg-white">
-    <div class="container">
-      <div class="text-center mb-5" data-aos="fade-up">
-        <span class="section-label">Residential Life</span>
-        <h2 class="section-title">Boarding at <span>Light HS</span></h2>
-        <div class="divider divider-center"></div>
-      </div>
-      <div class="row g-5 align-items-center">
-        <div class="col-lg-6" data-aos="fade-right">
-          <img src="https://picsum.photos/seed/boarding/800/500" alt="Boarding house" class="img-fluid rounded-3 shadow" style="height:380px; object-fit:cover; width:100%;" loading="lazy" />
-        </div>
-        <div class="col-lg-6" data-aos="fade-left">
-          <h4 class="fw-bold mb-3" style="font-family:var(--ff-heading);">A Safe, Structured Home Away from Home</h4>
-          <p class="text-secondary mb-4">
-            Our boarding programme accommodates <strong>600+ students</strong> in separate, supervised
-            boys' and girls' dormitories. Each house has a resident house parent and a nursing staff member on call.
-          </p>
-
-          <h6 class="fw-bold mb-3">Daily Schedule (Boarding)</h6>
-          <table class="table table-sm schedule-table rounded-3 overflow-hidden">
-            <thead><tr><th>Time</th><th>Activity</th></tr></thead>
-            <tbody>
-              <tr><td>5:30 AM</td><td>Wake-up &amp; Morning Devotion</td></tr>
-              <tr><td>6:00 AM</td><td>Morning Exercise / Prep</td></tr>
-              <tr><td>7:00 AM</td><td class="highlight">Breakfast</td></tr>
-              <tr><td>7:45 AM</td><td>Morning Assembly</td></tr>
-              <tr><td>8:00 AM – 4:30 PM</td><td class="highlight">Classes &amp; Games</td></tr>
-              <tr><td>5:00 PM</td><td>Sports &amp; Clubs</td></tr>
-              <tr><td>7:00 PM</td><td class="highlight">Dinner</td></tr>
-              <tr><td>7:45 – 10:00 PM</td><td class="highlight">Evening Study / Prep</td></tr>
-              <tr><td>10:00 PM</td><td>Lights Out</td></tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
-
-      <!-- Welfare strip -->
-      <div class="welfare-strip mt-5" data-aos="fade-up">
-        <div class="row g-0">
-          <div class="col-md-3 welfare-item text-center">
-            <i class="fa-solid fa-stethoscope"></i>
-            <h6>Medical Centre</h6>
-            <p>On-site nurse and sick bay, with referral to nearby hospital when needed.</p>
-          </div>
-          <div class="col-md-3 welfare-item text-center">
-            <i class="fa-solid fa-utensils"></i>
-            <h6>Nutrition &amp; Meals</h6>
-            <p>3 balanced meals per day, prepared in a modern kitchen with a resident cook.</p>
-          </div>
-          <div class="col-md-3 welfare-item text-center">
-            <i class="fa-solid fa-shield-halved"></i>
-            <h6>24/7 Security</h6>
-            <p>Perimeter wall, security guards, and CCTV throughout the campus.</p>
-          </div>
-          <div class="col-md-3 welfare-item text-center">
-            <i class="fa-solid fa-heart-pulse"></i>
-            <h6>Counselling</h6>
-            <p>Trained counsellor available Mon–Fri for academic and personal support.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== STUDENT COUNCIL ===================== -->
-  <section class="section-pad bg-light-custom">
-    <div class="container">
-      <div class="text-center mb-5" data-aos="fade-up">
-        <span class="section-label">Leadership</span>
-        <h2 class="section-title">Student <span>Council 2026</span></h2>
-        <div class="divider divider-center"></div>
-        <p class="section-subtitle mx-auto">
-          Our student council gives learners a voice in shaping school policy, planning events,
-          and serving as role models for the whole student body.
-        </p>
-      </div>
-      <div class="row g-4 justify-content-center">
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up">
-          <div class="council-card">
-            <img src="https://i.pravatar.cc/150?img=11" alt="Head Prefect" class="council-img" />
-            <h6>Brian Ochieng</h6>
-            <span>Head Prefect</span>
-            <p>S.6 Science — Nile House</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="80">
-          <div class="council-card">
-            <img src="https://i.pravatar.cc/150?img=25" alt="Head Girl" class="council-img" />
-            <h6>Aisha Namutebi</h6>
-            <span>Head Girl</span>
-            <p>S.6 Arts — Victoria House</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="160">
-          <div class="council-card">
-            <img src="https://i.pravatar.cc/150?img=33" alt="Deputy Head Prefect" class="council-img" />
-            <h6>James Muwanga</h6>
-            <span>Deputy Head Prefect</span>
-            <p>S.6 Business — Rwenzori</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="240">
-          <div class="council-card">
-            <img src="https://i.pravatar.cc/150?img=47" alt="Entertainment" class="council-img" />
-            <h6>Grace Atim</h6>
-            <span>Entertainment Prefect</span>
-            <p>S.5 Science — Kampala House</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="320">
-          <div class="council-card">
-            <img src="https://i.pravatar.cc/150?img=57" alt="Sports Prefect" class="council-img" />
-            <h6>Samuel Bbosa</h6>
-            <span>Sports Prefect</span>
-            <p>S.6 Science — Nile House</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="400">
-          <div class="council-card">
-            <img src="https://i.pravatar.cc/150?img=21" alt="Environment" class="council-img" />
-            <h6>Patience Kyomugisha</h6>
-            <span>Environment Prefect</span>
-            <p>S.5 Arts — Victoria House</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== PASTORAL CARE ===================== -->
-  <section class="section-pad bg-white">
-    <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6" data-aos="fade-right">
-          <span class="section-label">Wellbeing</span>
-          <h2 class="section-title">Pastoral Care &amp; <span>Support</span></h2>
-          <div class="divider"></div>
-          <p class="text-secondary mb-3">
-            We are committed to the holistic wellbeing of every student. Our pastoral support
-            system ensures that no learner feels alone — whether dealing with academic pressure,
-            personal challenges, or adjustment difficulties.
-          </p>
-          <div class="row g-3">
-            <div class="col-12">
-              <div class="d-flex gap-3 align-items-start">
-                <div class="icon-box flex-shrink-0" style="width:44px; height:44px;"><i class="fa-solid fa-person-chalkboard"></i></div>
-                <div>
-                  <h6 class="fw-bold mb-1">Form Teacher System</h6>
-                  <p class="text-secondary mb-0" style="font-size:.88rem;">Each class has a dedicated form teacher who meets with students weekly and tracks individual progress.</p>
-                </div>
-              </div>
+        <div class="row g-4">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up">
+            <div class="info-panel" style="background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12);">
+              <div class="icon-badge" style="background: rgba(212,160,23,.18); color: var(--gold);"><i class="fa-solid fa-computer"></i></div>
+              <h3 style="color:#fff;">ICT Club</h3>
+              <p style="color: rgba(255,255,255,.75); font-size: .9rem;">Our ICT Club gives learners hands-on experience with computing and digital creativity. The club has shared student work and news on its own blog, <a href="https://ictclublhseguku.blogspot.com/" target="_blank" rel="noopener" style="color: var(--gold);">ictclublhseguku.blogspot.com</a>.</p>
             </div>
-            <div class="col-12">
-              <div class="d-flex gap-3 align-items-start">
-                <div class="icon-box flex-shrink-0" style="width:44px; height:44px;"><i class="fa-solid fa-hand-holding-heart"></i></div>
-                <div>
-                  <h6 class="fw-bold mb-1">Guidance &amp; Counselling</h6>
-                  <p class="text-secondary mb-0" style="font-size:.88rem;">A full-time school counsellor is available for individual or group sessions throughout the week.</p>
-                </div>
-              </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="info-panel" style="background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12);">
+              <div class="icon-badge" style="background: rgba(212,160,23,.18); color: var(--gold);"><i class="fa-solid fa-music"></i></div>
+              <h3 style="color:#fff;">Music, Dance &amp; Drama</h3>
+              <p style="color: rgba(255,255,255,.75); font-size: .9rem;">Music and creative arts are part of the school&rsquo;s identity &mdash; from school events and celebrations to music performances at SDA school competitions.</p>
             </div>
-            <div class="col-12">
-              <div class="d-flex gap-3 align-items-start">
-                <div class="icon-box flex-shrink-0" style="width:44px; height:44px;"><i class="fa-solid fa-people-group"></i></div>
-                <div>
-                  <h6 class="fw-bold mb-1">Peer Support Programme</h6>
-                  <p class="text-secondary mb-0" style="font-size:.88rem;">Senior students trained as peer supporters help younger students navigate transitions and challenges.</p>
-                </div>
-              </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="info-panel" style="background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12);">
+              <div class="icon-badge" style="background: rgba(212,160,23,.18); color: var(--gold);"><i class="fa-solid fa-palette"></i></div>
+              <h3 style="color:#fff;">Creative Arts &amp; Fashion</h3>
+              <p style="color: rgba(255,255,255,.75); font-size: .9rem;">We have a strong fine art tradition. Former student Zee Bahati, who studied fine art at the school, is now a fashion designer in London &mdash; a reminder that creativity can become a career.</p>
             </div>
-            <div class="col-12">
-              <div class="d-flex gap-3 align-items-start">
-                <div class="icon-box flex-shrink-0" style="width:44px; height:44px;"><i class="fa-solid fa-phone"></i></div>
-                <div>
-                  <h6 class="fw-bold mb-1">Parent Communication</h6>
-                  <p class="text-secondary mb-0" style="font-size:.88rem;">Regular parent–teacher meetings, SMS updates, and an open-door policy for parental concerns.</p>
-                </div>
-              </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up">
+            <div class="info-panel" style="background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12);">
+              <div class="icon-badge" style="background: rgba(212,160,23,.18); color: var(--gold);"><i class="fa-solid fa-book-bible"></i></div>
+              <h3 style="color:#fff;">Faith &amp; Spiritual Life</h3>
+              <p style="color: rgba(255,255,255,.75); font-size: .9rem;">As a Seventh-day Adventist-affiliated school, we nurture faith through worship, prayer, Bible study and Bible quizzes, and a culture of honesty, service and respect.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="info-panel" style="background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12);">
+              <div class="icon-badge" style="background: rgba(212,160,23,.18); color: var(--gold);"><i class="fa-solid fa-hands-holding-child"></i></div>
+              <h3 style="color:#fff;">Child Education Initiative</h3>
+              <p style="color: rgba(255,255,255,.75); font-size: .9rem;">The <strong>Samson Mukalazi Child Education</strong> initiative supports needy but talented learners, reflecting our belief that no child should miss out on education because of hardship.</p>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="info-panel" style="background: rgba(255,255,255,.06); border-color: rgba(255,255,255,.12);">
+              <div class="icon-badge" style="background: rgba(212,160,23,.18); color: var(--gold);"><i class="fa-solid fa-people-carry-box"></i></div>
+              <h3 style="color:#fff;">Sport for All</h3>
+              <p style="color: rgba(255,255,255,.75); font-size: .9rem;">Beyond football, learners participate in netball, volleyball, athletics and other games, building fitness, teamwork and school spirit.</p>
             </div>
           </div>
         </div>
-        <div class="col-lg-6" data-aos="fade-left">
-          <img src="https://picsum.photos/seed/pastoral/800/550" alt="Pastoral care" class="img-fluid rounded-3 shadow" style="width:100%; height:400px; object-fit:cover;" loading="lazy" />
-        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CTA -->
-  <section class="cta-banner">
+    
+  <section class="cta-banner section-sm">
     <div class="container">
       <div class="row align-items-center g-4">
-        <div class="col-lg-8" data-aos="fade-right">
-          <h2 class="text-white fw-bold mb-2" style="font-family:var(--ff-heading); font-size:clamp(1.5rem,3vw,2rem);">
-            Give Your Child More Than an Education
-          </h2>
-          <p style="color:rgba(255,255,255,.8); margin:0;">
-            Apply for S.1 or S.5 admission and let them thrive in our vibrant, nurturing community.
-          </p>
+        <div class="col-lg-8">
+          <h2>Want your child to grow in and out of the classroom?</h2>
+          <p>Join a school community that values academics, faith, sport and creativity. Apply online or visit us on Seguku Hill.</p>
         </div>
-        <div class="col-lg-4 text-lg-end" data-aos="fade-left">
-          <a href="admissions.html" class="btn-gold">
-            <i class="fa-solid fa-pen-to-square"></i> Apply Now
-          </a>
+        <div class="col-lg-4">
+          <div class="d-flex flex-wrap gap-3 justify-content-lg-end">
+            <a href="admissions.html#apply" class="btn-gold">Apply Online <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="gallery.html" class="btn-outline-light">See Our Gallery</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="footer pt-5 pb-0">
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
     <div class="container">
-      <div class="row g-5 pb-5">
-        <div class="col-lg-4">
-          <a href="index.html" class="navbar-brand mb-3 d-inline-flex text-white text-decoration-none" style="font-family:var(--ff-heading);">
-            <img src="images/logo.jpeg" alt="Light High School Seguku" style="height:50px; width:auto; border-radius:50%;" class="me-2" />
-            Light High School<span style="color:var(--clr-gold); margin-left:.3rem;">Seguku</span>
-          </a>
-          <p style="font-size:.9rem; color:rgba(255,255,255,.65);" class="mb-4">
-            Enlightening Minds, Shaping Futures. A centre of academic excellence in Uganda.
-          </p>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">
+            <img src="images/logo.jpeg" alt="Light High School Seguku crest" width="56" height="56" loading="lazy" />
+            <div>
+              <strong>Light High School Seguku</strong>
+              <span>Creativity is the Way Forward</span>
+            </div>
+          </div>
+          <p>An SDA-affiliated mixed day and boarding secondary school on Seguku Hill, Wakiso, offering O-Level and A-Level education that combines academic excellence, Christian values, creativity and talent development.</p>
           <div class="social-links">
-            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-            <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+            <a class="social-link" href="https://www.facebook.com/Lighthighschseguku/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="social-link" href="https://www.instagram.com/lighthighschoolseguku/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a class="social-link" href="https://www.tiktok.com/@lighthighschoolseguku" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a class="social-link" href="https://www.youtube.com/@lighthighschoolseguku8284" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
           </div>
         </div>
-        <div class="col-6 col-lg-2">
+        <div class="col-lg-2 col-md-6 col-6">
           <h5>Quick Links</h5>
           <ul class="footer-links">
-            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i>Home</a></li>
-            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i>About Us</a></li>
-            <li><a href="academics.html"><i class="fa-solid fa-chevron-right"></i>Academics</a></li>
-            <li><a href="admissions.html"><i class="fa-solid fa-chevron-right"></i>Admissions</a></li>
-            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i>Contact</a></li>
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+            <li><a href="academics.html"><i class="fa-solid fa-chevron-right"></i> Academics</a></li>
+            <li><a href="admissions.html"><i class="fa-solid fa-chevron-right"></i> Admissions</a></li>
+            <li><a href="student-life.html"><i class="fa-solid fa-chevron-right"></i> Student Life</a></li>
+            <li><a href="news.html"><i class="fa-solid fa-chevron-right"></i> News</a></li>
+            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
           </ul>
         </div>
-        <div class="col-6 col-lg-2">
-          <h5>Explore</h5>
+        <div class="col-lg-3 col-md-6 col-6">
+          <h5>Admissions</h5>
           <ul class="footer-links">
-            <li><a href="news.html"><i class="fa-solid fa-chevron-right"></i>News &amp; Events</a></li>
-            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i>Gallery</a></li>
-            <li><a href="student-life.html"><i class="fa-solid fa-chevron-right"></i>Student Life</a></li>
+            <li><a href="admissions.html#apply"><i class="fa-solid fa-chevron-right"></i> Apply Online</a></li>
+            <li><a href="admissions.html#fees"><i class="fa-solid fa-chevron-right"></i> Fees Structure</a></li>
+            <li><a href="admissions.html#faq"><i class="fa-solid fa-chevron-right"></i> Admissions FAQs</a></li>
+            <li><a href="academics.html#results"><i class="fa-solid fa-chevron-right"></i> Academic Results</a></li>
+            <li><a href="student-life.html#sports"><i class="fa-solid fa-chevron-right"></i> Sports &amp; Achievements</a></li>
           </ul>
         </div>
-        <div class="col-lg-4">
+        <div class="col-lg-3 col-md-6">
           <h5>Contact Us</h5>
-          <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>Plot 42, Kampala–Entebbe Road, Uganda</span></div>
-          <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><span>+256 700 123 456</span></div>
-          <div class="footer-contact-item"><i class="fa-solid fa-envelope"></i><span>info@lighths.ac.ug</span></div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Seguku Hill, off Entebbe Road, Wakiso District, Uganda<br />P.O. Box 24903, Kampala (U)</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span><a href="tel:+256705199900">+256 705 199 900</a><br /><a href="tel:+256783304150">+256 783 304 150</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span><a href="mailto:lighthighschoolseguku@gmail.com">lighthighschoolseguku@gmail.com</a></span>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
-        <p class="mb-0">&copy; <span class="current-year"></span> Light High School, Uganda. All rights reserved.</p>
-        <p class="mb-0"><em>Creativity is the way Forward</em></p>
+      <div class="footer-bottom">
+        <span>&copy; <span class="current-year">2026</span> Light High School Seguku. All rights reserved.</span>
+        <span class="footer-motto">Motto: Creativity is the Way Forward</span>
       </div>
     </div>
   </footer>
 
-  <button id="backToTop" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+  <!-- Floating controls -->
+  <button id="backToTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <div class="mobile-cta" aria-label="Quick actions">
+    <a class="cta-call" href="tel:+256705199900"><i class="fa-solid fa-phone"></i> Call the School</a>
+    <a class="cta-apply" href="admissions.html#apply"><i class="fa-solid fa-pen-to-square"></i> Apply Online</a>
+  </div>
 
+  <!-- Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-  <script>AOS.init({ once: true, duration: 700, offset: 60 });</script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
   <script src="js/main.js"></script>
 </body>
 </html>

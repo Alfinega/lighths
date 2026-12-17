@@ -1,182 +1,455 @@
 /* ============================================================
-   LIGHT HIGH SCHOOL — Main JavaScript
+   Light High School Seguku — Main JavaScript
    ============================================================ */
 
 (function () {
   'use strict';
 
-  /* ---------- Preloader ---------- */
-  window.addEventListener('load', function () {
-    const preloader = document.getElementById('preloader');
-    if (preloader) {
-      setTimeout(function () {
-        preloader.classList.add('hidden');
-      }, 500);
-    }
-  });
+  const $  = (selector, scope) => (scope || document).querySelector(selector);
+  const $$ = (selector, scope) => Array.from((scope || document).querySelectorAll(selector));
 
-  /* ---------- Navbar: scroll behaviour ---------- */
-  const mainNav = document.getElementById('mainNav');
-  if (mainNav) {
-    const onScroll = function () {
-      if (window.scrollY > 60) {
-        mainNav.classList.add('scrolled');
-      } else {
-        mainNav.classList.remove('scrolled');
-      }
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    onScroll(); // run on load
+  /* ---------- AOS scroll animations ---------- */
+  if (window.AOS) {
+    window.AOS.init({
+      once: true,
+      duration: 650,
+      offset: 60,
+      easing: 'ease-out-cubic'
+    });
   }
 
-  /* ---------- Active nav link (handles dropdowns) ---------- */
+  /* ---------- Navbar scroll behaviour ---------- */
+  const mainNav = $('#mainNav');
+  if (mainNav) {
+    const onScroll = () => {
+      mainNav.classList.toggle('scrolled', window.scrollY > 40);
+    };
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+  }
+
+  /* ---------- Active navigation link ---------- */
   const currentPage = window.location.pathname.split('/').pop() || 'index.html';
 
-  // Mark matching top-level nav-links and dropdown-items
-  document.querySelectorAll('#mainNav .nav-link:not(.nav-btn), #mainNav .dropdown-item').forEach(function (link) {
-    const href = (link.getAttribute('href') || '').split('#')[0]; // strip anchor
-    if (href === currentPage || (currentPage === '' && href === 'index.html')) {
-      link.classList.add('active');
-      // If this is inside a dropdown, also mark the parent toggle
-      const menu = link.closest('.dropdown-menu');
-      if (menu) {
-        const toggle = menu.previousElementSibling;
+  $$('#mainNav .nav-link, #mainNav .dropdown-item').forEach((link) => {
+    if (link.classList.contains('nav-btn')) return;
+    const href = (link.getAttribute('href') || '').split('#')[0];
+    if (href && href === currentPage) {
+      if (link.classList.contains('dropdown-item')) {
+        link.classList.add('active');
+        const menu = link.closest('.dropdown-menu');
+        const toggle = menu && menu.previousElementSibling;
         if (toggle) toggle.classList.add('active');
+      } else if (!link.classList.contains('dropdown-toggle')) {
+        link.classList.add('active');
+        link.setAttribute('aria-current', 'page');
       }
     }
   });
 
-  /* ---------- Back to Top ---------- */
-  const backToTop = document.getElementById('backToTop');
-  if (backToTop) {
-    window.addEventListener('scroll', function () {
-      if (window.scrollY > 400) {
-        backToTop.classList.add('visible');
-      } else {
-        backToTop.classList.remove('visible');
-      }
-    }, { passive: true });
+  /* ---------- Close mobile nav when a link is clicked ---------- */
+  const navbarCollapse = $('#navbarNav');
+  if (navbarCollapse) {
+    $$('.nav-link:not(.dropdown-toggle), .dropdown-item', navbarCollapse).forEach((link) => {
+      link.addEventListener('click', () => {
+        if (window.bootstrap && navbarCollapse.classList.contains('show')) {
+          const instance = window.bootstrap.Collapse.getOrCreateInstance(navbarCollapse, { toggle: false });
+          instance.hide();
+        }
+      });
+    });
+  }
 
-    backToTop.addEventListener('click', function () {
+  /* ---------- Back to top ---------- */
+  const backToTop = $('#backToTop');
+  if (backToTop) {
+    window.addEventListener('scroll', () => {
+      backToTop.classList.toggle('visible', window.scrollY > 420);
+    }, { passive: true });
+    backToTop.addEventListener('click', () => {
       window.scrollTo({ top: 0, behavior: 'smooth' });
     });
   }
 
-  /* ---------- Counter animation ---------- */
+  /* ---------- Animated counters ---------- */
   function animateCounter(el) {
-    const target = parseInt(el.getAttribute('data-target'), 10);
-    const duration = 1800;
-    const step = target / (duration / 16);
-    let current = 0;
+    const target = parseInt(el.getAttribute('data-target'), 10) || 0;
+    const duration = 1700;
+    const start = performance.now();
 
-    const timer = setInterval(function () {
-      current += step;
-      if (current >= target) {
-        current = target;
-        clearInterval(timer);
+    function tick(now) {
+      const progress = Math.min((now - start) / duration, 1);
+      const eased = 1 - Math.pow(1 - progress, 3);
+      el.textContent = Math.round(target * eased).toLocaleString();
+      if (progress < 1) {
+        window.requestAnimationFrame(tick);
+      } else {
+        el.textContent = target.toLocaleString();
       }
-      el.textContent = Math.floor(current).toLocaleString();
-    }, 16);
+    }
+    window.requestAnimationFrame(tick);
   }
 
-  const counters = document.querySelectorAll('[data-counter]');
-  if (counters.length && 'IntersectionObserver' in window) {
-    const counterObserver = new IntersectionObserver(function (entries) {
-      entries.forEach(function (entry) {
-        if (entry.isIntersecting && !entry.target.dataset.counted) {
-          entry.target.dataset.counted = 'true';
-          animateCounter(entry.target);
-        }
-      });
-    }, { threshold: 0.5 });
+  const counters = $$('[data-counter]');
+  if (counters.length) {
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting && !entry.target.dataset.counted) {
+            entry.target.dataset.counted = 'true';
+            animateCounter(entry.target);
+            observer.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.35 });
+      counters.forEach((c) => observer.observe(c));
+    } else {
+      counters.forEach(animateCounter);
+    }
+  }
 
-    counters.forEach(function (counter) {
-      counterObserver.observe(counter);
+  /* ---------- Footer year ---------- */
+  $$('.current-year').forEach((el) => {
+    el.textContent = String(new Date().getFullYear());
+  });
+
+  /* ---------- Gallery filters + lightbox ---------- */
+  const filterButtons = $$('.filter-btn');
+  const galleryItems = $$('.gallery-item');
+  if (filterButtons.length && galleryItems.length) {
+    filterButtons.forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const filter = btn.getAttribute('data-filter') || 'all';
+        filterButtons.forEach((b) => {
+          b.classList.toggle('active', b === btn);
+          b.setAttribute('aria-pressed', b === btn ? 'true' : 'false');
+        });
+        galleryItems.forEach((item) => {
+          const match = filter === 'all' || item.getAttribute('data-category') === filter;
+          item.classList.toggle('is-hidden', !match);
+        });
+      });
     });
   }
 
-  /* ---------- Contact / Inquiry form ---------- */
-  const contactForm = document.getElementById('contactForm');
-  if (contactForm) {
-    contactForm.addEventListener('submit', function (e) {
-      e.preventDefault();
-      const btn = contactForm.querySelector('[type="submit"]');
-      const originalText = btn.innerHTML;
+  if (window.GLightbox) {
+    window.GLightbox({
+      selector: '.glightbox',
+      touchNavigation: true,
+      loop: true,
+      zoomable: true,
+      draggable: true
+    });
+  }
 
-      btn.disabled = true;
-      btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Sending…';
+  /* ---------- Form helpers ---------- */
+  const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+  const phonePattern = /^[+\d()\s-]{7,20}$/;
 
-      // Simulate network delay
-      setTimeout(function () {
-        btn.disabled = false;
-        btn.innerHTML = originalText;
+  function getFieldContainer(input) {
+    return input.closest('.form-field') || input.closest('.form-check') || input.parentElement;
+  }
 
-        const alert = document.createElement('div');
-        alert.className = 'alert alert-success mt-3 d-flex align-items-center gap-2';
-        alert.innerHTML = '<i class="fa-solid fa-circle-check"></i> <span>Thank you! Your message has been received. We will get back to you shortly.</span>';
-        contactForm.appendChild(alert);
-        contactForm.reset();
+  function setFieldError(input, message) {
+    const container = getFieldContainer(input);
+    if (!container) return;
+    input.classList.add('is-invalid');
+    input.setAttribute('aria-invalid', 'true');
+    let error = container.querySelector('.field-error');
+    if (!error) {
+      error = document.createElement('div');
+      error.className = 'field-error';
+      container.appendChild(error);
+    }
+    error.textContent = message;
+    error.classList.add('visible');
+  }
 
-        setTimeout(function () { alert.remove(); }, 6000);
-      }, 1400);
+  function clearFieldError(input) {
+    const container = getFieldContainer(input);
+    if (!container) return;
+    input.classList.remove('is-invalid');
+    input.removeAttribute('aria-invalid');
+    const error = container.querySelector('.field-error');
+    if (error) {
+      error.textContent = '';
+      error.classList.remove('visible');
+    }
+  }
+
+  function validateField(input) {
+    const name = input.name;
+    const value = (input.value || '').trim();
+
+    if (input.type === 'radio') {
+      const group = input.form ? input.form.querySelectorAll('input[name="' + name + '"]') : [input];
+      const checked = Array.from(group).some((r) => r.checked);
+      const container = getFieldContainer(input);
+      const error = container && container.querySelector('.field-error');
+      if (input.required && !checked) {
+        if (error) { error.textContent = 'Please choose an option.'; error.classList.add('visible'); }
+        return false;
+      }
+      if (error) { error.textContent = ''; error.classList.remove('visible'); }
+      return true;
+    }
+
+    if (input.type === 'checkbox') {
+      if (input.required && !input.checked) {
+        setFieldError(input, 'Please tick this box to continue.');
+        return false;
+      }
+      clearFieldError(input);
+      return true;
+    }
+
+    clearFieldError(input);
+
+    if (input.required && !value) {
+      setFieldError(input, 'This field is required.');
+      return false;
+    }
+    if (input.type === 'email' && value && !emailPattern.test(value)) {
+      setFieldError(input, 'Please enter a valid email address.');
+      return false;
+    }
+    if (input.type === 'tel' && value && !phonePattern.test(value)) {
+      setFieldError(input, 'Please enter a valid phone number.');
+      return false;
+    }
+    if (input.name === 'dob' && value) {
+      const date = new Date(value);
+      if (Number.isNaN(date.getTime())) {
+        setFieldError(input, 'Please enter a valid date.');
+        return false;
+      }
+    }
+    if (input.tagName === 'TEXTAREA' && input.name === 'message' && value && value.length < 10) {
+      setFieldError(input, 'Please write at least 10 characters.');
+      return false;
+    }
+    return true;
+  }
+
+  function validateForm(form) {
+    let firstInvalid = null;
+    let valid = true;
+    const seenRadioGroups = new Set();
+
+    $$('input, select, textarea', form).forEach((input) => {
+      if (input.classList.contains('honeypot-field') || input.name === 'website') return;
+      if (input.type === 'radio') {
+        if (seenRadioGroups.has(input.name)) return;
+        seenRadioGroups.add(input.name);
+      }
+      if (!input.willValidate && input.type !== 'radio' && input.type !== 'checkbox') return;
+      if (!validateField(input)) {
+        valid = false;
+        if (!firstInvalid && !input.classList.contains('honeypot-field')) {
+          firstInvalid = input.type === 'radio' ? form.querySelector('input[name="' + input.name + '"]') : input;
+        }
+      }
+    });
+
+    if (firstInvalid) {
+      firstInvalid.scrollIntoView({ behavior: 'smooth', block: 'center' });
+      const focusable = firstInvalid.classList && firstInvalid.classList.contains('radio-pill')
+        ? firstInvalid
+        : firstInvalid;
+      if (focusable && typeof focusable.focus === 'function') {
+        setTimeout(() => focusable.focus({ preventScroll: true }), 250);
+      }
+    }
+    return valid;
+  }
+
+  function showFormStatus(statusEl, type, html) {
+    if (!statusEl) return;
+    statusEl.className = 'form-status visible ' + type;
+    statusEl.innerHTML = html;
+    statusEl.setAttribute('role', 'alert');
+  }
+
+  function serializeForm(form) {
+    const data = {};
+    new FormData(form).forEach((value, key) => {
+      if (key === 'website') return;
+      data[key] = typeof value === 'string' ? value.trim() : value;
+    });
+    // Unchecked checkboxes are absent from FormData; send explicit boolean state
+    $$('input[type="checkbox"]', form).forEach((cb) => {
+      if (!(cb.name in data)) {
+        data[cb.name] = cb.name === 'consent' ? '' : '';
+      }
+    });
+    return data;
+  }
+
+  function setButtonLoading(button, loading, loadingText) {
+    if (!button) return;
+    if (loading) {
+      button.dataset.originalHtml = button.innerHTML;
+      button.disabled = true;
+      button.classList.add('btn-loading');
+      button.innerHTML = '<span class="btn-spinner" aria-hidden="true"></span>' + (loadingText || 'Please wait…');
+    } else {
+      button.disabled = false;
+      button.classList.remove('btn-loading');
+      if (button.dataset.originalHtml) {
+        button.innerHTML = button.dataset.originalHtml;
+      }
+    }
+  }
+
+  async function submitJson(form, endpoint) {
+    const response = await fetch(endpoint, {
+      method: 'POST',
+      headers: {
+        'Content-Type': 'application/json',
+        'Accept': 'application/json'
+      },
+      body: JSON.stringify(serializeForm(form))
+    });
+    let payload = {};
+    try {
+      payload = await response.json();
+    } catch (error) {
+      payload = { ok: false, message: 'Unexpected response from the server.' };
+    }
+    if (!response.ok && payload.ok !== true) {
+      throw Object.assign(new Error(payload.message || 'Submission failed'), { payload });
+    }
+    return payload;
+  }
+
+  function attachLiveValidation(form) {
+    $$('input, select, textarea', form).forEach((input) => {
+      const handler = () => {
+        if (input.type === 'radio') {
+          const container = getFieldContainer(input);
+          const error = container && container.querySelector('.field-error');
+          if (error) { error.textContent = ''; error.classList.remove('visible'); }
+        } else {
+          clearFieldError(input);
+        }
+      };
+      input.addEventListener('input', handler);
+      input.addEventListener('change', handler);
     });
   }
 
   /* ---------- Admissions form ---------- */
-  const admissionsForm = document.getElementById('admissionsForm');
+  const admissionsForm = $('#admissionsForm');
   if (admissionsForm) {
-    admissionsForm.addEventListener('submit', function (e) {
-      e.preventDefault();
-      const btn = admissionsForm.querySelector('[type="submit"]');
-      const originalText = btn.innerHTML;
+    attachLiveValidation(admissionsForm);
+    const statusEl = $('#admissionsStatus');
+    const successPanel = $('#admissionsSuccess');
+    const refEl = $('#applicationReference');
+    const submitBtn = $('[type="submit"]', admissionsForm);
 
-      btn.disabled = true;
-      btn.innerHTML = '<span class="spinner-border spinner-border-sm me-2"></span>Submitting…';
+    admissionsForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (!validateForm(admissionsForm)) {
+        showFormStatus(statusEl, 'error', '<i class="fa-solid fa-circle-exclamation me-2"></i>Please check the highlighted fields above and try again.');
+        return;
+      }
+      setButtonLoading(submitBtn, true, 'Submitting application…');
+      if (statusEl) statusEl.className = 'form-status';
 
-      setTimeout(function () {
-        btn.disabled = false;
-        btn.innerHTML = originalText;
+      try {
+        const payload = await submitJson(admissionsForm, admissionsForm.getAttribute('action'));
+        if (!payload.ok) throw Object.assign(new Error(payload.message), { payload });
 
-        const alert = document.createElement('div');
-        alert.className = 'alert alert-success mt-3 d-flex align-items-center gap-2';
-        alert.innerHTML = '<i class="fa-solid fa-circle-check"></i> <span>Application submitted successfully! We will contact you within 3 working days.</span>';
-        admissionsForm.appendChild(alert);
+        if (refEl) refEl.textContent = payload.reference || '—';
+        if (successPanel) successPanel.classList.add('visible');
+        admissionsForm.style.display = 'none';
+        if (statusEl) statusEl.className = 'form-status';
+        if (successPanel) successPanel.scrollIntoView({ behavior: 'smooth', block: 'center' });
         admissionsForm.reset();
-
-        setTimeout(function () { alert.remove(); }, 7000);
-      }, 1600);
-    });
-  }
-
-  /* ---------- Mobile nav: close on link click (skip dropdown toggles) ---------- */
-  const navbarCollapse = document.getElementById('navbarNav');
-  if (navbarCollapse) {
-    navbarCollapse.querySelectorAll('.nav-link, .dropdown-item').forEach(function (link) {
-      link.addEventListener('click', function () {
-        // Don't collapse when tapping a dropdown toggle — that would cancel the dropdown open
-        if (this.classList.contains('dropdown-toggle')) return;
-        const bsCollapse = bootstrap.Collapse.getInstance(navbarCollapse);
-        if (bsCollapse) bsCollapse.hide();
-      });
-    });
-  }
-
-  /* ---------- Smooth anchor scrolling ---------- */
-  document.querySelectorAll('a[href^="#"]').forEach(function (anchor) {
-    anchor.addEventListener('click', function (e) {
-      const target = document.querySelector(this.getAttribute('href'));
-      if (target) {
-        e.preventDefault();
-        const offset = 80;
-        const top = target.getBoundingClientRect().top + window.scrollY - offset;
-        window.scrollTo({ top: top, behavior: 'smooth' });
+        $$('.field-error', admissionsForm).forEach((el) => { el.textContent = ''; el.classList.remove('visible'); });
+        $$('.is-invalid', admissionsForm).forEach((el) => el.classList.remove('is-invalid'));
+      } catch (error) {
+        const payload = error.payload || {};
+        if (payload.errors) {
+          Object.keys(payload.errors).forEach((fieldName) => {
+            const input = admissionsForm.querySelector('[name="' + fieldName + '"]');
+            if (input) setFieldError(input, payload.errors[fieldName]);
+          });
+        }
+        const message = payload.message || error.message || 'We could not submit your application right now.';
+        showFormStatus(statusEl, 'error',
+          '<i class="fa-solid fa-circle-exclamation me-2"></i>' + message +
+          ' You can also call <a href="tel:+256705199900">+256 705 199 900</a> or email <a href="mailto:lighthighschoolseguku@gmail.com">lighthighschoolseguku@gmail.com</a>.');
+      } finally {
+        setButtonLoading(submitBtn, false);
       }
     });
-  });
 
-  /* ---------- Year in footer ---------- */
-  document.querySelectorAll('.current-year').forEach(function (el) {
-    el.textContent = new Date().getFullYear();
-  });
+    const newApplicationBtn = $('#newApplicationBtn');
+    if (newApplicationBtn) {
+      newApplicationBtn.addEventListener('click', () => {
+        if (successPanel) successPanel.classList.remove('visible');
+        admissionsForm.style.display = '';
+        admissionsForm.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    }
+  }
 
+  /* ---------- Contact form ---------- */
+  const contactForm = $('#contactForm');
+  if (contactForm) {
+    attachLiveValidation(contactForm);
+    const statusEl = $('#contactStatus');
+    const submitBtn = $('[type="submit"]', contactForm);
+
+    contactForm.addEventListener('submit', async (event) => {
+      event.preventDefault();
+      if (!validateForm(contactForm)) {
+        showFormStatus(statusEl, 'error', '<i class="fa-solid fa-circle-exclamation me-2"></i>Please check the highlighted fields above and try again.');
+        return;
+      }
+      setButtonLoading(submitBtn, true, 'Sending message…');
+      if (statusEl) statusEl.className = 'form-status';
+
+      try {
+        const payload = await submitJson(contactForm, contactForm.getAttribute('action'));
+        if (!payload.ok) throw Object.assign(new Error(payload.message), { payload });
+        showFormStatus(statusEl, 'success',
+          '<i class="fa-solid fa-circle-check me-2"></i>' + (payload.message || 'Thank you! Your message has been received.') +
+          (payload.reference ? ' <span class="d-inline-block mt-1">Reference: <strong>' + payload.reference + '</strong></span>' : ''));
+        contactForm.reset();
+      } catch (error) {
+        const payload = error.payload || {};
+        if (payload.errors) {
+          Object.keys(payload.errors).forEach((fieldName) => {
+            const input = contactForm.querySelector('[name="' + fieldName + '"]');
+            if (input) setFieldError(input, payload.errors[fieldName]);
+          });
+        }
+        showFormStatus(statusEl, 'error',
+          '<i class="fa-solid fa-circle-exclamation me-2"></i>' + (payload.message || 'Your message could not be sent right now.') +
+          ' Please call <a href="tel:+256705199900">+256 705 199 900</a> or email <a href="mailto:lighthighschoolseguku@gmail.com">lighthighschoolseguku@gmail.com</a>.');
+      } finally {
+        setButtonLoading(submitBtn, false);
+      }
+    });
+  }
+
+  /* ---------- Copy reference number ---------- */
+  const copyBtn = $('#copyReferenceBtn');
+  if (copyBtn) {
+    copyBtn.addEventListener('click', async () => {
+      const refEl = $('#applicationReference');
+      if (!refEl) return;
+      const text = refEl.textContent || '';
+      try {
+        await navigator.clipboard.writeText(text);
+        const original = copyBtn.innerHTML;
+        copyBtn.innerHTML = '<i class="fa-solid fa-check"></i> Copied';
+        setTimeout(() => { copyBtn.innerHTML = original; }, 2000);
+      } catch (error) {
+        /* Clipboard may be unavailable on non-HTTPS origins — ignore */
+      }
+    });
+  }
 })();

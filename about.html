@@ -3,448 +3,402 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta name="description" content="About Light High School Uganda — our history, mission, vision, core values, leadership, and campus facilities." />
-  <title>About Us | Light High School Uganda</title>
+  <title>About Us | Light High School Seguku</title>
+  <meta name="description" content="Learn about Light High School Seguku: founded in 1999 on Seguku Hill, Wakiso, our history, motto, vision, mission, leadership and school offices." />
+  <meta name="theme-color" content="#0d3b26" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Light High School Seguku" />
+  <meta property="og:title" content="About Us | Light High School Seguku" />
+  <meta property="og:description" content="Learn about Light High School Seguku: founded in 1999 on Seguku Hill, Wakiso, our history, motto, vision, mission, leadership and school offices." />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="About Us | Light High School Seguku" />
+  <meta name="twitter:description" content="Learn about Light High School Seguku: founded in 1999 on Seguku Hill, Wakiso, our history, motto, vision, mission, leadership and school offices." />
 
   <link rel="icon" type="image/jpeg" href="images/logo.jpeg" />
+  <link rel="apple-touch-icon" href="images/logo.jpeg" />
+
+  <!-- Fonts & Vendors -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700;900&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
   <link href="css/style.css" rel="stylesheet" />
 </head>
 <body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
 
-  <div id="preloader">
-    <div class="preloader-logo">
-      <div class="preloader-spinner"></div>
-      <p class="fw-semibold text-primary-custom mb-0">Light High School</p>
+  <!-- Top bar -->
+  <div class="topbar">
+    <div class="container">
+      <div class="topbar-inner">
+        <div class="topbar-group">
+          <span class="topbar-item topbar-location"><i class="fa-solid fa-location-dot"></i> Seguku Hill, off Entebbe Road, Wakiso</span>
+          <span class="topbar-item topbar-email"><i class="fa-solid fa-envelope"></i> <a href="mailto:lighthighschoolseguku@gmail.com">lighthighschoolseguku@gmail.com</a></span>
+        </div>
+        <div class="topbar-group">
+          <a class="topbar-item" href="tel:+256705199900"><i class="fa-solid fa-phone"></i> +256 705 199 900</a>
+          <span class="topbar-item d-none d-sm-inline-flex"><i class="fa-solid fa-phone"></i> <a href="tel:+256783304150">+256 783 304 150</a></span>
+          <span class="topbar-socials">
+            <a href="https://www.facebook.com/Lighthighschseguku/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="https://www.instagram.com/lighthighschoolseguku/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a href="https://www.tiktok.com/@lighthighschoolseguku" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a href="https://www.youtube.com/@lighthighschoolseguku8284" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+          </span>
+        </div>
+      </div>
     </div>
   </div>
 
-  <!-- NAVBAR -->
-  <nav id="mainNav" class="navbar navbar-expand-lg fixed-top navbar-solid">
+  <!-- Main navigation -->
+  <nav class="navbar navbar-expand-lg" id="mainNav" aria-label="Main navigation">
     <div class="container">
       <a class="navbar-brand" href="index.html">
-        <img src="images/logo.jpeg" alt="Light High School Seguku" class="nav-logo" />
-        <span class="brand-name">Light High School<span class="brand-sub">Seguku</span></span>
+        <img src="images/logo.jpeg" alt="Light High School Seguku crest" class="nav-logo" width="50" height="50" />
+        <span>
+          <span class="brand-name">Light High School</span>
+          <span class="brand-sub">Seguku &middot; Creativity is the Way Forward</span>
+        </span>
       </a>
-      <button class="navbar-toggler border-0 p-1" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-label="Toggle navigation">
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
         <i class="fa-solid fa-bars"></i>
       </button>
       <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-1">
+        <ul class="navbar-nav ms-auto align-items-lg-center">
           <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="about.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">About</a>
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Academics</a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="about.html"><i class="fa-solid fa-school me-2 text-primary-custom"></i>Our School</a></li>
-              <li><a class="dropdown-item" href="about.html"><i class="fa-solid fa-bullseye me-2 text-primary-custom"></i>Mission &amp; Vision</a></li>
-              <li><a class="dropdown-item" href="about.html"><i class="fa-solid fa-users me-2 text-primary-custom"></i>Leadership</a></li>
-              <li><a class="dropdown-item" href="about.html"><i class="fa-solid fa-building me-2 text-primary-custom"></i>Facilities</a></li>
+              <li><a class="dropdown-item" href="academics.html"><i class="fa-solid fa-book-open"></i> Academics Overview</a></li>
+              <li><a class="dropdown-item" href="academics.html#olevel"><i class="fa-solid fa-graduation-cap"></i> O-Level (UCE)</a></li>
+              <li><a class="dropdown-item" href="academics.html#alevel"><i class="fa-solid fa-flask"></i> A-Level (UACE)</a></li>
+              <li><a class="dropdown-item" href="academics.html#results"><i class="fa-solid fa-chart-simple"></i> Academic Results</a></li>
             </ul>
           </li>
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="academics.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Academics</a>
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Student Life</a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="academics.html"><i class="fa-solid fa-book-open me-2 text-primary-custom"></i>Overview</a></li>
-              <li><a class="dropdown-item" href="academics.html"><i class="fa-solid fa-graduation-cap me-2 text-primary-custom"></i>O-Level (UCE)</a></li>
-              <li><a class="dropdown-item" href="academics.html"><i class="fa-solid fa-graduation-cap me-2 text-primary-custom"></i>A-Level (UACE)</a></li>
-              <li><a class="dropdown-item" href="academics.html"><i class="fa-solid fa-flask me-2 text-primary-custom"></i>Departments</a></li>
+              <li><a class="dropdown-item" href="student-life.html"><i class="fa-solid fa-users"></i> Life at LHSS</a></li>
+              <li><a class="dropdown-item" href="student-life.html#boarding"><i class="fa-solid fa-bed"></i> Boarding &amp; Day</a></li>
+              <li><a class="dropdown-item" href="student-life.html#sports"><i class="fa-solid fa-futbol"></i> Sports &amp; Games</a></li>
+              <li><a class="dropdown-item" href="student-life.html#clubs"><i class="fa-solid fa-palette"></i> Clubs &amp; Faith</a></li>
             </ul>
           </li>
           <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">School Life</a>
+            <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">Admissions</a>
             <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="news.html"><i class="fa-solid fa-newspaper me-2 text-primary-custom"></i>News &amp; Events</a></li>
-              <li><a class="dropdown-item" href="gallery.html"><i class="fa-solid fa-images me-2 text-primary-custom"></i>Gallery</a></li>
-              <li><a class="dropdown-item" href="student-life.html"><i class="fa-solid fa-heart me-2 text-primary-custom"></i>Student Life</a></li>
+              <li><a class="dropdown-item" href="admissions.html"><i class="fa-solid fa-clipboard-list"></i> How to Join</a></li>
+              <li><a class="dropdown-item" href="admissions.html#fees"><i class="fa-solid fa-coins"></i> School Fees</a></li>
+              <li><a class="dropdown-item" href="admissions.html#faq"><i class="fa-solid fa-circle-question"></i> Admissions FAQs</a></li>
+              <li><a class="dropdown-item" href="admissions.html#apply"><i class="fa-solid fa-pen-to-square"></i> Apply Online</a></li>
             </ul>
           </li>
-          <li class="nav-item dropdown">
-            <a class="nav-link dropdown-toggle" href="admissions.html" role="button" data-bs-toggle="dropdown" aria-expanded="false">Admissions</a>
-            <ul class="dropdown-menu">
-              <li><a class="dropdown-item" href="admissions.html"><i class="fa-solid fa-file-alt me-2 text-primary-custom"></i>How to Apply</a></li>
-              <li><a class="dropdown-item" href="admissions.html"><i class="fa-solid fa-list-check me-2 text-primary-custom"></i>Requirements</a></li>
-              <li><a class="dropdown-item" href="admissions.html"><i class="fa-solid fa-money-bill me-2 text-primary-custom"></i>Fees Structure</a></li>
-              <li><hr class="dropdown-divider" /></li>
-              <li><a class="dropdown-item" href="contact.html"><i class="fa-solid fa-envelope me-2 text-primary-custom"></i>Contact Us</a></li>
-            </ul>
-          </li>
-          <li class="nav-item ms-lg-2">
-            <a class="nav-link nav-btn" href="admissions.html">Apply Now</a>
-          </li>
+          <li class="nav-item"><a class="nav-link" href="news.html">News</a></li>
+          <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+          <li class="nav-item"><a class="nav-link" href="contact.html">Contact</a></li>
+          <li class="nav-item ms-lg-2"><a class="nav-link nav-btn" href="admissions.html#apply"><i class="fa-solid fa-pen-to-square"></i> Apply Now</a></li>
         </ul>
       </div>
     </div>
   </nav>
 
-  <!-- PAGE HERO -->
+  <main id="main-content">
+    
   <section class="page-hero">
-    <div class="container position-relative" style="z-index:1;">
-      <nav aria-label="breadcrumb" class="mb-3">
-        <ol class="breadcrumb mb-0">
-          <li class="breadcrumb-item"><a href="index.html">Home</a></li>
-          <li class="breadcrumb-item active">About Us</li>
-        </ol>
-      </nav>
-      <h1 class="text-white fw-bold mb-2" style="font-family:var(--ff-heading); font-size:clamp(2rem,5vw,3rem);">About Light High School</h1>
-      <p style="color:rgba(255,255,255,.8); max-width:560px; font-size:1.05rem;">
-        Over two decades of nurturing bright minds and building exceptional character in the heart of Uganda.
-      </p>
+    <div class="container">
+      <ol class="breadcrumb-custom"><li><a href="index.html">Home</a></li><li class="sep"><i class="fa-solid fa-chevron-right"></i></li><li class="current" aria-current="page">About Us</li></ol>
+      <h1>About Light High School Seguku</h1>
+      <p>Faith, resilience and creativity on Seguku Hill since 1999.</p>
     </div>
   </section>
 
-  <!-- ===================== HISTORY ===================== -->
-  <section class="section-pad bg-white">
-    <div class="container">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-6" data-aos="fade-right">
-          <span class="section-label">Our Story</span>
-          <h2 class="section-title">A School Born from a <span>Vision</span></h2>
-          <div class="divider"></div>
-          <p class="text-secondary mb-3">
-            Light High School was founded in 1999 by a group of passionate educators who believed
-            that every Ugandan child deserved access to quality secondary education. Starting with
-            just three streams and 180 students in a rented building, the school quickly earned a
-            reputation for academic rigour and moral excellence.
-          </p>
-          <p class="text-secondary mb-3">
-            By 2005, the school had constructed its own permanent premises on Plot 42, Kampala–Entebbe
-            Road, adding science laboratories, a library, and dormitories to accommodate the growing
-            demand for boarding places. Today, we serve over 1,200 students from across Uganda and the
-            wider East African region.
-          </p>
-          <p class="text-secondary mb-4">
-            Registered with the Uganda National Examinations Board (UNEB) and the Ministry of Education
-            and Sports, Light High School continues to grow — investing in facilities, teacher training,
-            and student welfare to remain at the forefront of secondary education.
-          </p>
-          <div class="row g-3">
-            <div class="col-6">
-              <div class="achieve-badge">
-                <div>
-                  <div class="achieve-num">1999</div>
-                  <p>Year Founded</p>
+
+    <!-- Story -->
+    <section class="section">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <div class="image-frame">
+              <img src="images/gallery/school-02.jpg" alt="Light High School Seguku students and staff in a class group photo on campus" width="1600" height="1200" loading="lazy" />
+              <div class="image-frame-badge"><i class="fa-solid fa-clock-rotate-left"></i> From the school archive</div>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <span class="eyebrow">Our Story</span>
+            <h2 class="section-title">From a vision in 1999 to a <span>thriving school community</span></h2>
+            <p class="text-muted-custom">Light High School Seguku was born from the vision of <strong>Samson Mukalazi (RIP)</strong>, who in 1999 set out to establish a school on five acres of land at Seguku Hill. Guided by the Seventh-day Adventist philosophy of holistic education, the school opened its doors under the name Light Education with a commitment to academic excellence, practical skills and strong moral values.</p>
+            <p class="text-muted-custom">When the founder passed away in 2003, the young school faced a difficult chapter. <strong>Matovu Yiga Ronald</strong>, who had joined in 1999 as a geography and fine art teacher, stayed on to lead the school through the transition and became Head Teacher. His dedication, together with the support of staff, parents and the community, helped the school grow and earn a respected place among secondary schools in Wakiso District.</p>
+            <p class="text-muted-custom mb-0">Today Light High School is a mixed day and boarding school offering O-Level and A-Level education, known for its motto <strong>&ldquo;Creativity is the Way Forward&rdquo;</strong>, its sporting success and its care for learners from all backgrounds.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Motto, vision, mission -->
+    <section class="section bg-cream">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="eyebrow">Who We Are</span>
+          <h2 class="section-title">Our <span>motto, vision and mission</span></h2>
+        </div>
+        <div class="row g-4">
+          <div class="col-lg-4" data-aos="fade-up">
+            <div class="value-card">
+              <div class="icon-badge gold"><i class="fa-solid fa-lightbulb"></i></div>
+              <h3>Our Motto</h3>
+              <p class="fst-italic text-brand fw-semibold">&ldquo;Creativity is the Way Forward&rdquo;</p>
+              <p>We encourage curiosity, original thinking and practical problem-solving in academics and beyond.</p>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+            <div class="value-card">
+              <div class="icon-badge"><i class="fa-solid fa-eye"></i></div>
+              <h3>Our Vision</h3>
+              <p class="fst-italic">&ldquo;For a unity, academic excellence and equipping skills to nationals.&rdquo;</p>
+              <p>We work towards unity, strong academic outcomes and practical skills that serve our nation.</p>
+            </div>
+          </div>
+          <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+            <div class="value-card">
+              <div class="icon-badge"><i class="fa-solid fa-bullseye"></i></div>
+              <h3>Our Mission</h3>
+              <p class="fst-italic">&ldquo;Striving for academic excellence while promoting an enterprising culture, talent identification and equipping creativity skills.&rdquo;</p>
+              <p>Every learner is supported to excel academically while discovering and developing their God-given talents.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Values + timeline -->
+    <section class="section">
+      <div class="container">
+        <div class="row g-5">
+          <div class="col-lg-6" data-aos="fade-right">
+            <span class="eyebrow">What Guides Us</span>
+            <h2 class="section-title">Core <span>values and beliefs</span></h2>
+            <p class="section-subtitle mb-4">Our Seventh-day Adventist heritage shapes a caring school culture where faith and learning grow together.</p>
+            <div class="row g-3">
+              <div class="col-sm-6">
+                <div class="award-card">
+                  <div class="award-icon"><i class="fa-solid fa-dove"></i></div>
+                  <div><h4>Faith &amp; Character</h4><p>Worship, honesty and respect for self and others.</p></div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="award-card">
+                  <div class="award-icon"><i class="fa-solid fa-book-open"></i></div>
+                  <div><h4>Academic Excellence</h4><p>Discipline, curiosity and consistent effort in learning.</p></div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="award-card">
+                  <div class="award-icon"><i class="fa-solid fa-hands-holding-child"></i></div>
+                  <div><h4>Care &amp; Community</h4><p>Support for learners in need and a strong sense of belonging.</p></div>
+                </div>
+              </div>
+              <div class="col-sm-6">
+                <div class="award-card">
+                  <div class="award-icon"><i class="fa-solid fa-seedling"></i></div>
+                  <div><h4>Creativity &amp; Enterprise</h4><p>Skills, initiative and talent that last beyond school.</p></div>
                 </div>
               </div>
             </div>
-            <div class="col-6">
-              <div class="achieve-badge">
-                <div>
-                  <div class="achieve-num">1,200+</div>
-                  <p>Students Today</p>
-                </div>
+            <div class="note-box mt-4">
+              <i class="fa-solid fa-heart"></i> The <strong>Samson Mukalazi Child Education</strong> initiative supports needy but talented students to access and stay in school.
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-left">
+            <span class="eyebrow">Milestones</span>
+            <h2 class="section-title">Our journey <span>so far</span></h2>
+            <div class="timeline mt-4">
+              <div class="timeline-item">
+                <span class="timeline-year">1999</span>
+                <h4>A vision takes shape</h4>
+                <p>Samson Mukalazi establishes Light High School Seguku with a vision for holistic, SDA-based secondary education. Matovu Yiga Ronald joins as a geography and fine art teacher.</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-year">2003</span>
+                <h4>Leadership through transition</h4>
+                <p>Following the death of the founder, Matovu Yiga Ronald and the staff keep the school going. He becomes Head Teacher and helps rebuild and grow the school.</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-year">2023 / 24</span>
+                <h4>National football champions</h4>
+                <p>The boys&rsquo; football team wins the National SDA Schools Football Championship at Bugema University, undefeated in the tournament.</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-year">2025 &ndash; 2026</span>
+                <h4>Zone dominance continues</h4>
+                <p>A 2025 Kitende Zone double in football, followed by the 2026 U20 girls&rsquo; title and a fourth consecutive Kitende Zone final for the boys.</p>
               </div>
             </div>
           </div>
         </div>
-        <div class="col-lg-6" data-aos="fade-left">
-          <img
-            src="https://images.unsplash.com/photo-1580582932707-520aed937b7b?w=700&q=80"
-            alt="School Campus"
-            class="img-fluid rounded-4 shadow-lg"
-          />
+      </div>
+    </section>
+
+    <!-- Leadership & facts -->
+    <section class="section bg-cream">
+      <div class="container">
+        <div class="text-center mb-5" data-aos="fade-up">
+          <span class="eyebrow">Leadership</span>
+          <h2 class="section-title">Guiding the <span>school community</span></h2>
+        </div>
+        <div class="row g-4 justify-content-center">
+          <div class="col-lg-4 col-md-6" data-aos="fade-up">
+            <div class="leader-card">
+              <div class="leader-photo">MR</div>
+              <div class="leader-body">
+                <h3>Matovu Yiga Ronald</h3>
+                <span class="leader-role">Head Teacher</span>
+                <p>Joined Light High School in 1999 as a geography and fine art teacher and has led the school as Head Teacher through its growth and challenges.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="leader-card">
+              <div class="leader-photo">KS</div>
+              <div class="leader-body">
+                <h3>Kiberu Samuel</h3>
+                <span class="leader-role">Managing Director</span>
+                <p>Provides strategic leadership and helps guide the school&rsquo;s development and community partnerships.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 mt-4">
+          <div class="col-lg-6" data-aos="fade-up">
+            <div class="info-panel">
+              <h3>School Information</h3>
+              <ul class="info-list">
+                <li><span>School type</span><span>SDA-affiliated private mixed day &amp; boarding</span></li>
+                <li><span>Founded</span><span>1999</span></li>
+                <li><span>Classes</span><span>O-Level (S.1&ndash;S.4) &amp; A-Level (S.5&ndash;S.6)</span></li>
+                <li><span>Licensing</span><span>Ministry of Education and Sports</span></li>
+                <li><span>EMIS number</span><span>288060</span></li>
+                <li><span>UNEB centre</span><span>U1247/655</span></li>
+                <li><span>Location</span><span>Seguku Hill, off Entebbe Road, Wakiso</span></li>
+                <li><span>Postal address</span><span>P.O. Box 24903, Kampala (U)</span></li>
+              </ul>
+            </div>
+          </div>
+          <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="info-panel">
+              <h3>School Offices</h3>
+              <ul class="info-list">
+                <li><span>Head Teacher / Admissions</span><span><a href="tel:+256705199900">+256 705 199 900</a><br /><a href="tel:+256777025478">0777 025 478</a></span></li>
+                <li><span>Deputy Head Teacher</span><span><a href="tel:+256787736229">0787 736 229</a></span></li>
+                <li><span>Director of Studies</span><span><a href="tel:+256783304150">+256 783 304 150</a></span></li>
+                <li><span>Accounts</span><span><a href="tel:+256200940601">0200 940 601</a></span></li>
+                <li><span>Email</span><span><a href="mailto:lighthighschoolseguku@gmail.com">lighthighschoolseguku@gmail.com</a></span></li>
+              </ul>
+            </div>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- ===================== MISSION / VISION / VALUES ===================== -->
-  <section class="section-pad bg-light-custom">
+    
+  <section class="cta-banner section-sm">
     <div class="container">
-      <div class="text-center mb-5" data-aos="fade-up">
-        <span class="section-label">What Drives Us</span>
-        <h2 class="section-title">Mission, Vision &amp; <span>Core Values</span></h2>
-        <div class="divider divider-center"></div>
-      </div>
-
-      <div class="row g-4 mb-5">
-        <div class="col-md-6" data-aos="fade-up">
-          <div class="card-hover p-4 h-100 d-flex gap-3">
-            <div class="icon-box flex-shrink-0"><i class="fa-solid fa-bullseye"></i></div>
-            <div>
-              <h5 class="fw-bold mb-2">Our Mission</h5>
-              <p class="text-secondary mb-0">
-                To provide quality, holistic education that equips students with the knowledge,
-                skills, and moral values necessary to serve God, Uganda, and the global community
-                with integrity and excellence.
-              </p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6" data-aos="fade-up" data-aos-delay="100">
-          <div class="card-hover p-4 h-100 d-flex gap-3">
-            <div class="icon-box flex-shrink-0"><i class="fa-solid fa-eye"></i></div>
-            <div>
-              <h5 class="fw-bold mb-2">Our Vision</h5>
-              <p class="text-secondary mb-0">
-                To be a leading and recognised centre of academic excellence in Uganda, producing
-                ethical, innovative, and globally competitive graduates who positively transform
-                their communities.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- Core Values -->
-      <div class="row g-4">
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="0">
-          <div class="value-card">
-            <div class="value-icon"><i class="fa-solid fa-hands-praying"></i></div>
-            <h5>Integrity</h5>
-            <p>Honesty and moral uprightness in all we do.</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="60">
-          <div class="value-card">
-            <div class="value-icon"><i class="fa-solid fa-book-open-reader"></i></div>
-            <h5>Excellence</h5>
-            <p>Striving for the highest standards in learning.</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="120">
-          <div class="value-card">
-            <div class="value-icon"><i class="fa-solid fa-people-group"></i></div>
-            <h5>Community</h5>
-            <p>Building belonging and mutual respect.</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="180">
-          <div class="value-card">
-            <div class="value-icon"><i class="fa-solid fa-lightbulb"></i></div>
-            <h5>Innovation</h5>
-            <p>Embracing new ideas and critical thinking.</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="240">
-          <div class="value-card">
-            <div class="value-icon"><i class="fa-solid fa-scale-balanced"></i></div>
-            <h5>Discipline</h5>
-            <p>Self-control and respect for order.</p>
-          </div>
-        </div>
-        <div class="col-6 col-md-4 col-lg-2" data-aos="fade-up" data-aos-delay="300">
-          <div class="value-card">
-            <div class="value-icon"><i class="fa-solid fa-earth-africa"></i></div>
-            <h5>Service</h5>
-            <p>Contributing meaningfully to Uganda &amp; beyond.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== LEADERSHIP ===================== -->
-  <section class="section-pad bg-white">
-    <div class="container">
-      <div class="text-center mb-5" data-aos="fade-up">
-        <span class="section-label">Our Leaders</span>
-        <h2 class="section-title">Meet the <span>Leadership Team</span></h2>
-        <div class="divider divider-center"></div>
-        <p class="section-subtitle mx-auto">
-          Experienced educators and administrators committed to the continuous growth
-          and excellence of Light High School.
-        </p>
-      </div>
-      <div class="row g-4 justify-content-center">
-        <div class="col-sm-6 col-lg-3" data-aos="fade-up">
-          <div class="team-card">
-            <div class="team-img">
-              <img src="https://i.pravatar.cc/300?img=59" alt="Headteacher" />
-            </div>
-            <div class="team-info">
-              <h5>Mr. Robert Kiggundu</h5>
-              <span>Headteacher / Principal</span>
-            </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="80">
-          <div class="team-card">
-            <div class="team-img">
-              <img src="https://i.pravatar.cc/300?img=49" alt="Deputy Head" />
-            </div>
-            <div class="team-info">
-              <h5>Mrs. Fatuma Nantongo</h5>
-              <span>Deputy Headteacher (Academics)</span>
-            </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="160">
-          <div class="team-card">
-            <div class="team-img">
-              <img src="https://i.pravatar.cc/300?img=52" alt="Dean of Students" />
-            </div>
-            <div class="team-info">
-              <h5>Mr. Peter Okello</h5>
-              <span>Dean of Students</span>
-            </div>
-          </div>
-        </div>
-        <div class="col-sm-6 col-lg-3" data-aos="fade-up" data-aos-delay="240">
-          <div class="team-card">
-            <div class="team-img">
-              <img src="https://i.pravatar.cc/300?img=44" alt="Bursar" />
-            </div>
-            <div class="team-info">
-              <h5>Ms. Agnes Tumwebaze</h5>
-              <span>School Bursar</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ===================== FACILITIES ===================== -->
-  <section class="section-pad bg-light-custom">
-    <div class="container">
-      <div class="text-center mb-5" data-aos="fade-up">
-        <span class="section-label">Our Campus</span>
-        <h2 class="section-title">World-Class <span>Facilities</span></h2>
-        <div class="divider divider-center"></div>
-      </div>
-      <div class="row g-4">
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
-          <div class="card-hover p-4 h-100 d-flex gap-3">
-            <div class="icon-box flex-shrink-0"><i class="fa-solid fa-flask"></i></div>
-            <div>
-              <h6 class="fw-bold mb-1">Science Laboratories</h6>
-              <p class="text-secondary small mb-0">Dedicated Physics, Chemistry, and Biology labs with modern equipment for practical work.</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="60">
-          <div class="card-hover p-4 h-100 d-flex gap-3">
-            <div class="icon-box flex-shrink-0"><i class="fa-solid fa-computer"></i></div>
-            <div>
-              <h6 class="fw-bold mb-1">ICT Computer Lab</h6>
-              <p class="text-secondary small mb-0">50+ computers with high-speed internet access for students and staff.</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120">
-          <div class="card-hover p-4 h-100 d-flex gap-3">
-            <div class="icon-box flex-shrink-0"><i class="fa-solid fa-book"></i></div>
-            <div>
-              <h6 class="fw-bold mb-1">Library &amp; Resource Centre</h6>
-              <p class="text-secondary small mb-0">Over 8,000 books, journals, and digital resources to support independent learning.</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="0">
-          <div class="card-hover p-4 h-100 d-flex gap-3">
-            <div class="icon-box flex-shrink-0"><i class="fa-solid fa-bed"></i></div>
-            <div>
-              <h6 class="fw-bold mb-1">Boarding Houses</h6>
-              <p class="text-secondary small mb-0">Comfortable, supervised dormitories for boys and girls with 24/7 security and pastoral care.</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="60">
-          <div class="card-hover p-4 h-100 d-flex gap-3">
-            <div class="icon-box flex-shrink-0"><i class="fa-solid fa-futbol"></i></div>
-            <div>
-              <h6 class="fw-bold mb-1">Sports Grounds</h6>
-              <p class="text-secondary small mb-0">Football pitch, netball courts, volleyball court, and an athletics track.</p>
-            </div>
-          </div>
-        </div>
-        <div class="col-md-6 col-lg-4" data-aos="fade-up" data-aos-delay="120">
-          <div class="card-hover p-4 h-100 d-flex gap-3">
-            <div class="icon-box flex-shrink-0"><i class="fa-solid fa-utensils"></i></div>
-            <div>
-              <h6 class="fw-bold mb-1">Dining Hall &amp; Kitchen</h6>
-              <p class="text-secondary small mb-0">Hygienic, spacious dining facilities serving nutritious, balanced meals daily.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- CTA -->
-  <section class="cta-banner section-pad-sm">
-    <div class="container position-relative" style="z-index:1;">
       <div class="row align-items-center g-4">
-        <div class="col-lg-8" data-aos="fade-right">
-          <h2 class="text-white fw-bold mb-2" style="font-family:var(--ff-heading); font-size:clamp(1.5rem,3vw,2rem);">
-            Join Our Growing Family
-          </h2>
-          <p style="color:rgba(255,255,255,.8); margin:0;">
-            Applications are open for S.1, S.5, and mid-year joiners. Come and experience excellence first-hand.
-          </p>
+        <div class="col-lg-8">
+          <h2>Come and see Light High School for yourself</h2>
+          <p>Visit our campus on Seguku Hill or get in touch with our admissions team to learn more about joining our school community.</p>
         </div>
-        <div class="col-lg-4 text-lg-end" data-aos="fade-left">
-          <a href="admissions.html" class="btn-gold">
-            <i class="fa-solid fa-pen-to-square"></i> Apply Now
-          </a>
+        <div class="col-lg-4">
+          <div class="d-flex flex-wrap gap-3 justify-content-lg-end">
+            <a href="contact.html" class="btn-gold">Contact the School <i class="fa-solid fa-arrow-right"></i></a>
+            <a href="admissions.html#apply" class="btn-outline-light">Apply Online</a>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- FOOTER -->
-  <footer class="footer pt-5 pb-0">
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer" role="contentinfo">
     <div class="container">
-      <div class="row g-5 pb-5">
-        <div class="col-lg-4">
-          <a href="index.html" class="navbar-brand mb-3 d-inline-flex text-white text-decoration-none" style="font-family:var(--ff-heading);">
-            <img src="images/logo.jpeg" alt="Light High School Seguku" style="height:50px; width:auto; border-radius:50%;" class="me-2" />
-            Light High School<span style="color:var(--clr-gold); margin-left:.3rem;">Seguku</span>
-          </a>
-          <p style="font-size:.9rem; color:rgba(255,255,255,.65);" class="mb-4">
-            Enlightening Minds, Shaping Futures. A centre of academic excellence in Uganda.
-          </p>
+      <div class="row g-4">
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand">
+            <img src="images/logo.jpeg" alt="Light High School Seguku crest" width="56" height="56" loading="lazy" />
+            <div>
+              <strong>Light High School Seguku</strong>
+              <span>Creativity is the Way Forward</span>
+            </div>
+          </div>
+          <p>An SDA-affiliated mixed day and boarding secondary school on Seguku Hill, Wakiso, offering O-Level and A-Level education that combines academic excellence, Christian values, creativity and talent development.</p>
           <div class="social-links">
-            <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
-            <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
-            <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
-            <a href="#" class="social-link"><i class="fab fa-whatsapp"></i></a>
+            <a class="social-link" href="https://www.facebook.com/Lighthighschseguku/" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a class="social-link" href="https://www.instagram.com/lighthighschoolseguku/" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+            <a class="social-link" href="https://www.tiktok.com/@lighthighschoolseguku" target="_blank" rel="noopener" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+            <a class="social-link" href="https://www.youtube.com/@lighthighschoolseguku8284" target="_blank" rel="noopener" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
           </div>
         </div>
-        <div class="col-6 col-lg-2">
+        <div class="col-lg-2 col-md-6 col-6">
           <h5>Quick Links</h5>
           <ul class="footer-links">
-            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i>Home</a></li>
-            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i>About Us</a></li>
-            <li><a href="academics.html"><i class="fa-solid fa-chevron-right"></i>Academics</a></li>
-            <li><a href="admissions.html"><i class="fa-solid fa-chevron-right"></i>Admissions</a></li>
-            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i>Contact</a></li>
+            <li><a href="index.html"><i class="fa-solid fa-chevron-right"></i> Home</a></li>
+            <li><a href="about.html"><i class="fa-solid fa-chevron-right"></i> About Us</a></li>
+            <li><a href="academics.html"><i class="fa-solid fa-chevron-right"></i> Academics</a></li>
+            <li><a href="admissions.html"><i class="fa-solid fa-chevron-right"></i> Admissions</a></li>
+            <li><a href="student-life.html"><i class="fa-solid fa-chevron-right"></i> Student Life</a></li>
+            <li><a href="news.html"><i class="fa-solid fa-chevron-right"></i> News</a></li>
+            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i> Gallery</a></li>
+            <li><a href="contact.html"><i class="fa-solid fa-chevron-right"></i> Contact</a></li>
           </ul>
         </div>
-        <div class="col-6 col-lg-2">
-          <h5>Explore</h5>
+        <div class="col-lg-3 col-md-6 col-6">
+          <h5>Admissions</h5>
           <ul class="footer-links">
-            <li><a href="news.html"><i class="fa-solid fa-chevron-right"></i>News &amp; Events</a></li>
-            <li><a href="gallery.html"><i class="fa-solid fa-chevron-right"></i>Gallery</a></li>
-            <li><a href="student-life.html"><i class="fa-solid fa-chevron-right"></i>Student Life</a></li>
+            <li><a href="admissions.html#apply"><i class="fa-solid fa-chevron-right"></i> Apply Online</a></li>
+            <li><a href="admissions.html#fees"><i class="fa-solid fa-chevron-right"></i> Fees Structure</a></li>
+            <li><a href="admissions.html#faq"><i class="fa-solid fa-chevron-right"></i> Admissions FAQs</a></li>
+            <li><a href="academics.html#results"><i class="fa-solid fa-chevron-right"></i> Academic Results</a></li>
+            <li><a href="student-life.html#sports"><i class="fa-solid fa-chevron-right"></i> Sports &amp; Achievements</a></li>
           </ul>
         </div>
-        <div class="col-lg-4">
+        <div class="col-lg-3 col-md-6">
           <h5>Contact Us</h5>
-          <div class="footer-contact-item"><i class="fa-solid fa-location-dot"></i><span>Plot 42, Kampala–Entebbe Road, Uganda</span></div>
-          <div class="footer-contact-item"><i class="fa-solid fa-phone"></i><span>+256 700 123 456</span></div>
-          <div class="footer-contact-item"><i class="fa-solid fa-envelope"></i><span>info@lighths.ac.ug</span></div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-location-dot"></i>
+            <span>Seguku Hill, off Entebbe Road, Wakiso District, Uganda<br />P.O. Box 24903, Kampala (U)</span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-phone"></i>
+            <span><a href="tel:+256705199900">+256 705 199 900</a><br /><a href="tel:+256783304150">+256 783 304 150</a></span>
+          </div>
+          <div class="footer-contact-item">
+            <i class="fa-solid fa-envelope"></i>
+            <span><a href="mailto:lighthighschoolseguku@gmail.com">lighthighschoolseguku@gmail.com</a></span>
+          </div>
         </div>
       </div>
-    </div>
-    <div class="footer-bottom">
-      <div class="container d-flex flex-column flex-md-row align-items-center justify-content-between gap-2">
-        <p class="mb-0">&copy; <span class="current-year"></span> Light High School, Uganda. All rights reserved.</p>
-        <p class="mb-0"><em>Creativity is the way Forward</em></p>
+      <div class="footer-bottom">
+        <span>&copy; <span class="current-year">2026</span> Light High School Seguku. All rights reserved.</span>
+        <span class="footer-motto">Motto: Creativity is the Way Forward</span>
       </div>
     </div>
   </footer>
 
-  <button id="backToTop" aria-label="Back to top"><i class="fa-solid fa-chevron-up"></i></button>
+  <!-- Floating controls -->
+  <button id="backToTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
+  <div class="mobile-cta" aria-label="Quick actions">
+    <a class="cta-call" href="tel:+256705199900"><i class="fa-solid fa-phone"></i> Call the School</a>
+    <a class="cta-apply" href="admissions.html#apply"><i class="fa-solid fa-pen-to-square"></i> Apply Online</a>
+  </div>
 
+  <!-- Scripts -->
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
-  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
-  <script>AOS.init({ once: true, duration: 700, offset: 60 });</script>
+  <script src="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.js"></script>
+
   <script src="js/main.js"></script>
 </body>
 </html>
