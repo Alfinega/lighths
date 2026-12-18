@@ -50,3 +50,9 @@
 - [x] Preview check (V-LHS-015) and production check (V-LHS-016).
 - [ ] Headteacher to confirm the six student-life facts (R-LHS-009).
 - [ ] Ask the school for original prom and colour party photos (TikTok stills are too soft).
+
+## 2026-12-18 (contact page bug, C-LHS-007)
+- [x] Fix the sidebar cards running past the footer on contact.html.
+- [x] Scan every page for the same pattern: also fixed admissions and home.
+- [x] Check at desktop (1366) and phone (500) widths on the preview (V-LHS-017).
+- [x] Merge to alffy and check production (V-LHS-018).

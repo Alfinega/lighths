@@ -25,3 +25,6 @@ Production was dpl_HgkaiuTDDyHFu2TfeBoVWAQLsE1d (alffy b93f370). To revert: prom
 
 ## S-LHS-006 · 2026-12-18 · Before and after photo batch 4 (C-LHS-006)
 Before: production dpl_J1NHZEXaKwQwKQ5rBjKK6NP8VNxS (alffy 37de8b7). After: dpl_EovFphMcVauNrENVWuJsPZPjtkB8 (alffy 1b86c09). To revert: promote the "before" deployment in Vercel, or revert commit 1b86c09 on alffy.
+
+## S-LHS-007 · 2026-12-18 · Before and after the stacked cards fix (C-LHS-007)
+Before: production dpl_CAfnxYBFyDBTqhtX7HPNDF6mZnMY (alffy 39579da). After: dpl_2ejHLPcx6UDL9xqg83ADnzgHVQef (alffy 8c52b87). To revert: promote the "before" deployment in Vercel, or revert commit 8c52b87 on alffy.

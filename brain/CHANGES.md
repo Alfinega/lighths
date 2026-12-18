@@ -69,3 +69,14 @@ Files: images/gallery/ (4 new JPGs: celebrations-prom-2023-v1.jpg, arts-singoff-
 Rationale: owner 2026-12-18 14:00 to 14:06 UTC asked for party and prom photos "mostly from tiktok", "more images about anything and everything", and to check TikTok for "information" too. D-LHS-009.
 Risks: R-LHS-006 (minors), R-LHS-009 (facts are the school's own captions).
 Verification: V-LHS-015 (preview), V-LHS-016 (production).
+
+## C-LHS-007 · 2026-12-18 · Stacked cards ran past the footer (contact page bug)
+Files: css/style.css (rule appended at the end)
+- Owner reported at 14:29 UTC with a screenshot of contact.html at desktop width: the sidebar cards overlapped the footer, and the "Follow us" card ran on as a tall empty white box below the footer.
+- Cause: .info-panel (and feature, programme, news, quote, result, value, leader and contact cards) set height:100% so cards side by side line up. Where one Bootstrap column holds several of these stacked, each card took the full height of the stretched column, so the stack was several times taller than the section and spilled over the map and footer.
+- Fix: cards that share a column with other elements now size to their content: `[class*="col"] > :is(...card classes...):not(:only-child) { height: auto; }`. Cards that are alone in their column keep height:100%, so card rows still line up.
+- Places found by scanning all pages: contact.html (3 info panels in the sidebar, the reported bug), admissions.html (help panel in the apply column, same bug), index.html (admissions at a glance panel), academics.html (one programme card, row already aligned to the top).
+- PR #6 (branch fix-stacked-panels, commit e15425d), squash-merged to alffy as 8c52b87.
+Rationale: owner asked "Fix it, check every page at desktop and phone sizes for the same problem, push live".
+Risks: none new; the rule only loosens height on stacked cards.
+Verification: V-LHS-017 (preview), V-LHS-018 (production).

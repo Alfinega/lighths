@@ -95,3 +95,17 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - https://lighths.dev.alfinega.com/student-life.html#beyond serves the new section with six cards, the prom photo and the note. VERIFIED (cloud browser).
 - https://lighths.dev.alfinega.com/images/gallery/celebrations-prom-2023-v1.jpg loads at 1280x720. VERIFIED.
 - Revert path: Vercel rollback to dpl_J1NHZEXaKwQwKQ5rBjKK6NP8VNxS (commit 37de8b7), or `git revert 1b86c09` on alffy.
+
+## V-LHS-017 · 2026-12-18 · Preview checks for the stacked cards fix (C-LHS-007, commit e15425d, preview dpl_9zRzYvRZW7owyeSjZvMD6am189oD)
+- HTML scan of all 8 pages for cards that share a column with other elements: 4 places (contact, admissions, index, academics). VERIFIED (script).
+- contact.html at 1366x768: sidebar ends with the "Follow us" card sized to its content, before the map; footer clean, nothing below it. VERIFIED (screenshots).
+- admissions.html#apply at 1366x768: "Need help applying?" panel sized to content, column ends before the FAQ section. VERIFIED (screenshots).
+- index.html at 1366x768: "Admissions at a glance" panel ends inside the admissions section; footer clean. VERIFIED (screenshots).
+- contact.html at 500x900 (phone): cards stack in one column, map then footer, nothing after the footer. VERIFIED (screenshots).
+- Other pages: academics programme card sits in a row aligned to the top, so it was not visibly broken; no other page has stacked cards. VERIFIED (scan).
+- The map shows "WebGL is required" in the cloud test browser only; it is a test browser limit, not a site bug. NOT VERIFIED on a real phone.
+
+## V-LHS-018 · 2026-12-18 · Production after PR #6 squash merge (alffy 8c52b87)
+- Vercel production deployment dpl_2ejHLPcx6UDL9xqg83ADnzgHVQef READY. VERIFIED.
+- https://lighths.dev.alfinega.com/contact.html at 1366x768: sidebar ends at the "Follow us" card, then the map, then the footer, with no white box below. VERIFIED (cloud browser screenshots).
+- Revert path: promote dpl_CAfnxYBFyDBTqhtX7HPNDF6mZnMY in Vercel, or `git revert 8c52b87` on alffy.
