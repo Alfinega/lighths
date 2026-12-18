@@ -11,3 +11,9 @@ Originals are in git history (commit d0466f6). Quality 80 should not be visible,
 
 ## R-LHS-004 (2026-12-18): brain/ is readable on Vercel builds
 brain/.htaccess only works on Apache (cPanel). The Vercel "lighths" project serves brain/*.md as plain files. The repo is already public and the notes hold no secrets, so the impact is low.
+
+## R-LHS-005 (2026-12-18): Kawowo football photos are not the school's
+Three football photos belong to Kawowo Sports (one by David Isabirye). They are credited on the page, but keeping them long term needs Kawowo's permission. Removal: delete the three sports-*football* files and their gallery and student-life entries.
+
+## R-LHS-006 (2026-12-18): Photos of minors
+Headteacher's permission was given verbally to the owner. Thumbnails carry the school's own text overlays (event titles, "Light High School Seguku"). If a parent objects, remove the photo and its entries using brain/PHOTO-SOURCES.md.

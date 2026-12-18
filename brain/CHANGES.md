@@ -22,3 +22,14 @@ Files: js/main.js, index.html, .vercelignore
 Rationale: visible defects found during the on-screen check (V-LHS-007).
 Risks: none new. R-LHS-001 (PHP forms do not run on Vercel) still stands for production, which is on Vercel.
 Verification: V-LHS-007.
+
+## C-LHS-003 · 2026-12-18 · Real school photos: sports, uniform, performing arts
+Files: images/gallery/ (14 new JPGs), gallery.html, index.html, student-life.html, css/style.css, brain/PHOTO-SOURCES.md
+- 14 photos added: 11 stills from the school's official YouTube channel (maxres thumbnails, 1280x720), 3 football photos from Kawowo Sports coverage of the 2025 Kitende Zone finals. Saved as progressive JPEG, quality 82, 88 to 226 KB each.
+- gallery.html: 22 photos (was 8). New filters Sports, Music, Dance & Drama, Clubs & Uniform beside Celebrations and Class & Community Groups. Each new photo has a caption and lightbox credit. Note box now says where photos come from and that the school office can ask for any change or removal.
+- index.html: new "Seen on Seguku Hill" photo mosaic (4 photos) before the news preview.
+- student-life.html: photo mosaic under Sports (4) and under Clubs, Creativity & Faith (4), each with credits.
+- css/style.css: appended .photo-mosaic block (4 columns desktop, 2 tablet, 1 phone).
+Rationale: D-LHS-006. Owner's request 2026-12-18 with the headteacher's permission.
+Risks: R-LHS-005, R-LHS-006.
+Verification: V-LHS-008.
