@@ -24,3 +24,12 @@
 - Work stopped at 07:38 UTC (account usage limit) and resumed at 11:14 UTC, after the 13:00 Kampala presentation.
 - Not done: TikTok photo batches toward ~100, and photo backgrounds/hero sections across the site (asked 07:37 UTC). Waiting on the owner to say whether to continue now.
 - One TikTok frame test worked (video poster element screenshot from the Football playlist); TikTok profile grid needs a login, playlists load without one.
+
+## 2026-12-18 (photos batch 2, C-LHS-004)
+- [x] Owner said "Keep going" (13:08 UTC) to more photos and photo backgrounds
+- [x] 29 more photos from the school's YouTube channel (gallery 51)
+- [x] Photo backgrounds on every page header, CTA bands, home hero, achievements band, new motto band
+- [x] Preview check (V-LHS-011) and production check (V-LHS-012); live on lighths.dev.alfinega.com
+- [ ] Reach ~100 photos: needs original photos from the school, or Facebook/Instagram access (sign-in), see R-LHS-007
+- [ ] Headteacher review of brain/PHOTO-SOURCES.md
+- [ ] Ask Kawowo Sports for permission to keep their three photos

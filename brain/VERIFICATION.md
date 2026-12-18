@@ -47,3 +47,19 @@ Preview: deployment dpl_3VcqPLekgDMdXJzy2MeMtQzNLtEu (branch `photos`, commit 9a
 - Production check after PR #2 squash merge (alffy e49ba99, Vercel dpl_5EvQdaJxAKtFWMmNi7MdHevwqmtm READY).
 - Browser load of https://lighths.dev.alfinega.com/gallery.html at 11:15 UTC: page loads, filter bar present, 22 gallery items listed (14 new + 8 older), credit note present. VERIFIED.
 - Home mosaic and student life mosaics on production: NOT VERIFIED (only checked on preview, V-LHS-009).
+
+## V-LHS-011 · 2026-12-18 · Photo batch 2 and photo headers (C-LHS-004) on the Vercel preview
+Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), remote browser.
+- Home at 1440x900: hero shows the choir photo under a dark green overlay, text readable. VERIFIED (screenshot).
+- Home motto band ("Creativity is the way forward"): full-width Sing-off photo, overlay, heading, button and credit readable. VERIFIED (element screenshot).
+- about.html page header photo at 1440: VERIFIED (screenshot).
+- gallery.html: 51 items in the grid, filter bar present, header photo shows, all 51 images load after scrolling (lazy loading), CTA band photo shows. VERIFIED (snapshot + screenshots).
+- Phone width 500: student-life.html header photo with readable title; home hero readable; gallery grid falls to one column. VERIFIED (screenshots).
+- academics, admissions, contact and news headers: NOT VERIFIED on screen (same CSS class and markup as the checked pages).
+- Gallery filters per category after batch 2: NOT VERIFIED (not clicked this time).
+
+## V-LHS-012 · 2026-12-18 · Production after PR #3 squash merge (alffy 17876b5)
+- Vercel production deployment dpl_886tGNmu1fr8xxYstAnKjmh5AYoQ READY, aliased to lighths.dev.alfinega.com. VERIFIED.
+- https://lighths.dev.alfinega.com/about.html shows the new photo header. VERIFIED (screenshot).
+- https://lighths.dev.alfinega.com/gallery.html lists 51 items with the new header photo. VERIFIED (snapshot + screenshot).
+- Revert path: Vercel rollback to dpl_8YJG7EB8e4JsT2y49W2CxpK9HnDc (commit 45499c2), or `git revert 17876b5` on alffy.
