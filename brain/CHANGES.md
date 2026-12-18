@@ -59,3 +59,13 @@ Files: images/gallery/ (58 new JPGs, 8 removed), images/logo-192.jpg (new), all 
 Rationale: owner's request 2026-12-18 13:36 UTC ("remove all archive images", "100+ images ... uniform plus sports wear", "youtube videos", TikTok, "a page loader ... logo in the center of the spinner", "all activities"). D-LHS-008.
 Risks: R-LHS-006 (minors), R-LHS-008 (third-party embeds).
 Verification: V-LHS-013 (preview), V-LHS-014 (production).
+
+## C-LHS-006 · 2026-12-18 · Photo batch 4: prom and sing-off photos, "Life beyond the timetable" section
+Files: images/gallery/ (4 new JPGs: celebrations-prom-2023-v1.jpg, arts-singoff-2025-s6-v3.jpg, arts-singoff-2025-s3-v3.jpg, groups-choir-lubowa-v3.jpg), gallery.html, student-life.html, all 8 pages (nav), brain/PHOTO-SOURCES.md
+- gallery.html: 4 new items (105 photos). Prom 2023 first, under Celebrations; Senior Three and Senior Six at the 2025 Sing-off (arts); choir at New Life SDA Church, Lubowa (groups, names on blazers blurred).
+- student-life.html: new section #beyond "Life beyond the timetable" with six cards (End-of-Year Colour Party, Western Uganda Study Tour, Student Leadership Elections, Senior Prom, Beyond the Classroom, Celebrating Results), the prom photo, and a note citing the school's TikTok and YouTube.
+- Nav dropdown on all 8 pages: "Trips, Parties & Elections" linking to student-life.html#beyond.
+- PR #5 (branch photo-batch-4, commit 696adfb), squash-merged to alffy as 1b86c09.
+Rationale: owner 2026-12-18 14:00 to 14:06 UTC asked for party and prom photos "mostly from tiktok", "more images about anything and everything", and to check TikTok for "information" too. D-LHS-009.
+Risks: R-LHS-006 (minors), R-LHS-009 (facts are the school's own captions).
+Verification: V-LHS-015 (preview), V-LHS-016 (production).

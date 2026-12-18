@@ -79,3 +79,19 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - Home page "See the school in action" strip shows 3 video cards. VERIFIED (snapshot).
 - TikTok live feed on production: NOT VERIFIED (same cloud browser limit).
 - Revert path: Vercel rollback to dpl_HgkaiuTDDyHFu2TfeBoVWAQLsE1d (commit b93f370), or `git revert 5b45ff6` on alffy.
+
+## V-LHS-015 · 2026-12-18 · Preview checks for photo batch 4 (C-LHS-006, commit 696adfb, preview dpl_4FmPqT14cyHGB7Gv35fytmEKj93U)
+- HTML tag balance on student-life.html, gallery.html, index.html. VERIFIED (script).
+- Student Life dropdown shows "Trips, Parties & Elections"; clicking it lands on student-life.html#beyond. VERIFIED (cloud browser).
+- #beyond at 1440x900: six cards in three columns, prom photo with "Prom 2023" badge beside the source note. VERIFIED (screenshot).
+- #beyond at 500px width: cards stack in one column. VERIFIED (screenshot).
+- Gallery lists the prom item first and the two new sing-off items. VERIFIED (snapshot).
+- groups-choir-lubowa-v3.jpg loads at 1280x720 with the blurs subtle. VERIFIED (direct open).
+- Broken-image sweep of all 105 gallery files over HTTP: PARTIALLY VERIFIED (shell proxy blocks the preview host; only the snapshot and the direct image check were done; all 105 files exist in the repo).
+- Local Playwright: BLOCKED (browsers missing, install failed).
+
+## V-LHS-016 · 2026-12-18 · Production after PR #5 squash merge (alffy 1b86c09)
+- Vercel production deployment dpl_EovFphMcVauNrENVWuJsPZPjtkB8 READY. VERIFIED.
+- https://lighths.dev.alfinega.com/student-life.html#beyond serves the new section with six cards, the prom photo and the note. VERIFIED (cloud browser).
+- https://lighths.dev.alfinega.com/images/gallery/celebrations-prom-2023-v1.jpg loads at 1280x720. VERIFIED.
+- Revert path: Vercel rollback to dpl_J1NHZEXaKwQwKQ5rBjKK6NP8VNxS (commit 37de8b7), or `git revert 1b86c09` on alffy.

@@ -23,3 +23,6 @@ Photos sit behind text only under a dark green overlay (at least 0.82 opacity wh
 
 ## D-LHS-008 (2026-12-18): Videos as tap-to-play posters; TikTok as the official feed
 YouTube cards show a local still and only load the youtube-nocookie player when tapped, so pages stay fast and nothing from YouTube loads unasked. TikTok frames failed the quality bar for stills (R-LHS-007), so TikTok is shown as the school's own live creator feed, loaded only when its panel nears the screen. A class label is dropped wherever the video title and on-screen badge disagree.
+
+## D-LHS-009 (2026-12-18): TikTok used for facts, not stills; no new party filter
+Every TikTok frame checked in batch 4 failed the quality bar (soft, text overlays, watermark, portrait), so TikTok is the source for text only: event names and dates stated in the school's own captions and playlists. Only one party photo (Prom 2023) passed the quality and modesty filters, so it sits under Celebrations rather than a new "Parties" filter with one item. Facts on the site are worded as what the school runs, with no names, phone numbers, view or follower counts.

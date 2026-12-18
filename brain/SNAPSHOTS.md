@@ -22,3 +22,6 @@
 
 ## S-LHS-005 · 2026-12-18 · Before photo batch 3 (C-LHS-005)
 Production was dpl_HgkaiuTDDyHFu2TfeBoVWAQLsE1d (alffy b93f370). To revert: promote that deployment in Vercel, or revert commit 5b45ff6 on alffy.
+
+## S-LHS-006 · 2026-12-18 · Before and after photo batch 4 (C-LHS-006)
+Before: production dpl_J1NHZEXaKwQwKQ5rBjKK6NP8VNxS (alffy 37de8b7). After: dpl_EovFphMcVauNrENVWuJsPZPjtkB8 (alffy 1b86c09). To revert: promote the "before" deployment in Vercel, or revert commit 1b86c09 on alffy.

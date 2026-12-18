@@ -42,3 +42,11 @@
 - [x] Page loader with the crest in the spinner.
 - [ ] Check the TikTok feed on a real phone (R-LHS-008).
 - [ ] Ask the school for original photos for sharper images than video stills.
+
+## 2026-12-18 (photo batch 4, C-LHS-006)
+- [x] Look for party and prom photos, mostly TikTok: one prom photo passed; TikTok frames failed quality; other party stills failed the modesty rule.
+- [x] More photos of any activity: 3 more (two sing-off, one choir). Gallery 105.
+- [x] Use TikTok for information: "Life beyond the timetable" section on Student Life, plus nav link on all pages.
+- [x] Preview check (V-LHS-015) and production check (V-LHS-016).
+- [ ] Headteacher to confirm the six student-life facts (R-LHS-009).
+- [ ] Ask the school for original prom and colour party photos (TikTok stills are too soft).

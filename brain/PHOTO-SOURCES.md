@@ -164,3 +164,31 @@ Video QQhhPH6yC-Q: its title says "S.5 | SingOff 2025" but the badge on the vide
 ### Videos embedded (C-LHS-005)
 Gallery #videos: s8zKMvKWxDU, MMC0U66N3KQ, eNFbDtkVC38, HypRqzWYYLI, n6OKmp9IrNY, Wm6pb6KAO7I, sOLmuxJQ1X0, QQhhPH6yC-Q, WMeNnyo4WW4. Home page: s8zKMvKWxDU, MMC0U66N3KQ, HypRqzWYYLI. All returned 200 from YouTube oEmbed (embedding allowed). Posters are local stills; the player (youtube-nocookie.com) loads only on tap.
 TikTok: official creator embed for @lighthighschoolseguku (TikTok oEmbed returned embed_type "profile").
+
+## Batch 4 (C-LHS-006, 2026-12-18)
+All four from the school's own YouTube channel, maxres frames, 1280x720 progressive JPEG quality 84.
+
+| File | Category | Caption | Source | Frame | Size |
+|---|---|---|---|---|---|
+| celebrations-prom-2023-v1.jpg | celebrations | Senior students dressed up for Prom 2023 | https://www.youtube.com/watch?v=wgXxd0tHCP8 | frame 1 (black border cropped) | 153 KB |
+| arts-singoff-2025-s6-v3.jpg | arts | Senior Six in red school jerseys at the 2025 Sing-off | https://www.youtube.com/watch?v=EirsMkj2ids | frame 3 | 98 KB |
+| arts-singoff-2025-s3-v3.jpg | arts | Senior Three sharing the microphones at the 2025 Sing-off | https://www.youtube.com/watch?v=_BecSr12CH8 | frame 3 | 99 KB |
+| groups-choir-lubowa-v3.jpg | groups | The choir in Sabbath uniform at New Life SDA Church, Lubowa | https://www.youtube.com/watch?v=DXi2d48gPu4 | frame 3 | 123 KB |
+
+Blur: groups-choir-lubowa-v3.jpg has three embroidered names blurred (Gaussian radius 4, 64x20 boxes).
+
+### Not used in batch 4
+- Modesty rule: yKHi59T2uO4 frames 1 and 3 (cut-out top); 70vtfyUpnY0 frames 1 to 3 (MDD 2025 dance, crop tops); wgXxd0tHCP8 frames 2 and 3 (strapless); rzyfc4ESZ08 Senior Prom 2024 Short (off-shoulder gown).
+- Quality or content: 33A__nCKMwY f2/f3; An34MWkd4e0 f3 (religious drama, could be misread); Wm6pb6KAO7I f3 (motion blur); ZDHN0FkMnaM f2; WMeNnyo4WW4 f2; xh67lQXPKXA f2 (letterboxed, soft); AdOX-mz4pNM and Eok5sVGeeT0 (Shorts, portrait); vlGnT5E0szM f1/f3; N2kVdc5LkNE f1; 7-6Nmfxw_l4 f1 (vest top); YML89P9UvSU f1/f2 (subtitles).
+- Duplicates: 07QoX8vznLw f2, jYgvROBEM44 f2, w93HOD5kzk0 f2, yTc0XBoRtgE f2 (exact); PA8IHmU1ABs f1, RPPEr6BxVUM f1, DXi2d48gPu4 f1, _BecSr12CH8 f1 (near).
+- Unavailable: Color Party 2026 on YouTube (aEi-UuS8-dQ) will not play; PgGDAJ6QBxo has only a 120x90 thumbnail.
+- TikTok posts checked, no still used (quality): Color Festival 7576598026572008716, 7581026867830983992, 7581049867779198264, 7574500833761594635, 7582203198207806732, 7581855443736169740; Western Tour 7496352320695897399, 7496367765721320709, 7496388351285579063; School Elections 7515094190393511174.
+
+### Text sources for student-life.html#beyond
+- Colour party: TikTok 7576598026572008716 ("Heading to our Color party 2025, Second Edition", 25 Nov 2025) and 7574500833761594635 (flyer, Coco Beach Color Party Picnic, 25 Nov 2025).
+- Western Uganda tour: TikTok Western Tour playlist ("Western Tour from April 21 to 24", post dated 23 Apr 2025).
+- Elections: TikTok School Elections playlist (30 posts; 7515094190393511174 dated 12 Jun 2025).
+- Beyond the Classroom: TikTok playlist of that name and YouTube vlGnT5E0szM.
+- Results: TikTok Celebrations playlist captions #uceresults2024 and #UACE.
+- Prom: YouTube wgXxd0tHCP8 (Prom 2023) and rzyfc4ESZ08 (Senior Prom 2024).
+- Driving lessons note: YouTube YML89P9UvSU (New Year 2026 video).

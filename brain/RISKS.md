@@ -26,3 +26,9 @@ The TikTok creator feed did not render in the cloud test browser (the styled fal
 
 ## Amendment to R-LHS-007 (2026-12-18)
 Closed for now: batch 3 brought the gallery to 101 photos (after removing the 8 archive photos).
+
+## R-LHS-009 (2026-12-18): Student-life facts come from social captions
+The six cards in student-life.html#beyond restate the school's own TikTok and YouTube captions (colour party at Coco Beach on 25 Nov 2025, Western tour 21 to 24 April 2025, elections in June 2025, Prom 2023 and 2024, UCE and UACE results posts). They are the school's claims and were not checked with the school. Ask the headteacher to confirm; remove a card by deleting its feature-card block.
+
+## Amendment to R-LHS-006 (2026-12-18)
+Batch 4 rejected several party stills on modesty grounds (strapless and off-shoulder gowns, crop tops, a cut-out top). The choir photo has three names blurred; a parent could still recognise faces, as with every photo.
