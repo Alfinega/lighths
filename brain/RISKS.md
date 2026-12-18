@@ -1,0 +1,10 @@
+# RISKS
+
+## R-LHS-001 (2026-12-18): Visual check on real browsers is pending
+No browser was available in the build environment, and the Vercel preview needs a Vercel sign-in. Layout at desktop and phone widths has not been seen on screen. See V-LHS-004.
+
+## R-LHS-002 (2026-12-18): Google Fonts dependency
+The new fonts load from Google Fonts. If blocked, the site falls back to Georgia and system sans, which is readable.
+
+## R-LHS-003 (2026-12-18): Gallery photos were recompressed
+Originals are in git history (commit d0466f6). Quality 80 should not be visible, but has not been compared on screen.

@@ -12,9 +12,10 @@
   if (window.AOS) {
     window.AOS.init({
       once: true,
-      duration: 650,
-      offset: 60,
-      easing: 'ease-out-cubic'
+      duration: 500,
+      offset: 40,
+      easing: 'ease-out-quad',
+      disable: () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
     });
   }
 
