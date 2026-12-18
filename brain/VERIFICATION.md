@@ -22,3 +22,10 @@ Deployment dpl_HNuL3xJSn3NJE9pzNrVUtBJEQ84R for commit 6408138 on ui-refresh rea
 - Hero, stats band, welcome, why-us cards and programme cards render as intended. VERIFIED (screenshots).
 - Stats band showed negative numbers mid-animation and "1,999". FAILED before C-LHS-002, fix pushed; `node --check js/main.js` passes. Re-check on production: see V-LHS-008.
 - Production hosting: lighths.dev.alfinega.com points to Vercel (A 216.198.79.1); PHP does not run there before or after this change. No PHP file is changed by C-LHS-001/002. VERIFIED (git diff --name-only shows no .php).
+
+## V-LHS-008 · 2026-12-18 · Production after merge (PR #1, squash de57898)
+- Vercel production deployment dpl_2oQLrHZmXhe9TVWwveMjpXD7NDXb READY. VERIFIED.
+- https://lighths.dev.alfinega.com/ renders the new design at 1440x900 and 500 wide; stats band shows 1999 / 5 acres / 4 / 2. VERIFIED (remote browser screenshots).
+- /brain/README.md returns 404 on production (.vercelignore works). VERIFIED.
+- PHP forms: still not run on Vercel production (unchanged, see R-LHS-001). NOT VERIFIED as working; pre-existing.
+- Revert path: Vercel rollback to dpl_3Nds7Mk84g53PHX5PgdGG93Fj67k (commit d0466f6), or `git revert de57898` on alffy.
