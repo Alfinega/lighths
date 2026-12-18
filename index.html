@@ -24,6 +24,7 @@
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <link rel="preload" href="images/logo-192.jpg" as="image" />
   <link href="css/style.css" rel="stylesheet" />
   <script type="application/ld+json">
   {
@@ -56,6 +57,14 @@
 
 </head>
 <body>
+  <div class="page-loader" id="pageLoader" role="status">
+    <div class="page-loader-mark">
+      <span class="page-loader-ring" aria-hidden="true"></span>
+      <img src="images/logo-192.jpg" alt="" width="96" height="96" />
+    </div>
+    <span class="page-loader-text">Light High School Seguku</span>
+    <span class="visually-hidden">Loading the page</span>
+  </div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- Top bar -->
@@ -154,8 +163,8 @@
             </dl>
           </div>
           <figure class="hero-figure">
-            <img src="images/gallery/school-02.jpg" alt="Light High School Seguku students in uniform with staff, gathered under a tree on campus" width="1600" height="1200" fetchpriority="high" />
-            <figcaption>A class group with staff under the campus trees</figcaption>
+            <img src="images/gallery/groups-singoff-2026-s3-v1.jpg" alt="Senior Three students in full school uniform singing on stage at Light High School Seguku" width="1280" height="720" fetchpriority="high" />
+            <figcaption>Senior Three in full uniform at the 2026 Sing-off</figcaption>
           </figure>
         </div>
       </div>
@@ -189,7 +198,7 @@
         <div class="row align-items-center g-5">
           <div class="col-lg-6" data-aos="fade-right">
             <div class="image-frame">
-              <img src="images/gallery/school-08.jpg" alt="Students and staff gathered at a school celebration on campus" width="1600" height="1200" loading="lazy" />
+              <img src="images/gallery/clubs-pathfinder-parade-2024-v1.jpg" alt="Pathfinder Club members in uniform on parade at Light High School Seguku" width="1280" height="720" loading="lazy" />
               <div class="image-frame-badge"><i class="fa-solid fa-location-dot"></i> Seguku Hill &middot; 5-acre campus</div>
             </div>
           </div>
@@ -399,6 +408,51 @@
               <a href="gallery.html" aria-label="Open the gallery: Senior Three at the 2025 Sing-off"><img src="images/gallery/arts-singoff-s3.jpg" alt="Senior Three at the 2025 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" /></a>
               <figcaption>Senior Three at the 2025 Sing-off<small>School YouTube channel</small></figcaption>
             </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Latest videos (C-LHS-005) -->
+    <section class="section" aria-labelledby="home-videos-title">
+      <div class="container">
+        <div class="row align-items-end mb-4">
+          <div class="col-lg-8" data-aos="fade-up">
+            <span class="eyebrow">Watch</span>
+            <h2 class="section-title" id="home-videos-title">See the school <span>in action</span></h2>
+            <p class="section-subtitle">Recent videos from the school&rsquo;s official YouTube channel.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end mt-3 mt-lg-0" data-aos="fade-up">
+            <a href="gallery.html#videos" class="btn-outline-brand btn-sm-custom">More videos and TikTok <i class="fa-solid fa-arrow-right"></i></a>
+          </div>
+        </div>
+        <div class="video-grid">
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="s8zKMvKWxDU" data-title="Senior Four creative dance competition, 2026" aria-label="Play video: Senior Four creative dance competition, 2026">
+                <img src="images/gallery/sports-kit-creative-dance-2026-s4-v2.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>Senior Four creative dance competition, 2026<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=s8zKMvKWxDU" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="MMC0U66N3KQ" data-title="Senior Three class Sing-off, 2026" aria-label="Play video: Senior Three class Sing-off, 2026">
+                <img src="images/gallery/groups-singoff-2026-s3-v2.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>Senior Three class Sing-off, 2026<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=MMC0U66N3KQ" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="HypRqzWYYLI" data-title="Pathfinder Club parade and brass band" aria-label="Play video: Pathfinder Club parade and brass band">
+                <img src="images/gallery/clubs-pathfinder-parade-2024-v2.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>Pathfinder Club parade and brass band<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=HypRqzWYYLI" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
         </div>
       </div>
     </section>
