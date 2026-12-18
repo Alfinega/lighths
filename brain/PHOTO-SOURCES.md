@@ -77,3 +77,90 @@ Edits made: uniform-beyond-classroom.jpg has an embroidered name on one shirt bl
 - No full-size thumbnail on YouTube (only 120x90): i1zewzKXbw0, HmNPBepJGSI, aEi-UuS8-dQ, PgGDAJ6QBxo, NveyCneFPxA, nw35P_FIi4E, AOuqHxfzEM8.
 - Duplicate: xxub128uIDQ (same picture as ZDHN0FkMnaM).
 - TikTok football playlist (checked 2026-12-18): the videos open without a sign-in, but every frame carries the school logo in the middle of the picture or a scoreboard, and they are soft at web size. Several match clips also show players in Ebenezer Soccer Academy kit, so it is not clear they are Light High School students. None used.
+
+## Added 2026-12-18, batch 3 (C-LHS-005)
+58 stills from the school's official YouTube channel (@lighthighschoolseguku8284), frames 1 to 3 of each video at 1280x720, progressive JPEG, 62 to 163 KB. Readable names blurred before saving. Owner's request 2026-12-18 13:36 UTC with the headteacher's permission.
+
+| File | Category | Caption | Source video | Frame | Size |
+|---|---|---|---|---|---|
+| arts-creative-dance-2026-s1-v1.jpg | arts | Senior One creative dance competition, 2026 | https://www.youtube.com/watch?v=07QoX8vznLw | frame 1 | 85 KB |
+| groups-choir-church-hall-v1.jpg | groups | The school choir in full uniform at a church hall | https://www.youtube.com/watch?v=33A__nCKMwY | frame 1 | 117 KB |
+| arts-singoff-2026-s5-v1.jpg | arts | Senior Five in red polos at the 2026 Sing-off | https://www.youtube.com/watch?v=4RtUgAuCKPQ | frame 1 | 110 KB |
+| arts-singoff-2026-s5-v2.jpg | arts | Senior Five in red polos at the 2026 Sing-off | https://www.youtube.com/watch?v=4RtUgAuCKPQ | frame 2 | 85 KB |
+| arts-creative-dance-s3-v2.jpg | arts | Senior Three creative dance competition, 2026 | https://www.youtube.com/watch?v=ACPeiImpTTM | frame 2 | 99 KB |
+| arts-creative-dance-s3-v3.jpg | arts | Senior Three creative dance competition, 2026 | https://www.youtube.com/watch?v=ACPeiImpTTM | frame 3 | 86 KB |
+| arts-drama-mdd-2025-v1.jpg | arts | A drama performance on the school stage at MDD 2025 | https://www.youtube.com/watch?v=An34MWkd4e0 | frame 1 | 144 KB |
+| arts-drama-mdd-2025-v2.jpg | arts | A drama performance on the school stage at MDD 2025 | https://www.youtube.com/watch?v=An34MWkd4e0 | frame 2 | 145 KB |
+| sports-kit-singoff-s6-v1.jpg | arts | Senior Six in red school jerseys at the Sing-off | https://www.youtube.com/watch?v=EirsMkj2ids | frame 1 | 93 KB |
+| sports-kit-singoff-s6-v2.jpg | arts | Senior Six in red school jerseys at the Sing-off | https://www.youtube.com/watch?v=EirsMkj2ids | frame 2 | 99 KB |
+| clubs-pathfinder-parade-2024-v1.jpg | clubs | Pathfinder Club parade with the school brass band, 2024 | https://www.youtube.com/watch?v=HypRqzWYYLI | frame 1 | 94 KB |
+| clubs-pathfinder-parade-2024-v2.jpg | clubs | Pathfinder Club parade with the school brass band, 2024 | https://www.youtube.com/watch?v=HypRqzWYYLI | frame 2 | 62 KB |
+| clubs-pathfinder-parade-2024-v3.jpg | clubs | Pathfinder Club parade with the school brass band, 2024 | https://www.youtube.com/watch?v=HypRqzWYYLI | frame 3 | 72 KB |
+| celebrations-mdd-2024-v1.jpg | celebrations | A dance performance at MDD 2024 | https://www.youtube.com/watch?v=JqbYvCbIzMw | frame 1 | 127 KB |
+| celebrations-mdd-2024-v2.jpg | celebrations | A dance performance at MDD 2024 | https://www.youtube.com/watch?v=JqbYvCbIzMw | frame 2 | 120 KB |
+| celebrations-mdd-2024-v3.jpg | celebrations | A dance performance at MDD 2024 | https://www.youtube.com/watch?v=JqbYvCbIzMw | frame 3 | 126 KB |
+| groups-singoff-2026-s3-v1.jpg | groups | Senior Three class in full uniform at the 2026 Sing-off | https://www.youtube.com/watch?v=MMC0U66N3KQ | frame 1 | 115 KB |
+| groups-singoff-2026-s3-v2.jpg | groups | Senior Three class in full uniform at the 2026 Sing-off | https://www.youtube.com/watch?v=MMC0U66N3KQ | frame 2 | 114 KB |
+| groups-choir-uniform-v3.jpg | groups | The choir in full school uniform | https://www.youtube.com/watch?v=PA8IHmU1ABs | frame 3 | 104 KB |
+| arts-singoff-2025-s5-white-v1.jpg | arts | Students in white blouses and bow ties at the 2025 evening Sing-off | https://www.youtube.com/watch?v=QQhhPH6yC-Q | frame 1 | 96 KB |
+| arts-singoff-2025-s5-white-v2.jpg | arts | Students in white blouses and bow ties at the 2025 evening Sing-off | https://www.youtube.com/watch?v=QQhhPH6yC-Q | frame 2 | 93 KB |
+| arts-singoff-2025-s5-white-v3.jpg | arts | Students in white blouses and bow ties at the 2025 evening Sing-off | https://www.youtube.com/watch?v=QQhhPH6yC-Q | frame 3 | 88 KB |
+| groups-choir-seated-v3.jpg | groups | Choir members in uniform seated before a performance | https://www.youtube.com/watch?v=RPPEr6BxVUM | frame 3 | 116 KB |
+| groups-choir-sweaters-v1.jpg | groups | Students in navy school sweaters singing as a choir | https://www.youtube.com/watch?v=WMeNnyo4WW4 | frame 1 | 108 KB |
+| groups-choir-sweaters-v3.jpg | groups | Students in navy school sweaters singing as a choir | https://www.youtube.com/watch?v=WMeNnyo4WW4 | frame 3 | 101 KB |
+| arts-singoff-2026-s4-v1.jpg | arts | Senior Four act out their song at the 2026 Sing-off | https://www.youtube.com/watch?v=WZga79q0sTw | frame 1 | 109 KB |
+| arts-singoff-2026-s4-v2.jpg | arts | Senior Four act out their song at the 2026 Sing-off | https://www.youtube.com/watch?v=WZga79q0sTw | frame 2 | 109 KB |
+| arts-singoff-2026-s4-v3.jpg | arts | Senior Four act out their song at the 2026 Sing-off | https://www.youtube.com/watch?v=WZga79q0sTw | frame 3 | 91 KB |
+| celebrations-mdd-2025-baganda-v1.jpg | celebrations | Baganda traditional dance at MDD 2025 | https://www.youtube.com/watch?v=Wm6pb6KAO7I | frame 1 | 96 KB |
+| celebrations-mdd-2025-baganda-v2.jpg | celebrations | Baganda traditional dance at MDD 2025 | https://www.youtube.com/watch?v=Wm6pb6KAO7I | frame 2 | 100 KB |
+| arts-singoff-2025-s5-v1.jpg | arts | Senior Five at the 2025 evening Sing-off | https://www.youtube.com/watch?v=XMkwobrG6hk | frame 1 | 100 KB |
+| arts-singoff-2025-s5-v2.jpg | arts | Senior Five at the 2025 evening Sing-off | https://www.youtube.com/watch?v=XMkwobrG6hk | frame 2 | 104 KB |
+| groups-choir-kajjansi-v1.jpg | groups | The choir in uniform at a church service in Kajjansi | https://www.youtube.com/watch?v=ZDHN0FkMnaM | frame 1 | 109 KB |
+| groups-choir-kajjansi-v3.jpg | groups | The choir in uniform at a church service in Kajjansi | https://www.youtube.com/watch?v=ZDHN0FkMnaM | frame 3 | 64 KB |
+| clubs-choir-house-shirts-v1.jpg | clubs | Choir practice in school jerseys and house shirts | https://www.youtube.com/watch?v=bgG3fRtMlMw | frame 1 | 81 KB |
+| sports-netball-match-v1.jpg | sports | Netball players in school sports kit during a match | https://www.youtube.com/watch?v=eNFbDtkVC38 | frame 1 | 158 KB |
+| sports-netball-match-v3.jpg | sports | Netball players in school sports kit during a match | https://www.youtube.com/watch?v=eNFbDtkVC38 | frame 3 | 163 KB |
+| arts-singoff-2026-s4-drama-v3.jpg | arts | A Senior Four drama scene at the 2026 Sing-off | https://www.youtube.com/watch?v=jYgvROBEM44 | frame 3 | 100 KB |
+| celebrations-central-day-v1.jpg | celebrations | Students in traditional Baganda dress on Central Day | https://www.youtube.com/watch?v=n6OKmp9IrNY | frame 1 | 88 KB |
+| celebrations-central-day-v2.jpg | celebrations | Students in traditional Baganda dress on Central Day | https://www.youtube.com/watch?v=n6OKmp9IrNY | frame 2 | 93 KB |
+| celebrations-central-day-v3.jpg | celebrations | Students in traditional Baganda dress on Central Day | https://www.youtube.com/watch?v=n6OKmp9IrNY | frame 3 | 108 KB |
+| arts-singoff-2025-s2-v1.jpg | arts | Senior Two at the 2025 evening Sing-off | https://www.youtube.com/watch?v=oDcFvjnWGrA | frame 1 | 126 KB |
+| arts-singoff-2025-s2-v2.jpg | arts | Senior Two at the 2025 evening Sing-off | https://www.youtube.com/watch?v=oDcFvjnWGrA | frame 2 | 123 KB |
+| arts-singoff-2025-s2-v3.jpg | arts | Senior Two at the 2025 evening Sing-off | https://www.youtube.com/watch?v=oDcFvjnWGrA | frame 3 | 106 KB |
+| groups-singoff-s3-class-v1.jpg | groups | Senior Three class in uniform at the Sing-off | https://www.youtube.com/watch?v=ofQICjxhNLc | frame 1 | 89 KB |
+| groups-singoff-s3-class-v2.jpg | groups | Senior Three class in uniform at the Sing-off | https://www.youtube.com/watch?v=ofQICjxhNLc | frame 2 | 88 KB |
+| groups-singoff-s3-class-v3.jpg | groups | Senior Three class in uniform at the Sing-off | https://www.youtube.com/watch?v=ofQICjxhNLc | frame 3 | 108 KB |
+| sports-kit-creative-dance-2026-s4-v1.jpg | arts | Senior Four in red school sports kit at the 2026 creative dance | https://www.youtube.com/watch?v=s8zKMvKWxDU | frame 1 | 99 KB |
+| sports-kit-creative-dance-2026-s4-v2.jpg | arts | Senior Four in red school sports kit at the 2026 creative dance | https://www.youtube.com/watch?v=s8zKMvKWxDU | frame 2 | 92 KB |
+| sports-kit-creative-dance-2026-s4-v3.jpg | arts | Senior Four in red school sports kit at the 2026 creative dance | https://www.youtube.com/watch?v=s8zKMvKWxDU | frame 3 | 98 KB |
+| clubs-pathfinder-drill-2025-v1.jpg | clubs | Pathfinder Club drill display, 2025 | https://www.youtube.com/watch?v=sOLmuxJQ1X0 | frame 1 | 160 KB |
+| clubs-pathfinder-drill-2025-v2.jpg | clubs | Pathfinder Club drill display, 2025 | https://www.youtube.com/watch?v=sOLmuxJQ1X0 | frame 2 | 91 KB |
+| clubs-pathfinder-drill-2025-v3.jpg | clubs | Pathfinder Club drill display, 2025 | https://www.youtube.com/watch?v=sOLmuxJQ1X0 | frame 3 | 124 KB |
+| arts-singoff-2026-s2-v1.jpg | arts | Senior Two perform at the 2026 Sing-off | https://www.youtube.com/watch?v=w93HOD5kzk0 | frame 1 | 97 KB |
+| arts-singoff-2026-s2-v3.jpg | arts | Senior Two perform at the 2026 Sing-off | https://www.youtube.com/watch?v=w93HOD5kzk0 | frame 3 | 80 KB |
+| arts-creative-dance-2026-s2-v3.jpg | arts | Senior Two creative dance competition, 2026 | https://www.youtube.com/watch?v=xh67lQXPKXA | frame 3 | 89 KB |
+| groups-singoff-2026-s1-v1.jpg | groups | Senior One class in uniform at the 2026 Sing-off | https://www.youtube.com/watch?v=yTc0XBoRtgE | frame 1 | 107 KB |
+| groups-singoff-2026-s1-v3.jpg | groups | Senior One class in uniform at the 2026 Sing-off | https://www.youtube.com/watch?v=yTc0XBoRtgE | frame 3 | 106 KB |
+
+### Not used in batch 3
+- 07QoX8vznLw frame 3: soft focus.
+- MMC0U66N3KQ frame 3: weak composition.
+- 4RtUgAuCKPQ frame 3: heads in the foreground.
+- NbqkMKEo86w frames 1 and 3: tight close-ups of single students.
+- rOuKJT71ViE frames 1 and 3: casual clothes or adults only.
+- jYgvROBEM44 frame 1, XMkwobrG6hk frame 3: adult MC, not students.
+- qg1yfOQKWuk frames 1 and 3, -hgJQc_bROE frames 1 and 3: modesty rule (bare midriffs, crop or bandeau tops).
+- bgG3fRtMlMw frame 3: duplicate of frame 1.
+- xh67lQXPKXA frame 1: weak.
+- eNFbDtkVC38 frame 2: a hand in front of the lens.
+- ACPeiImpTTM frame 1: backs only.
+
+### Archive photos removed (2026-12-18)
+school-01.jpg to school-08.jpg (the school archive set from the ICT Club gallery, see "Earlier photos") were deleted from images/gallery/ and from every page, at the owner's request. They stay in git history before commit 5b45ff6.
+
+### Label correction (2026-12-18)
+Video QQhhPH6yC-Q: its title says "S.5 | SingOff 2025" but the badge on the video says S.4. Every still and the video card from it now say "Students" / "Evening Sing-off, 2025" with no class. This covers arts-singoff-2025-s4.jpg (batch 2) and arts-singoff-2025-s5-white-v1..v3.jpg (batch 3).
+
+### Videos embedded (C-LHS-005)
+Gallery #videos: s8zKMvKWxDU, MMC0U66N3KQ, eNFbDtkVC38, HypRqzWYYLI, n6OKmp9IrNY, Wm6pb6KAO7I, sOLmuxJQ1X0, QQhhPH6yC-Q, WMeNnyo4WW4. Home page: s8zKMvKWxDU, MMC0U66N3KQ, HypRqzWYYLI. All returned 200 from YouTube oEmbed (embedding allowed). Posters are local stills; the player (youtube-nocookie.com) loads only on tap.
+TikTok: official creator embed for @lighthighschoolseguku (TikTok oEmbed returned embed_type "profile").

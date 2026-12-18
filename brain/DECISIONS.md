@@ -20,3 +20,6 @@ Only the school's own official channels (YouTube, Facebook, Instagram, TikTok) a
 
 ## D-LHS-007 (2026-12-18): How photos are used as backgrounds
 Photos sit behind text only under a dark green overlay (at least 0.82 opacity where the heading sits), so contrast stays readable whatever the photo. Gallery files are reused for backgrounds (no second copy), passed in with an inline custom property so each page can pick its own photo without new CSS. One full-bleed motto band on the home page, not more, to keep the page calm. Names on uniforms are blurred or the photo is left out (extends D-LHS-006).
+
+## D-LHS-008 (2026-12-18): Videos as tap-to-play posters; TikTok as the official feed
+YouTube cards show a local still and only load the youtube-nocookie player when tapped, so pages stay fast and nothing from YouTube loads unasked. TikTok frames failed the quality bar for stills (R-LHS-007), so TikTok is shown as the school's own live creator feed, loaded only when its panel nears the screen. A class label is dropped wherever the video title and on-screen badge disagree.

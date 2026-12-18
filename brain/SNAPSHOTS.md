@@ -19,3 +19,6 @@
 - alffy at 45499c2 (live), production deployment dpl_5EvQdaJxAKtFWMmNi7MdHevwqmtm (e49ba99 content).
 - Revert path: roll back to that deployment in Vercel, or `git revert` the batch 2 merge commit on alffy.
 - Approval: his standing words 2026-12-18 "Always put everything live" and, after the presentation, "Keep going".
+
+## S-LHS-005 · 2026-12-18 · Before photo batch 3 (C-LHS-005)
+Production was dpl_HgkaiuTDDyHFu2TfeBoVWAQLsE1d (alffy b93f370). To revert: promote that deployment in Vercel, or revert commit 5b45ff6 on alffy.

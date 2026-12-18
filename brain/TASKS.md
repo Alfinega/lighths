@@ -33,3 +33,12 @@
 - [ ] Reach ~100 photos: needs original photos from the school, or Facebook/Instagram access (sign-in), see R-LHS-007
 - [ ] Headteacher review of brain/PHOTO-SOURCES.md
 - [ ] Ask Kawowo Sports for permission to keep their three photos
+
+## 2026-12-18 (photo batch 3, C-LHS-005)
+- [x] Remove the 8 archive photos.
+- [x] Reach 100+ photos (101).
+- [x] YouTube videos on gallery (9) and home (3).
+- [x] TikTok official feed on gallery.
+- [x] Page loader with the crest in the spinner.
+- [ ] Check the TikTok feed on a real phone (R-LHS-008).
+- [ ] Ask the school for original photos for sharper images than video stills.

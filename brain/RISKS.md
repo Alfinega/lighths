@@ -20,3 +20,9 @@ Headteacher's permission was given verbally to the owner. Thumbnails carry the s
 
 ## R-LHS-007 (2026-12-18): Fewer than 100 good photos
 He asked for about 100. After the quality, naming and modesty filters there are 51 on the site (22 + 29). The rest of the YouTube channel is used up or filtered out; TikTok frames failed the quality bar; Facebook and Instagram need a sign-in. More would need the school to share original photos (for example from the school phone or a photographer), which would also be sharper than video stills.
+
+## R-LHS-008 (2026-12-18): Third-party embeds
+The TikTok creator feed did not render in the cloud test browser (the styled fallback button showed instead). It may render on real phones and desktops, but this is NOT VERIFIED. If a video is made private or embedding is turned off on YouTube, its card will show YouTube's error after tap; the "Open on YouTube" link still works.
+
+## Amendment to R-LHS-007 (2026-12-18)
+Closed for now: batch 3 brought the gallery to 101 photos (after removing the 8 archive photos).

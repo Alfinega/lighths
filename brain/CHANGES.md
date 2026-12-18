@@ -46,3 +46,16 @@ Files: images/gallery/ (29 new JPGs, 42 to 138 KB), gallery.html, index.html, ab
 Rationale: owner asked 2026-12-18 to "flood the website professionally" with the photos, including backgrounds and hero sections, then "Keep going" after the presentation. D-LHS-007.
 Risks: R-LHS-006 (minors), R-LHS-007 (photo count short of 100).
 Verification: V-LHS-011 (preview), V-LHS-012 (production).
+
+## C-LHS-005 · 2026-12-18 · Photo batch 3, archive removed, school videos, TikTok feed, page loader
+Files: images/gallery/ (58 new JPGs, 8 removed), images/logo-192.jpg (new), all 8 pages, css/style.css, js/main.js, brain/PHOTO-SOURCES.md
+- Removed the 8 archive photos school-01 to school-08 from the folder and every page.
+- 58 new stills (uniform, sports kit, sing-offs, creative dance, Pathfinder parades and drill, choir, Central Day, MDD, netball). Gallery now 101 photos; Sports filter gained the netball and sports-kit shots.
+- Page images swapped where an archive photo stood: home hero (Senior Three in uniform, 2026 Sing-off), home welcome (Pathfinder parade), about (choir in uniform), student-life (creative dance in sports kit; Central Day), admissions (Senior One class in uniform).
+- gallery.html: "School life on video" section with 9 YouTube cards (tap to play, youtube-nocookie) and a "Latest on TikTok" panel with the official creator feed; if TikTok's script does not render, a styled button links to the account.
+- index.html: "See the school in action" strip with 3 videos, linking to gallery.html#videos.
+- Page loader on all 8 pages: cream overlay, spinning gold ring around the school crest (logo-192.jpg, preloaded), school name under it. Hides on window load, 4 s after DOMContentLoaded at most, and a CSS failsafe at 7 s; slower spin with reduced motion.
+- Neutral label for video QQhhPH6yC-Q (title S.5, on-screen badge S.4).
+Rationale: owner's request 2026-12-18 13:36 UTC ("remove all archive images", "100+ images ... uniform plus sports wear", "youtube videos", TikTok, "a page loader ... logo in the center of the spinner", "all activities"). D-LHS-008.
+Risks: R-LHS-006 (minors), R-LHS-008 (third-party embeds).
+Verification: V-LHS-013 (preview), V-LHS-014 (production).

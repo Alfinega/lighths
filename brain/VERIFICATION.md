@@ -63,3 +63,19 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - https://lighths.dev.alfinega.com/about.html shows the new photo header. VERIFIED (screenshot).
 - https://lighths.dev.alfinega.com/gallery.html lists 51 items with the new header photo. VERIFIED (snapshot + screenshot).
 - Revert path: Vercel rollback to dpl_8YJG7EB8e4JsT2y49W2CxpK9HnDc (commit 45499c2), or `git revert 17876b5` on alffy.
+
+## V-LHS-013 · 2026-12-18 · Preview checks for photo batch 3 (C-LHS-005, commit 18c349d, preview dpl_A67WhUDUgyj4N8rB3Gp6dXssGGRD)
+- Home at 1440x900: new uniform hero, welcome image, mosaic and the three-video strip render. VERIFIED (screenshot).
+- Gallery: 101 items in the grid, no school-0X archive files referenced, filters present. VERIFIED (snapshot + grep).
+- Video section renders 9 posters; tapping the netball card loads the YouTube player inside the card (2:14). VERIFIED.
+- Student Life at 500px width: loader seen mid-fade with the crest inside the ring, then the page and mobile bar. VERIFIED (screenshot).
+- TikTok creator feed: did not render in the cloud browser after 13+ s; only the styled fallback button showed. NOT VERIFIED on real devices (see R-LHS-008).
+- Commit 65ec8f8 (QQhhPH6yC-Q relabel to a class-neutral caption, fallback button styles) checked on preview dpl_Gcnvx5tadK41fbQg968nGja1S2jc: READY. VERIFIED (deployment state).
+
+## V-LHS-014 · 2026-12-18 · Production after PR #4 squash merge (alffy 5b45ff6)
+- Vercel production deployment dpl_3bfyEnKJG15cP7JekfcNXMVi34hb READY. VERIFIED.
+- https://lighths.dev.alfinega.com/ shows the Senior Three uniform hero; loader overlay with crest seen fading, then cleared within about 2 s. VERIFIED (two screenshots).
+- https://lighths.dev.alfinega.com/gallery.html lists 101 photos, 9 video cards including "Evening Sing-off, 2025", and the TikTok fallback link "Watch the latest posts from @lighthighschoolseguku". VERIFIED (snapshot).
+- Home page "See the school in action" strip shows 3 video cards. VERIFIED (snapshot).
+- TikTok live feed on production: NOT VERIFIED (same cloud browser limit).
+- Revert path: Vercel rollback to dpl_HgkaiuTDDyHFu2TfeBoVWAQLsE1d (commit b93f370), or `git revert 5b45ff6` on alffy.
