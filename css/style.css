@@ -1947,3 +1947,12 @@ html [data-aos^="zoom"]:not(.aos-animate) { transform: translate3d(0, 14px, 0); 
 [class*="col"] > :is(.info-panel, .feature-card, .programme-card, .news-card, .quote-card, .result-card, .value-card, .leader-card, .contact-card):not(:only-child) {
   height: auto;
 }
+
+/* ===== C-LHS-008 · 2026-12-18 · Google Maps embed =====
+   The contact map is now the school's Google Maps embed (owner supplied).
+   The iframe carries width/height 600x450 from Google; size it to the card. */
+.map-wrapper { min-height: 0; height: auto; }
+.map-wrapper iframe { width: 100%; height: 450px; min-height: 0; }
+@media (max-width: 767.98px) {
+  .map-wrapper iframe { height: 320px; }
+}
