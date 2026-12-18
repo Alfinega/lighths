@@ -14,3 +14,6 @@ The home hero used a stock photo from Unsplash that is not the school. It now us
 
 ## D-LHS-005 (2026-12-18): Typographic news panels instead of icons
 News cards had icon placeholders. No photo is known to match each story, so a photo would mislead. The panels now show the season and venue already stated in each story.
+
+## D-LHS-006 (2026-12-18): Which student photos may go on the site
+Only the school's own official channels (YouTube, Facebook, Instagram, TikTok) and press coverage of school events. Never students' or parents' personal accounts. No student names anywhere in captions or alt text, even where the source names them. Modest images only. Every photo is listed in brain/PHOTO-SOURCES.md so the headteacher can review or remove it. Press photos are credited on the page.

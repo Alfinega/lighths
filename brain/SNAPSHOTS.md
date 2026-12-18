@@ -11,3 +11,6 @@
 - Production before merge: deployment dpl_3Nds7Mk84g53PHX5PgdGG93Fj67k, commit d0466f6 on alffy.
 - Revert path: roll back to that deployment in Vercel (instant), or `git revert -m 1 <merge commit>` on alffy.
 - Approval: his message 2026-12-18 06:41 UTC "Push directly, we shall revert it things don't work out".
+
+## S-LHS-003 · 2026-12-18 · Before the photo update (C-LHS-003)
+- alffy at 1ce207c (live). Photo work on branch photos, not live yet.

@@ -1673,3 +1673,19 @@ html [data-aos^="zoom"]:not(.aos-animate) { transform: translate3d(0, 14px, 0); 
   .hero-figure::before { display: none; }
   .page-hero { padding: 56px 0 44px; }
 }
+
+/* ---------- Photo mosaic (C-LHS-003, 2026-12-18) ---------- */
+.photo-mosaic { display: grid; grid-template-columns: repeat(4, 1fr); grid-auto-rows: 220px; gap: .9rem; }
+.photo-mosaic figure { position: relative; margin: 0; overflow: hidden; border-radius: var(--radius); background: var(--green-950); }
+.photo-mosaic figure.is-wide { grid-column: span 2; }
+.photo-mosaic figure.is-tall { grid-row: span 2; }
+.photo-mosaic a { display: block; height: 100%; }
+.photo-mosaic img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform .6s ease; }
+.photo-mosaic a:hover img, .photo-mosaic a:focus-visible img { transform: scale(1.04); }
+.photo-mosaic figcaption { position: absolute; left: 0; right: 0; bottom: 0; padding: 2.2rem .95rem .8rem; color: #fff; font-size: .84rem; line-height: 1.35; background: linear-gradient(180deg, rgba(8,35,26,0), rgba(8,35,26,.88)); pointer-events: none; }
+.photo-mosaic figcaption small { display: block; margin-top: .2rem; font-size: .7rem; letter-spacing: .02em; opacity: .72; }
+@media (max-width: 991.98px) { .photo-mosaic { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 190px; } }
+@media (max-width: 575.98px) {
+  .photo-mosaic { grid-template-columns: 1fr; grid-auto-rows: 220px; }
+  .photo-mosaic figure.is-wide, .photo-mosaic figure.is-tall { grid-column: auto; grid-row: auto; }
+}

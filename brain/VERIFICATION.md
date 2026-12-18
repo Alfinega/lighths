@@ -29,3 +29,16 @@ Deployment dpl_HNuL3xJSn3NJE9pzNrVUtBJEQ84R for commit 6408138 on ui-refresh rea
 - /brain/README.md returns 404 on production (.vercelignore works). VERIFIED.
 - PHP forms: still not run on Vercel production (unchanged, see R-LHS-001). NOT VERIFIED as working; pre-existing.
 - Revert path: Vercel rollback to dpl_3Nds7Mk84g53PHX5PgdGG93Fj67k (commit d0466f6), or `git revert de57898` on alffy.
+
+## V-LHS-009 · 2026-12-18 · Photo update (C-LHS-003) on the Vercel preview
+Preview: deployment dpl_3VcqPLekgDMdXJzy2MeMtQzNLtEu (branch `photos`, commit 9a97fa8), checked in the remote browser.
+- Home "Seen on Seguku Hill" mosaic at 1440x900: 4 photos, captions and credits show, links go to gallery.html. VERIFIED (screenshot).
+- gallery.html at 1440x900: 22 items in the grid, new filter buttons show. VERIFIED (snapshot + screenshot).
+- Gallery "Sports" filter: shows exactly the 4 sports items, others hidden. VERIFIED (snapshot after click).
+- student-life.html sports mosaic (4 photos, Kawowo and YouTube credits) and clubs mosaic (4 photos). VERIFIED (element screenshots).
+- Phone width 500: clubs mosaic falls to one column, captions readable. VERIFIED (element screenshot).
+- Lightbox opening on the new photos: NOT VERIFIED (not clicked).
+- Production (lighths.dev.alfinega.com): unchanged until PR #2 is merged. NOT VERIFIED for this change.
+
+## Amendment · 2026-12-18
+- The "Verification: V-LHS-008" line under C-LHS-003 in CHANGES.md and the TASKS.md item "On-screen check on the preview (V-LHS-008)" should read V-LHS-009, because V-LHS-008 was already used for the PR #1 production check.
