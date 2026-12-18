@@ -1926,3 +1926,15 @@ html [data-aos^="zoom"]:not(.aos-animate) { transform: translate3d(0, 14px, 0); 
   .video-grid { grid-template-columns: 1fr; }
   .tiktok-panel { padding: 1.25rem; }
 }
+
+/* TikTok fallback: shown only until (or unless) TikTok's own player replaces it */
+.tiktok-feed blockquote.tiktok-embed { border: 0; padding: 0; margin: 0 auto; background: none; display: flex; justify-content: center; }
+.tiktok-feed blockquote.tiktok-embed section a {
+  display: inline-flex; align-items: center; gap: .6rem;
+  padding: .85rem 1.4rem; border-radius: 999px;
+  background: var(--green-900); color: #fff; font-weight: 600; text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+.tiktok-feed blockquote.tiktok-embed section a:hover,
+.tiktok-feed blockquote.tiktok-embed section a:focus-visible { background: #14523a; transform: translateY(-1px); }
+.tiktok-feed blockquote.tiktok-embed section a i { color: var(--gold); }
