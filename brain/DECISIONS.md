@@ -1,0 +1,16 @@
+# DECISIONS
+
+## D-LHS-001 (2026-12-18): Brain folder at brain/
+Static site with no build step, so brain/ at the root does not clash with code. brain/.htaccess blocks it on Apache. The repo is public, so these notes hold no secrets.
+
+## D-LHS-002 (2026-12-18): Refresh as a layer, not a rewrite
+The redesign is an appended block in css/style.css plus small markup changes, so it is easy to review and easy to roll back before a same-day presentation.
+
+## D-LHS-003 (2026-12-18): Editorial direction
+Fraunces (headings) with Hanken Grotesk (text) replace Merriweather with Poppins. Flat paper cards with hairlines and small radii, numbered markers instead of icon badges, solid deep green instead of gradients and decorative blobs, gold used sparingly, short and small scroll motion. Aim: a considered school publication, not a template.
+
+## D-LHS-004 (2026-12-18): Real school photo in the hero
+The home hero used a stock photo from Unsplash that is not the school. It now uses images/gallery/school-02.jpg, the school's own class group photo with staff, in a split layout.
+
+## D-LHS-005 (2026-12-18): Typographic news panels instead of icons
+News cards had icon placeholders. No photo is known to match each story, so a photo would mislead. The panels now show the season and venue already stated in each story.
