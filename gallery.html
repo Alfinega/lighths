@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gallery | Light High School Seguku</title>
-  <meta name="description" content="Browse photos from Light High School Seguku, including school celebrations, class groups and community gatherings from our archive." />
+  <meta name="description" content="Browse photos from Light High School Seguku, including sports, sing-offs, dance and drama, Pathfinder parades, Central Day and students in full school uniform." />
   <meta name="theme-color" content="#0d3b26" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Light High School Seguku" />
   <meta property="og:title" content="Gallery | Light High School Seguku" />
-  <meta property="og:description" content="Browse photos from Light High School Seguku, including school celebrations, class groups and community gatherings from our archive." />
+  <meta property="og:description" content="Browse photos from Light High School Seguku, including sports, sing-offs, dance and drama, Pathfinder parades, Central Day and students in full school uniform." />
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="Gallery | Light High School Seguku" />
-  <meta name="twitter:description" content="Browse photos from Light High School Seguku, including school celebrations, class groups and community gatherings from our archive." />
+  <meta name="twitter:description" content="Browse photos from Light High School Seguku, including sports, sing-offs, dance and drama, Pathfinder parades, Central Day and students in full school uniform." />
 
   <link rel="icon" type="image/jpeg" href="images/logo.jpeg" />
   <link rel="apple-touch-icon" href="images/logo.jpeg" />
@@ -25,9 +25,18 @@
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/css/glightbox.min.css" />
+  <link rel="preload" href="images/logo-192.jpg" as="image" />
   <link href="css/style.css" rel="stylesheet" />
 </head>
 <body>
+  <div class="page-loader" id="pageLoader" role="status">
+    <div class="page-loader-mark">
+      <span class="page-loader-ring" aria-hidden="true"></span>
+      <img src="images/logo-192.jpg" alt="" width="96" height="96" />
+    </div>
+    <span class="page-loader-text">Light High School Seguku</span>
+    <span class="visually-hidden">Loading the page</span>
+  </div>
   <a class="skip-link" href="#main-content">Skip to main content</a>
 
   <!-- Top bar -->
@@ -122,7 +131,7 @@
           <div class="col-lg-8" data-aos="fade-up">
             <span class="eyebrow">Photo Gallery</span>
             <h2 class="section-title">Life at <span>Light High School</span></h2>
-            <p class="section-subtitle">Football finals, sing-offs, dance competitions, Pathfinder parades and everyday school pride. Photos come from the school&rsquo;s own channels and archive, with press photos credited to their photographers.</p>
+            <p class="section-subtitle">Football finals, sing-offs, dance competitions, Pathfinder parades and everyday school pride. Photos come from the school&rsquo;s own official channels, with press photos credited to their photographers.</p>
           </div>
           <div class="col-lg-4 text-lg-end mt-3 mt-lg-0" data-aos="fade-up">
             <a href="https://www.tiktok.com/@lighthighschoolseguku" target="_blank" rel="noopener" class="btn-outline-brand btn-sm-custom"><i class="fa-brands fa-tiktok"></i> See Latest on TikTok</a>
@@ -158,6 +167,16 @@
           <a href="images/gallery/sports-netball.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="sports" data-glightbox="title: A netball match on the school field; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: A netball match on the school field">
             <img src="images/gallery/sports-netball.jpg" alt="A netball match on the school field, Light High School Seguku" width="1280" height="720" loading="lazy" />
             <span class="gallery-caption">A netball match on the school field</span>
+          </a>
+
+          <a href="images/gallery/sports-netball-match-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="sports" data-glightbox="title: Netball players in school sports kit during a match; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Netball players in school sports kit during a match">
+            <img src="images/gallery/sports-netball-match-v1.jpg" alt="Netball players in school sports kit during a match, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Netball players in school sports kit during a match</span>
+          </a>
+
+          <a href="images/gallery/sports-netball-match-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="sports" data-glightbox="title: Netball players in school sports kit during a match; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Netball players in school sports kit during a match">
+            <img src="images/gallery/sports-netball-match-v3.jpg" alt="Netball players in school sports kit during a match, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Netball players in school sports kit during a match</span>
           </a>
 
           <a href="images/gallery/uniform-choir.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="clubs" data-glightbox="title: Students in full school uniform singing as a choir at New Life SDA Church, Lubowa; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Students in full school uniform singing as a choir at New Life SDA Church, Lubowa">
@@ -210,45 +229,13 @@
             <span class="gallery-caption">Students in traditional dress celebrating Central Day</span>
           </a>
 
-          <a href="images/gallery/school-01.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: Red-carpet entrance at a school prom celebration; description: From the Light High School Seguku archive" aria-label="View larger image: Red-carpet entrance at a school prom celebration">
-            <img src="images/gallery/school-01.jpg" alt="Red-carpet entrance at a school prom celebration at Light High School Seguku" width="1012" height="1600" loading="lazy" />
-            <span class="gallery-caption">Red-carpet entrance at a school prom celebration</span>
-          </a>
 
-          <a href="images/gallery/school-02.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Class group photo with staff under the campus trees; description: From the Light High School Seguku archive" aria-label="View larger image: Class group photo with staff under the campus trees">
-            <img src="images/gallery/school-02.jpg" alt="Class group photo with staff under the campus trees at Light High School Seguku" width="1600" height="1200" loading="lazy" />
-            <span class="gallery-caption">Class group photo with staff under the campus trees</span>
-          </a>
 
-          <a href="images/gallery/school-03.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Students and staff at an outdoor school gathering; description: From the Light High School Seguku archive" aria-label="View larger image: Students and staff at an outdoor school gathering">
-            <img src="images/gallery/school-03.jpg" alt="Students and staff at an outdoor school gathering at Light High School Seguku" width="1600" height="1200" loading="lazy" />
-            <span class="gallery-caption">Students and staff at an outdoor school gathering</span>
-          </a>
 
-          <a href="images/gallery/school-04.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: Senior students dressed for a school celebration; description: From the Light High School Seguku archive" aria-label="View larger image: Senior students dressed for a school celebration">
-            <img src="images/gallery/school-04.jpg" alt="Senior students dressed for a school celebration at Light High School Seguku" width="1600" height="1200" loading="lazy" />
-            <span class="gallery-caption">Senior students dressed for a school celebration</span>
-          </a>
 
-          <a href="images/gallery/school-05.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: Students at a school prom celebration; description: From the Light High School Seguku archive" aria-label="View larger image: Students at a school prom celebration">
-            <img src="images/gallery/school-05.jpg" alt="Students at a school prom celebration at Light High School Seguku" width="1600" height="1200" loading="lazy" />
-            <span class="gallery-caption">Students at a school prom celebration</span>
-          </a>
 
-          <a href="images/gallery/school-06.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: A celebration on the school grounds; description: From the Light High School Seguku archive" aria-label="View larger image: A celebration on the school grounds">
-            <img src="images/gallery/school-06.jpg" alt="A celebration on the school grounds at Light High School Seguku" width="1600" height="1200" loading="lazy" />
-            <span class="gallery-caption">A celebration on the school grounds</span>
-          </a>
 
-          <a href="images/gallery/school-07.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: Promenade at a school celebration; description: From the Light High School Seguku archive" aria-label="View larger image: Promenade at a school celebration">
-            <img src="images/gallery/school-07.jpg" alt="Promenade at a school celebration at Light High School Seguku" width="1200" height="1600" loading="lazy" />
-            <span class="gallery-caption">Promenade at a school celebration</span>
-          </a>
 
-          <a href="images/gallery/school-08.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: A large gathering of the school community on campus; description: From the Light High School Seguku archive" aria-label="View larger image: A large gathering of the school community on campus">
-            <img src="images/gallery/school-08.jpg" alt="A large gathering of the school community on campus at Light High School Seguku" width="1600" height="1200" loading="lazy" />
-            <span class="gallery-caption">A large gathering of the school community on campus</span>
-          </a>
 
           <a href="images/gallery/uniform-choir-sweaters.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="clubs" data-glightbox="title: Students in school sweaters singing as a choir; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Students in school sweaters singing as a choir">
             <img src="images/gallery/uniform-choir-sweaters.jpg" alt="Students in school sweaters singing as a choir, Light High School Seguku" width="1280" height="720" loading="lazy" />
@@ -355,9 +342,9 @@
             <span class="gallery-caption">Senior Five at the 2025 evening Sing-off</span>
           </a>
 
-          <a href="images/gallery/arts-singoff-2025-s4.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Four at the 2025 evening Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Four at the 2025 evening Sing-off">
-            <img src="images/gallery/arts-singoff-2025-s4.jpg" alt="Senior Four at the 2025 evening Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" />
-            <span class="gallery-caption">Senior Four at the 2025 evening Sing-off</span>
+          <a href="images/gallery/arts-singoff-2025-s4.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Students in white blouses and bow ties at the 2025 evening Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Students in white blouses and bow ties at the 2025 evening Sing-off">
+            <img src="images/gallery/arts-singoff-2025-s4.jpg" alt="Students in white blouses and bow ties at the 2025 evening Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" />
+            <span class="gallery-caption">Students in white blouses and bow ties at the 2025 evening Sing-off</span>
           </a>
 
           <a href="images/gallery/arts-singoff-2025-s2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Two at the 2025 evening Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Two at the 2025 evening Sing-off">
@@ -394,6 +381,286 @@
             <img src="images/gallery/clubs-driving-lessons.jpg" alt="A student in uniform at the school driving lessons, Light High School Seguku" width="1280" height="593" loading="lazy" />
             <span class="gallery-caption">A student in uniform at the school driving lessons</span>
           </a>
+
+          <a href="images/gallery/arts-creative-dance-2026-s1-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior One creative dance competition, 2026; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior One creative dance competition, 2026">
+            <img src="images/gallery/arts-creative-dance-2026-s1-v1.jpg" alt="Senior One creative dance competition, 2026, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior One creative dance competition, 2026</span>
+          </a>
+
+          <a href="images/gallery/groups-choir-church-hall-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: The school choir in full uniform at a church hall; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: The school choir in full uniform at a church hall">
+            <img src="images/gallery/groups-choir-church-hall-v1.jpg" alt="The school choir in full uniform at a church hall, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">The school choir in full uniform at a church hall</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2026-s5-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Five in red polos at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Five in red polos at the 2026 Sing-off">
+            <img src="images/gallery/arts-singoff-2026-s5-v1.jpg" alt="Senior Five in red polos at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Five in red polos at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/arts-creative-dance-s3-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Three creative dance competition, 2026; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Three creative dance competition, 2026">
+            <img src="images/gallery/arts-creative-dance-s3-v2.jpg" alt="Senior Three creative dance competition, 2026, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Three creative dance competition, 2026</span>
+          </a>
+
+          <a href="images/gallery/arts-drama-mdd-2025-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: A drama performance on the school stage at MDD 2025; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: A drama performance on the school stage at MDD 2025">
+            <img src="images/gallery/arts-drama-mdd-2025-v1.jpg" alt="A drama performance on the school stage at MDD 2025, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">A drama performance on the school stage at MDD 2025</span>
+          </a>
+
+          <a href="images/gallery/sports-kit-singoff-s6-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Six in red school jerseys at the Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Six in red school jerseys at the Sing-off">
+            <img src="images/gallery/sports-kit-singoff-s6-v1.jpg" alt="Senior Six in red school jerseys at the Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Six in red school jerseys at the Sing-off</span>
+          </a>
+
+          <a href="images/gallery/clubs-pathfinder-parade-2024-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="clubs" data-glightbox="title: Pathfinder Club parade with the school brass band, 2024; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Pathfinder Club parade with the school brass band, 2024">
+            <img src="images/gallery/clubs-pathfinder-parade-2024-v1.jpg" alt="Pathfinder Club parade with the school brass band, 2024, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Pathfinder Club parade with the school brass band, 2024</span>
+          </a>
+
+          <a href="images/gallery/celebrations-mdd-2024-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: A dance performance at MDD 2024; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: A dance performance at MDD 2024">
+            <img src="images/gallery/celebrations-mdd-2024-v1.jpg" alt="A dance performance at MDD 2024, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">A dance performance at MDD 2024</span>
+          </a>
+
+          <a href="images/gallery/groups-singoff-2026-s3-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Senior Three class in full uniform at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Three class in full uniform at the 2026 Sing-off">
+            <img src="images/gallery/groups-singoff-2026-s3-v1.jpg" alt="Senior Three class in full uniform at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Three class in full uniform at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/groups-choir-uniform-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: The choir in full school uniform; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: The choir in full school uniform">
+            <img src="images/gallery/groups-choir-uniform-v3.jpg" alt="The choir in full school uniform, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">The choir in full school uniform</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2025-s5-white-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Students in white blouses and bow ties at the 2025 evening Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Students in white blouses and bow ties at the 2025 evening Sing-off">
+            <img src="images/gallery/arts-singoff-2025-s5-white-v1.jpg" alt="Students in white blouses and bow ties at the 2025 evening Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Students in white blouses and bow ties at the 2025 evening Sing-off</span>
+          </a>
+
+          <a href="images/gallery/groups-choir-seated-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Choir members in uniform seated before a performance; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Choir members in uniform seated before a performance">
+            <img src="images/gallery/groups-choir-seated-v3.jpg" alt="Choir members in uniform seated before a performance, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Choir members in uniform seated before a performance</span>
+          </a>
+
+          <a href="images/gallery/groups-choir-sweaters-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Students in navy school sweaters singing as a choir; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Students in navy school sweaters singing as a choir">
+            <img src="images/gallery/groups-choir-sweaters-v1.jpg" alt="Students in navy school sweaters singing as a choir, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Students in navy school sweaters singing as a choir</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2026-s4-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Four act out their song at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Four act out their song at the 2026 Sing-off">
+            <img src="images/gallery/arts-singoff-2026-s4-v1.jpg" alt="Senior Four act out their song at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Four act out their song at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/celebrations-mdd-2025-baganda-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: Baganda traditional dance at MDD 2025; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Baganda traditional dance at MDD 2025">
+            <img src="images/gallery/celebrations-mdd-2025-baganda-v1.jpg" alt="Baganda traditional dance at MDD 2025, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Baganda traditional dance at MDD 2025</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2025-s5-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Five at the 2025 evening Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Five at the 2025 evening Sing-off">
+            <img src="images/gallery/arts-singoff-2025-s5-v1.jpg" alt="Senior Five at the 2025 evening Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Five at the 2025 evening Sing-off</span>
+          </a>
+
+          <a href="images/gallery/groups-choir-kajjansi-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: The choir in uniform at a church service in Kajjansi; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: The choir in uniform at a church service in Kajjansi">
+            <img src="images/gallery/groups-choir-kajjansi-v1.jpg" alt="The choir in uniform at a church service in Kajjansi, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">The choir in uniform at a church service in Kajjansi</span>
+          </a>
+
+          <a href="images/gallery/clubs-choir-house-shirts-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="clubs" data-glightbox="title: Choir practice in school jerseys and house shirts; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Choir practice in school jerseys and house shirts">
+            <img src="images/gallery/clubs-choir-house-shirts-v1.jpg" alt="Choir practice in school jerseys and house shirts, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Choir practice in school jerseys and house shirts</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2026-s4-drama-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: A Senior Four drama scene at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: A Senior Four drama scene at the 2026 Sing-off">
+            <img src="images/gallery/arts-singoff-2026-s4-drama-v3.jpg" alt="A Senior Four drama scene at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">A Senior Four drama scene at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/celebrations-central-day-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: Students in traditional Baganda dress on Central Day; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Students in traditional Baganda dress on Central Day">
+            <img src="images/gallery/celebrations-central-day-v1.jpg" alt="Students in traditional Baganda dress on Central Day, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Students in traditional Baganda dress on Central Day</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2025-s2-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Two at the 2025 evening Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Two at the 2025 evening Sing-off">
+            <img src="images/gallery/arts-singoff-2025-s2-v1.jpg" alt="Senior Two at the 2025 evening Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Two at the 2025 evening Sing-off</span>
+          </a>
+
+          <a href="images/gallery/groups-singoff-s3-class-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Senior Three class in uniform at the Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Three class in uniform at the Sing-off">
+            <img src="images/gallery/groups-singoff-s3-class-v1.jpg" alt="Senior Three class in uniform at the Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Three class in uniform at the Sing-off</span>
+          </a>
+
+          <a href="images/gallery/sports-kit-creative-dance-2026-s4-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Four in red school sports kit at the 2026 creative dance; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Four in red school sports kit at the 2026 creative dance">
+            <img src="images/gallery/sports-kit-creative-dance-2026-s4-v1.jpg" alt="Senior Four in red school sports kit at the 2026 creative dance, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Four in red school sports kit at the 2026 creative dance</span>
+          </a>
+
+          <a href="images/gallery/clubs-pathfinder-drill-2025-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="clubs" data-glightbox="title: Pathfinder Club drill display, 2025; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Pathfinder Club drill display, 2025">
+            <img src="images/gallery/clubs-pathfinder-drill-2025-v1.jpg" alt="Pathfinder Club drill display, 2025, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Pathfinder Club drill display, 2025</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2026-s2-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Two perform at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Two perform at the 2026 Sing-off">
+            <img src="images/gallery/arts-singoff-2026-s2-v1.jpg" alt="Senior Two perform at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Two perform at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/arts-creative-dance-2026-s2-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Two creative dance competition, 2026; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Two creative dance competition, 2026">
+            <img src="images/gallery/arts-creative-dance-2026-s2-v3.jpg" alt="Senior Two creative dance competition, 2026, Light High School Seguku" width="1280" height="574" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Two creative dance competition, 2026</span>
+          </a>
+
+          <a href="images/gallery/groups-singoff-2026-s1-v1.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Senior One class in uniform at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior One class in uniform at the 2026 Sing-off">
+            <img src="images/gallery/groups-singoff-2026-s1-v1.jpg" alt="Senior One class in uniform at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior One class in uniform at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2026-s5-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Five in red polos at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Five in red polos at the 2026 Sing-off">
+            <img src="images/gallery/arts-singoff-2026-s5-v2.jpg" alt="Senior Five in red polos at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Five in red polos at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/arts-creative-dance-s3-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Three creative dance competition, 2026; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Three creative dance competition, 2026">
+            <img src="images/gallery/arts-creative-dance-s3-v3.jpg" alt="Senior Three creative dance competition, 2026, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Three creative dance competition, 2026</span>
+          </a>
+
+          <a href="images/gallery/arts-drama-mdd-2025-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: A drama performance on the school stage at MDD 2025; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: A drama performance on the school stage at MDD 2025">
+            <img src="images/gallery/arts-drama-mdd-2025-v2.jpg" alt="A drama performance on the school stage at MDD 2025, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">A drama performance on the school stage at MDD 2025</span>
+          </a>
+
+          <a href="images/gallery/sports-kit-singoff-s6-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Six in red school jerseys at the Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Six in red school jerseys at the Sing-off">
+            <img src="images/gallery/sports-kit-singoff-s6-v2.jpg" alt="Senior Six in red school jerseys at the Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Six in red school jerseys at the Sing-off</span>
+          </a>
+
+          <a href="images/gallery/clubs-pathfinder-parade-2024-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="clubs" data-glightbox="title: Pathfinder Club parade with the school brass band, 2024; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Pathfinder Club parade with the school brass band, 2024">
+            <img src="images/gallery/clubs-pathfinder-parade-2024-v2.jpg" alt="Pathfinder Club parade with the school brass band, 2024, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Pathfinder Club parade with the school brass band, 2024</span>
+          </a>
+
+          <a href="images/gallery/celebrations-mdd-2024-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: A dance performance at MDD 2024; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: A dance performance at MDD 2024">
+            <img src="images/gallery/celebrations-mdd-2024-v2.jpg" alt="A dance performance at MDD 2024, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">A dance performance at MDD 2024</span>
+          </a>
+
+          <a href="images/gallery/groups-singoff-2026-s3-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Senior Three class in full uniform at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Three class in full uniform at the 2026 Sing-off">
+            <img src="images/gallery/groups-singoff-2026-s3-v2.jpg" alt="Senior Three class in full uniform at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Three class in full uniform at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2025-s5-white-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Students in white blouses and bow ties at the 2025 evening Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Students in white blouses and bow ties at the 2025 evening Sing-off">
+            <img src="images/gallery/arts-singoff-2025-s5-white-v2.jpg" alt="Students in white blouses and bow ties at the 2025 evening Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Students in white blouses and bow ties at the 2025 evening Sing-off</span>
+          </a>
+
+          <a href="images/gallery/groups-choir-sweaters-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Students in navy school sweaters singing as a choir; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Students in navy school sweaters singing as a choir">
+            <img src="images/gallery/groups-choir-sweaters-v3.jpg" alt="Students in navy school sweaters singing as a choir, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Students in navy school sweaters singing as a choir</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2026-s4-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Four act out their song at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Four act out their song at the 2026 Sing-off">
+            <img src="images/gallery/arts-singoff-2026-s4-v2.jpg" alt="Senior Four act out their song at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Four act out their song at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/celebrations-mdd-2025-baganda-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: Baganda traditional dance at MDD 2025; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Baganda traditional dance at MDD 2025">
+            <img src="images/gallery/celebrations-mdd-2025-baganda-v2.jpg" alt="Baganda traditional dance at MDD 2025, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Baganda traditional dance at MDD 2025</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2025-s5-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Five at the 2025 evening Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Five at the 2025 evening Sing-off">
+            <img src="images/gallery/arts-singoff-2025-s5-v2.jpg" alt="Senior Five at the 2025 evening Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Five at the 2025 evening Sing-off</span>
+          </a>
+
+          <a href="images/gallery/groups-choir-kajjansi-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: The choir in uniform at a church service in Kajjansi; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: The choir in uniform at a church service in Kajjansi">
+            <img src="images/gallery/groups-choir-kajjansi-v3.jpg" alt="The choir in uniform at a church service in Kajjansi, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">The choir in uniform at a church service in Kajjansi</span>
+          </a>
+
+          <a href="images/gallery/celebrations-central-day-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: Students in traditional Baganda dress on Central Day; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Students in traditional Baganda dress on Central Day">
+            <img src="images/gallery/celebrations-central-day-v2.jpg" alt="Students in traditional Baganda dress on Central Day, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Students in traditional Baganda dress on Central Day</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2025-s2-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Two at the 2025 evening Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Two at the 2025 evening Sing-off">
+            <img src="images/gallery/arts-singoff-2025-s2-v2.jpg" alt="Senior Two at the 2025 evening Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Two at the 2025 evening Sing-off</span>
+          </a>
+
+          <a href="images/gallery/groups-singoff-s3-class-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Senior Three class in uniform at the Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Three class in uniform at the Sing-off">
+            <img src="images/gallery/groups-singoff-s3-class-v2.jpg" alt="Senior Three class in uniform at the Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Three class in uniform at the Sing-off</span>
+          </a>
+
+          <a href="images/gallery/sports-kit-creative-dance-2026-s4-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Four in red school sports kit at the 2026 creative dance; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Four in red school sports kit at the 2026 creative dance">
+            <img src="images/gallery/sports-kit-creative-dance-2026-s4-v2.jpg" alt="Senior Four in red school sports kit at the 2026 creative dance, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Four in red school sports kit at the 2026 creative dance</span>
+          </a>
+
+          <a href="images/gallery/clubs-pathfinder-drill-2025-v2.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="clubs" data-glightbox="title: Pathfinder Club drill display, 2025; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Pathfinder Club drill display, 2025">
+            <img src="images/gallery/clubs-pathfinder-drill-2025-v2.jpg" alt="Pathfinder Club drill display, 2025, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Pathfinder Club drill display, 2025</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2026-s2-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Two perform at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Two perform at the 2026 Sing-off">
+            <img src="images/gallery/arts-singoff-2026-s2-v3.jpg" alt="Senior Two perform at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Two perform at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/groups-singoff-2026-s1-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Senior One class in uniform at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior One class in uniform at the 2026 Sing-off">
+            <img src="images/gallery/groups-singoff-2026-s1-v3.jpg" alt="Senior One class in uniform at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior One class in uniform at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/clubs-pathfinder-parade-2024-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="clubs" data-glightbox="title: Pathfinder Club parade with the school brass band, 2024; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Pathfinder Club parade with the school brass band, 2024">
+            <img src="images/gallery/clubs-pathfinder-parade-2024-v3.jpg" alt="Pathfinder Club parade with the school brass band, 2024, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Pathfinder Club parade with the school brass band, 2024</span>
+          </a>
+
+          <a href="images/gallery/celebrations-mdd-2024-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: A dance performance at MDD 2024; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: A dance performance at MDD 2024">
+            <img src="images/gallery/celebrations-mdd-2024-v3.jpg" alt="A dance performance at MDD 2024, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">A dance performance at MDD 2024</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2025-s5-white-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Students in white blouses and bow ties at the 2025 evening Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Students in white blouses and bow ties at the 2025 evening Sing-off">
+            <img src="images/gallery/arts-singoff-2025-s5-white-v3.jpg" alt="Students in white blouses and bow ties at the 2025 evening Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Students in white blouses and bow ties at the 2025 evening Sing-off</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2026-s4-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Four act out their song at the 2026 Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Four act out their song at the 2026 Sing-off">
+            <img src="images/gallery/arts-singoff-2026-s4-v3.jpg" alt="Senior Four act out their song at the 2026 Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Four act out their song at the 2026 Sing-off</span>
+          </a>
+
+          <a href="images/gallery/celebrations-central-day-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="celebrations" data-glightbox="title: Students in traditional Baganda dress on Central Day; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Students in traditional Baganda dress on Central Day">
+            <img src="images/gallery/celebrations-central-day-v3.jpg" alt="Students in traditional Baganda dress on Central Day, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Students in traditional Baganda dress on Central Day</span>
+          </a>
+
+          <a href="images/gallery/arts-singoff-2025-s2-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Two at the 2025 evening Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Two at the 2025 evening Sing-off">
+            <img src="images/gallery/arts-singoff-2025-s2-v3.jpg" alt="Senior Two at the 2025 evening Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Two at the 2025 evening Sing-off</span>
+          </a>
+
+          <a href="images/gallery/groups-singoff-s3-class-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="groups" data-glightbox="title: Senior Three class in uniform at the Sing-off; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Three class in uniform at the Sing-off">
+            <img src="images/gallery/groups-singoff-s3-class-v3.jpg" alt="Senior Three class in uniform at the Sing-off, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Three class in uniform at the Sing-off</span>
+          </a>
+
+          <a href="images/gallery/sports-kit-creative-dance-2026-s4-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="arts" data-glightbox="title: Senior Four in red school sports kit at the 2026 creative dance; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Senior Four in red school sports kit at the 2026 creative dance">
+            <img src="images/gallery/sports-kit-creative-dance-2026-s4-v3.jpg" alt="Senior Four in red school sports kit at the 2026 creative dance, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Senior Four in red school sports kit at the 2026 creative dance</span>
+          </a>
+
+          <a href="images/gallery/clubs-pathfinder-drill-2025-v3.jpg" class="gallery-item glightbox" data-gallery="lhs-gallery" data-category="clubs" data-glightbox="title: Pathfinder Club drill display, 2025; description: From the school&rsquo;s official YouTube channel" aria-label="View larger image: Pathfinder Club drill display, 2025">
+            <img src="images/gallery/clubs-pathfinder-drill-2025-v3.jpg" alt="Pathfinder Club drill display, 2025, Light High School Seguku" width="1280" height="720" loading="lazy" decoding="async" />
+            <span class="gallery-caption">Pathfinder Club drill display, 2025</span>
+          </a>
         </div>
 
         <div class="note-box mt-4" data-aos="fade-up">
@@ -403,6 +670,123 @@
     </section>
 
     
+    <!-- School videos (C-LHS-005) -->
+    <section class="section bg-cream" id="videos" aria-labelledby="videos-title">
+      <div class="container">
+        <div class="row align-items-end mb-4">
+          <div class="col-lg-8" data-aos="fade-up">
+            <span class="eyebrow">Watch</span>
+            <h2 class="section-title" id="videos-title">School life <span>on video</span></h2>
+            <p class="section-subtitle">Sing-offs, creative dance, Pathfinder parades, sports and celebrations, straight from the school&rsquo;s official YouTube channel. Tap a video to play it here.</p>
+          </div>
+          <div class="col-lg-4 text-lg-end mt-3 mt-lg-0" data-aos="fade-up">
+            <a href="https://www.youtube.com/@lighthighschoolseguku8284" target="_blank" rel="noopener" class="btn-outline-brand btn-sm-custom"><i class="fa-brands fa-youtube"></i> All videos on YouTube</a>
+          </div>
+        </div>
+        <div class="video-grid">
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="s8zKMvKWxDU" data-title="Senior Four creative dance competition, 2026" aria-label="Play video: Senior Four creative dance competition, 2026">
+                <img src="images/gallery/sports-kit-creative-dance-2026-s4-v2.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>Senior Four creative dance competition, 2026<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=s8zKMvKWxDU" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="MMC0U66N3KQ" data-title="Senior Three class Sing-off, 2026" aria-label="Play video: Senior Three class Sing-off, 2026">
+                <img src="images/gallery/groups-singoff-2026-s3-v2.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>Senior Three class Sing-off, 2026<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=MMC0U66N3KQ" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="eNFbDtkVC38" data-title="Netball at Light High School" aria-label="Play video: Netball at Light High School">
+                <img src="images/gallery/sports-netball-match-v1.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>Netball at Light High School<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=eNFbDtkVC38" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="HypRqzWYYLI" data-title="Pathfinder Club parade and brass band" aria-label="Play video: Pathfinder Club parade and brass band">
+                <img src="images/gallery/clubs-pathfinder-parade-2024-v2.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>Pathfinder Club parade and brass band<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=HypRqzWYYLI" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="n6OKmp9IrNY" data-title="Central Day celebration" aria-label="Play video: Central Day celebration">
+                <img src="images/gallery/celebrations-central-day-v3.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>Central Day celebration<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=n6OKmp9IrNY" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="Wm6pb6KAO7I" data-title="Baganda traditional dance" aria-label="Play video: Baganda traditional dance">
+                <img src="images/gallery/celebrations-mdd-2025-baganda-v1.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>Baganda traditional dance<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=Wm6pb6KAO7I" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="sOLmuxJQ1X0" data-title="Pathfinder Club drill display, 2025" aria-label="Play video: Pathfinder Club drill display, 2025">
+                <img src="images/gallery/clubs-pathfinder-drill-2025-v1.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>Pathfinder Club drill display, 2025<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=sOLmuxJQ1X0" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="QQhhPH6yC-Q" data-title="Evening Sing-off, 2025" aria-label="Play video: Evening Sing-off, 2025">
+                <img src="images/gallery/arts-singoff-2025-s5-white-v1.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>Evening Sing-off, 2025<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=QQhhPH6yC-Q" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
+          <figure class="video-card" data-aos="fade-up">
+            <div class="video-frame">
+              <button type="button" class="video-play" data-yt="WMeNnyo4WW4" data-title="Jesus Iye live by the school choir and band" aria-label="Play video: Jesus Iye live by the school choir and band">
+                <img src="images/gallery/groups-choir-sweaters-v3.jpg" alt="" width="1280" height="720" loading="lazy" decoding="async" />
+                <span class="video-play-icon" aria-hidden="true"><i class="fa-solid fa-play"></i></span>
+              </button>
+            </div>
+            <figcaption>&ldquo;Jesus Iye&rdquo; live by the school choir and band<small>Plays from the school&rsquo;s YouTube channel &middot; <a href="https://www.youtube.com/watch?v=WMeNnyo4WW4" target="_blank" rel="noopener">Open on YouTube</a></small></figcaption>
+          </figure>
+        </div>
+
+        <div class="tiktok-panel" data-aos="fade-up">
+          <div class="row align-items-center mb-3">
+            <div class="col-md-8">
+              <span class="eyebrow">Latest on TikTok</span>
+              <h3 class="h4 mb-1">Fresh from @lighthighschoolseguku</h3>
+              <p class="text-muted-custom mb-0">This feed comes from the school&rsquo;s official TikTok account and shows the newest posts as soon as they go up.</p>
+            </div>
+            <div class="col-md-4 text-md-end mt-3 mt-md-0">
+              <a href="https://www.tiktok.com/@lighthighschoolseguku" target="_blank" rel="noopener" class="btn-outline-brand btn-sm-custom"><i class="fa-brands fa-tiktok"></i> Open TikTok</a>
+            </div>
+          </div>
+          <div class="tiktok-feed" id="tiktokFeed">
+            <blockquote class="tiktok-embed" cite="https://www.tiktok.com/@lighthighschoolseguku" data-unique-id="lighthighschoolseguku" data-embed-type="creator" style="max-width:780px; min-width:288px;">
+              <section><a target="_blank" rel="noopener" href="https://www.tiktok.com/@lighthighschoolseguku"><i class="fa-brands fa-tiktok" aria-hidden="true"></i> Watch the latest posts from @lighthighschoolseguku</a></section>
+            </blockquote>
+          </div>
+        </div>
+      </div>
+    </section>
+
   <section class="cta-banner section-sm has-photo" style="--band-img:url('/images/gallery/arts-singoff-2025-s4.jpg')">
     <div class="container">
       <div class="row align-items-center g-4">

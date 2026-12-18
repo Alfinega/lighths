@@ -2,6 +2,29 @@
    Light High School Seguku — Main JavaScript
    ============================================================ */
 
+/* ---------- Page loader (C-LHS-005) ----------
+   Kept apart from the rest so an error further down can never leave
+   the loader on screen. CSS also clears it after 7 seconds. */
+(function () {
+  'use strict';
+  var loader = document.getElementById('pageLoader');
+  if (!loader) return;
+  var done = false;
+  function hide() {
+    if (done) return;
+    done = true;
+    loader.classList.add('is-done');
+    loader.setAttribute('aria-hidden', 'true');
+    setTimeout(function () { if (loader.parentNode) loader.parentNode.removeChild(loader); }, 600);
+  }
+  if (document.readyState === 'complete') hide();
+  else window.addEventListener('load', hide);
+  /* Slow networks: never hold the page longer than 4 seconds after the HTML is ready. */
+  document.addEventListener('DOMContentLoaded', function () { setTimeout(hide, 4000); });
+  /* Back/forward cache restores the page as it was; make sure the loader is gone. */
+  window.addEventListener('pageshow', function (e) { if (e.persisted) hide(); });
+})();
+
 (function () {
   'use strict';
 
@@ -452,5 +475,44 @@
         /* Clipboard may be unavailable on non-HTTPS origins — ignore */
       }
     });
+  }
+
+  /* ---------- School videos (C-LHS-005) ----------
+     A poster button stands in for each YouTube video, so nothing loads
+     from YouTube until someone chooses to play it. */
+  $$('.video-play[data-yt]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const id = btn.getAttribute('data-yt');
+      if (!/^[A-Za-z0-9_-]{11}$/.test(id)) return;
+      const title = btn.getAttribute('data-title') || 'Light High School Seguku video';
+      const frame = document.createElement('iframe');
+      frame.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&rel=0&modestbranding=1&playsinline=1';
+      frame.title = title;
+      frame.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+      frame.allowFullscreen = true;
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      btn.replaceWith(frame);
+    });
+  });
+
+  /* The official TikTok feed loads only when its panel comes near the screen. */
+  const tiktokFeed = $('#tiktokFeed');
+  if (tiktokFeed) {
+    const loadTikTok = () => {
+      if (tiktokFeed.dataset.loaded) return;
+      tiktokFeed.dataset.loaded = '1';
+      const script = document.createElement('script');
+      script.src = 'https://www.tiktok.com/embed.js';
+      script.async = true;
+      document.body.appendChild(script);
+    };
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver((entries) => {
+        if (entries.some((entry) => entry.isIntersecting)) { io.disconnect(); loadTikTok(); }
+      }, { rootMargin: '400px 0px' });
+      io.observe(tiktokFeed);
+    } else {
+      loadTikTok();
+    }
   }
 })();
