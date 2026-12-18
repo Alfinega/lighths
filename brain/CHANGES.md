@@ -33,3 +33,5 @@ Files: images/gallery/ (14 new JPGs), gallery.html, index.html, student-life.htm
 Rationale: D-LHS-006. Owner's request 2026-12-18 with the headteacher's permission.
 Risks: R-LHS-005, R-LHS-006.
 Verification: V-LHS-008.
+
+Amendment 2026-12-18: C-LHS-003 verification is recorded as V-LHS-009 (V-LHS-008 was already taken).

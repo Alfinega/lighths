@@ -16,3 +16,6 @@
 - [ ] Owner's yes before merging into alffy
 - [ ] Headteacher review of brain/PHOTO-SOURCES.md
 - [ ] Ask Kawowo Sports for permission to keep their three photos
+
+## Amendment · 2026-12-18
+- [x] On-screen check on the preview: done as V-LHS-009 (not V-LHS-008).
