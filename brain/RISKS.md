@@ -17,3 +17,6 @@ Three football photos belong to Kawowo Sports (one by David Isabirye). They are 
 
 ## R-LHS-006 (2026-12-18): Photos of minors
 Headteacher's permission was given verbally to the owner. Thumbnails carry the school's own text overlays (event titles, "Light High School Seguku"). If a parent objects, remove the photo and its entries using brain/PHOTO-SOURCES.md.
+
+## R-LHS-007 (2026-12-18): Fewer than 100 good photos
+He asked for about 100. After the quality, naming and modesty filters there are 51 on the site (22 + 29). The rest of the YouTube channel is used up or filtered out; TikTok frames failed the quality bar; Facebook and Instagram need a sign-in. More would need the school to share original photos (for example from the school phone or a photographer), which would also be sharper than video stills.
