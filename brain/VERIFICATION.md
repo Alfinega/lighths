@@ -42,3 +42,8 @@ Preview: deployment dpl_3VcqPLekgDMdXJzy2MeMtQzNLtEu (branch `photos`, commit 9a
 
 ## Amendment · 2026-12-18
 - The "Verification: V-LHS-008" line under C-LHS-003 in CHANGES.md and the TASKS.md item "On-screen check on the preview (V-LHS-008)" should read V-LHS-009, because V-LHS-008 was already used for the PR #1 production check.
+
+## V-LHS-010 (2026-12-18, appended)
+- Production check after PR #2 squash merge (alffy e49ba99, Vercel dpl_5EvQdaJxAKtFWMmNi7MdHevwqmtm READY).
+- Browser load of https://lighths.dev.alfinega.com/gallery.html at 11:15 UTC: page loads, filter bar present, 22 gallery items listed (14 new + 8 older), credit note present. VERIFIED.
+- Home mosaic and student life mosaics on production: NOT VERIFIED (only checked on preview, V-LHS-009).

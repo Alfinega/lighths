@@ -19,3 +19,8 @@
 
 ## Amendment · 2026-12-18
 - [x] On-screen check on the preview: done as V-LHS-009 (not V-LHS-008).
+
+## Amendment 2026-12-18 11:15 UTC
+- Work stopped at 07:38 UTC (account usage limit) and resumed at 11:14 UTC, after the 13:00 Kampala presentation.
+- Not done: TikTok photo batches toward ~100, and photo backgrounds/hero sections across the site (asked 07:37 UTC). Waiting on the owner to say whether to continue now.
+- One TikTok frame test worked (video poster element screenshot from the Football playlist); TikTok profile grid needs a login, playlists load without one.
