@@ -17,3 +17,6 @@ News cards had icon placeholders. No photo is known to match each story, so a ph
 
 ## D-LHS-006 (2026-12-18): Which student photos may go on the site
 Only the school's own official channels (YouTube, Facebook, Instagram, TikTok) and press coverage of school events. Never students' or parents' personal accounts. No student names anywhere in captions or alt text, even where the source names them. Modest images only. Every photo is listed in brain/PHOTO-SOURCES.md so the headteacher can review or remove it. Press photos are credited on the page.
+
+## D-LHS-007 (2026-12-18): How photos are used as backgrounds
+Photos sit behind text only under a dark green overlay (at least 0.82 opacity where the heading sits), so contrast stays readable whatever the photo. Gallery files are reused for backgrounds (no second copy), passed in with an inline custom property so each page can pick its own photo without new CSS. One full-bleed motto band on the home page, not more, to keep the page calm. Names on uniforms are blurred or the photo is left out (extends D-LHS-006).

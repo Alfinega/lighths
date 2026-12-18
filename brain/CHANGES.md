@@ -35,3 +35,14 @@ Risks: R-LHS-005, R-LHS-006.
 Verification: V-LHS-008.
 
 Amendment 2026-12-18: C-LHS-003 verification is recorded as V-LHS-009 (V-LHS-008 was already taken).
+
+## C-LHS-004 · 2026-12-18 · Photo batch 2 and photo-led page headers
+Files: images/gallery/ (29 new JPGs, 42 to 138 KB), gallery.html, index.html, about.html, academics.html, admissions.html, contact.html, news.html, student-life.html, css/style.css, brain/PHOTO-SOURCES.md
+- gallery.html: 51 photos (was 22). New items are choir and uniform shots (Clubs & Uniform), 2025 and 2026 Sing-off and creative dance (Music, Dance & Drama), MDD and Central Day (Celebrations).
+- Every inner page header (.page-hero) now has a school photograph behind a dark green overlay, set per page with an inline --hero-img custom property and a root-relative URL. Phone widths get a flatter, darker overlay.
+- CTA banners on about, academics, gallery, news and student-life carry a photo (--band-img).
+- index.html: the hero gets a faint choir photo behind the existing split layout; the Achievements band gets the football trophies photo; new full-bleed motto band ("Creativity is the way forward") after the photo mosaic, fixed background on desktop only, off for reduced motion.
+- css/style.css: appended the C-LHS-004 block (.has-photo variants, .photo-band).
+Rationale: owner asked 2026-12-18 to "flood the website professionally" with the photos, including backgrounds and hero sections, then "Keep going" after the presentation. D-LHS-007.
+Risks: R-LHS-006 (minors), R-LHS-007 (photo count short of 100).
+Verification: V-LHS-011 (preview), V-LHS-012 (production).

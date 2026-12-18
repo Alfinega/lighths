@@ -14,3 +14,8 @@
 
 ## S-LHS-003 · 2026-12-18 · Before the photo update (C-LHS-003)
 - alffy at 1ce207c (live). Photo work on branch photos, not live yet.
+
+## S-LHS-004 · 2026-12-18 · Before photo batch 2 (C-LHS-004)
+- alffy at 45499c2 (live), production deployment dpl_5EvQdaJxAKtFWMmNi7MdHevwqmtm (e49ba99 content).
+- Revert path: roll back to that deployment in Vercel, or `git revert` the batch 2 merge commit on alffy.
+- Approval: his standing words 2026-12-18 "Always put everything live" and, after the presentation, "Keep going".
