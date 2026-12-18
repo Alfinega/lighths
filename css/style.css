@@ -1938,3 +1938,12 @@ html [data-aos^="zoom"]:not(.aos-animate) { transform: translate3d(0, 14px, 0); 
 .tiktok-feed blockquote.tiktok-embed section a:hover,
 .tiktok-feed blockquote.tiktok-embed section a:focus-visible { background: #14523a; transform: translateY(-1px); }
 .tiktok-feed blockquote.tiktok-embed section a i { color: var(--gold); }
+
+/* ===== C-LHS-007 · 2026-12-18 · Stacked cards in one column =====
+   Cards use height:100% so side-by-side cards line up. When a column holds
+   more than one item (contact sidebar, admissions help column, home
+   admissions column), each card took the full column height and the stack
+   ran past the footer. Cards that share a column size to their content. */
+[class*="col"] > :is(.info-panel, .feature-card, .programme-card, .news-card, .quote-card, .result-card, .value-card, .leader-card, .contact-card):not(:only-child) {
+  height: auto;
+}
