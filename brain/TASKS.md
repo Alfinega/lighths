@@ -56,3 +56,10 @@
 - [x] Scan every page for the same pattern: also fixed admissions and home.
 - [x] Check at desktop (1366) and phone (500) widths on the preview (V-LHS-017).
 - [x] Merge to alffy and check production (V-LHS-018).
+
+## 2026-12-18 (Google Maps embed, C-LHS-008)
+- [x] Replace the OpenStreetMap map on contact.html with the owner's Google Maps embed (src unchanged).
+- [x] Make it full width, 450px desktop and 320px phone, lazy loaded.
+- [x] Point "Get Directions" to Google Maps.
+- [x] Check other pages for maps: none besides contact.html.
+- [x] Check preview (V-LHS-019) and production (V-LHS-020).

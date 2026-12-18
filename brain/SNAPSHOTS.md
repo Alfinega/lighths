@@ -28,3 +28,6 @@ Before: production dpl_J1NHZEXaKwQwKQ5rBjKK6NP8VNxS (alffy 37de8b7). After: dpl_
 
 ## S-LHS-007 · 2026-12-18 · Before and after the stacked cards fix (C-LHS-007)
 Before: production dpl_CAfnxYBFyDBTqhtX7HPNDF6mZnMY (alffy 39579da). After: dpl_2ejHLPcx6UDL9xqg83ADnzgHVQef (alffy 8c52b87). To revert: promote the "before" deployment in Vercel, or revert commit 8c52b87 on alffy.
+
+## S-LHS-008 · 2026-12-18 · Before and after the Google Maps embed (C-LHS-008)
+Before: production dpl_B4AmidVrwi33PUYgq88emZVTZcDL (alffy 79793ca). After: dpl_NsgwpTVVia2YG3SXn3cddwVThrLc (alffy ece39ce). To revert: promote the "before" deployment in Vercel, or revert commit ece39ce on alffy.

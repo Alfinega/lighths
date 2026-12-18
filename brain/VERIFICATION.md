@@ -109,3 +109,16 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - Vercel production deployment dpl_2ejHLPcx6UDL9xqg83ADnzgHVQef READY. VERIFIED.
 - https://lighths.dev.alfinega.com/contact.html at 1366x768: sidebar ends at the "Follow us" card, then the map, then the footer, with no white box below. VERIFIED (cloud browser screenshots).
 - Revert path: promote dpl_CAfnxYBFyDBTqhtX7HPNDF6mZnMY in Vercel, or `git revert 8c52b87` on alffy.
+
+## V-LHS-019 · 2026-12-18 · Preview of PR #7 (dpl_37KPsruNF9AKNzecaTzLyX6275DY)
+- Preview needed a Vercel share link this time (it redirected to the Vercel login without one).
+- contact.html at 1366x768: Google map shows the "Light High School Sseguku" pin with its place card, full width of the card; the footer follows cleanly with nothing below it. VERIFIED (cloud browser screenshots).
+- contact.html at 500x900: map full width of the screen at about 320px tall, then the footer. VERIFIED (screenshot).
+- "Get Directions" href is https://www.google.com/maps/dir/?api=1&destination=Light%20High%20School%20Sseguku. VERIFIED (page snapshot). Clicking it was not tried. NOT VERIFIED.
+- The Google map rendered in the cloud browser (the old OpenStreetMap map needed WebGL and did not). VERIFIED.
+
+## V-LHS-020 · 2026-12-18 · Production after PR #7 squash merge (alffy ece39ce)
+- Vercel production deployment dpl_NsgwpTVVia2YG3SXn3cddwVThrLc READY. VERIFIED.
+- https://lighths.dev.alfinega.com/contact.html at 1366x768: Google map with the school's pin shows above the footer, footer clean. VERIFIED (cloud browser screenshots).
+- Revert path: promote dpl_B4AmidVrwi33PUYgq88emZVTZcDL in Vercel, or `git revert ece39ce` on alffy.
+- Approval: his standing words 2026-12-18 "Always put everything live", and his embed with "utilise".

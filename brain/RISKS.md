@@ -32,3 +32,6 @@ The six cards in student-life.html#beyond restate the school's own TikTok and Yo
 
 ## Amendment to R-LHS-006 (2026-12-18)
 Batch 4 rejected several party stills on modesty grounds (strapless and off-shoulder gowns, crop tops, a cut-out top). The choir photo has three names blurred; a parent could still recognise faces, as with every photo.
+
+## R-LHS-010 (2026-12-18): Google Maps is a third-party embed
+The contact page now loads the map from Google. Visitors' browsers contact Google (and Google may set cookies) when the map scrolls into view; loading="lazy" delays this until then. If Google changes or removes the place, the map card shows whatever Google returns. The place card currently says "No reviews"; the school can claim the listing on Google to manage it.

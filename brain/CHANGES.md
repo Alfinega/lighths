@@ -80,3 +80,16 @@ Files: css/style.css (rule appended at the end)
 Rationale: owner asked "Fix it, check every page at desktop and phone sizes for the same problem, push live".
 Risks: none new; the rule only loosens height on stacked cards.
 Verification: V-LHS-017 (preview), V-LHS-018 (production).
+
+## C-LHS-008 · 2026-12-18 · Google Maps embed on the contact page
+Files: contact.html (map section and the "Get Directions" link), css/style.css (block appended at the end)
+- Owner sent at 14:36 UTC the Google Maps embed for "Light High School Sseguku" with the word "utilise". The OpenStreetMap iframe in the contact page's map section was replaced with his embed. The src is exactly as he gave it.
+- The iframe keeps his loading="lazy", allowfullscreen and referrerpolicy, and has a descriptive title for screen readers.
+- "Get Directions" in the Find us card now opens Google Maps directions to "Light High School Sseguku" (it pointed at OpenStreetMap).
+- CSS: the map card sizes to the iframe; the iframe is full width of its card, 450px tall on desktop and 320px on phones (below 768px).
+- Other places: a search of all pages found the map only on contact.html. Other pages give the location as text (address in the top bar and footer), so nothing else changed.
+- The "Coordinates 0.2313° N, 32.5384° E" line was kept; Google's own map centre for the place is 0.23144, 32.53819, which agrees to within about 30 m.
+- PR #7 (branch google-map, commit 9acb247), squash-merged to alffy as ece39ce.
+Rationale: owner's embed and "utilise"; coordinator brief asked for the contact page and anywhere else the location shows.
+Risks: R-LHS-010.
+Verification: V-LHS-019 (preview), V-LHS-020 (production).
