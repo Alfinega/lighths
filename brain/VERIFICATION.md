@@ -14,3 +14,6 @@ No browser binaries in the environment; Vercel preview is behind Vercel sign-in.
 
 ## V-LHS-005 (2026-12-18): Forms (admissions, contact): NOT VERIFIED
 Unchanged PHP and form markup; not exercised in this change.
+
+## V-LHS-006 (2026-12-18): Vercel preview build: VERIFIED
+Deployment dpl_HNuL3xJSn3NJE9pzNrVUtBJEQ84R for commit 6408138 on ui-refresh reached READY. Branch alias lighths-git-ui-refresh-alffy-alfinega.vercel.app. Behind Vercel sign-in, so not viewed (see V-LHS-004).

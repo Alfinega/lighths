@@ -8,3 +8,6 @@ The new fonts load from Google Fonts. If blocked, the site falls back to Georgia
 
 ## R-LHS-003 (2026-12-18): Gallery photos were recompressed
 Originals are in git history (commit d0466f6). Quality 80 should not be visible, but has not been compared on screen.
+
+## R-LHS-004 (2026-12-18): brain/ is readable on Vercel builds
+brain/.htaccess only works on Apache (cPanel). The Vercel "lighths" project serves brain/*.md as plain files. The repo is already public and the notes hold no secrets, so the impact is low.
