@@ -26,3 +26,9 @@ YouTube cards show a local still and only load the youtube-nocookie player when 
 
 ## D-LHS-009 (2026-12-18): TikTok used for facts, not stills; no new party filter
 Every TikTok frame checked in batch 4 failed the quality bar (soft, text overlays, watermark, portrait), so TikTok is the source for text only: event names and dates stated in the school's own captions and playlists. Only one party photo (Prom 2023) passed the quality and modesty filters, so it sits under Celebrations rather than a new "Parties" filter with one item. Facts on the site are worded as what the school runs, with no names, phone numbers, view or follower counts.
+
+## D-LHS-010 (2026-12-21): Poster palette replaces the editorial look
+Supersedes D-LHS-003 and the green overlay in D-LHS-007. Sampled from the poster: navy #142863, gold #feb916, paper grey; burgundy #a3173a from the uniform tie. Gold carries fills, never small text on white. Bold League Spartan headings match the poster lettering.
+
+## D-LHS-011 (2026-12-21): Structured data is generated from visible text
+tools/build-seo.py reads titles, descriptions and FAQs from the pages, so search data cannot say something the page does not. BASE in that script holds the domain; change it (and llms.txt) and re-run when the school's own domain is ready.

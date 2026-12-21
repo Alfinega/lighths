@@ -8,3 +8,8 @@
 - PHP: config.php (settings), lib/bootstrap.php (helpers), lib/PHPMailer, api/admissions.php, api/contact.php, api/health.php, admin.php (dashboard), data/ (stored submissions, protected by .htaccess).
 - images/logo.jpeg, images/gallery/school-01..08.jpg (real school archive photos).
 - brain/: these notes. brain/.htaccess denies web access on Apache.
+
+## 2026-12-21 (C-LHS-009)
+- css/style.css: fonts at the top, "POSTER THEME" block near the end is the current look. Colour variables are --navy-*, --gold, --burgundy.
+- tools/build-seo.py writes the block between seo:start and seo:end in each page, plus sitemap.xml and robots.txt. Do not edit those by hand. tools/ is not deployed.
+- llms.txt is hand-written; update it when fees or contacts change.

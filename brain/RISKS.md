@@ -35,3 +35,18 @@ Batch 4 rejected several party stills on modesty grounds (strapless and off-shou
 
 ## R-LHS-010 (2026-12-18): Google Maps is a third-party embed
 The contact page now loads the map from Google. Visitors' browsers contact Google (and Google may set cookies) when the map scrolls into view; loading="lazy" delays this until then. If Google changes or removes the place, the map card shows whatever Google returns. The place card currently says "No reviews"; the school can claim the listing on Google to manage it.
+
+## R-LHS-011 (2026-12-21): Canonical domain is a development address
+Search tags point to lighths.dev.alfinega.com. If the school gets its own domain, re-run tools/build-seo.py with the new BASE and redirect the old address, or rankings stay with the dev address.
+
+## R-LHS-012 (2026-12-21): Two identifiable students lead the site
+The photo comes from the school's own published poster. Written permission from the school (and parents) for website and share-image use is NOT recorded. To remove: images/brand/students-admissions.webp, images/brand/share-card.jpg and the hero figure in index.html.
+
+## R-LHS-013 (2026-12-21): Online forms still do not run on Vercel
+Live hosting has no PHP, so SEO traffic would reach a form that cannot submit. SMTP is unset and admin_password is still the public default. Fix before promoting the site.
+
+## R-LHS-014 (2026-12-21): Search and AI visibility is not guaranteed
+Tags make the site readable; they do not guarantee ranking, rich results or AI citations. llms.txt is optional and not known to be used by major engines.
+
+## Amendment to R-LHS-002 (2026-12-21)
+Closed: fonts are now served from the site.

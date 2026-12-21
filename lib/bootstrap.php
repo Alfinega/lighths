@@ -200,19 +200,19 @@ function email_layout(string $title, string $intro, string $rowsHtml, string $fo
 {
     $school = e(lhs_config()['school_name']);
     return '<!DOCTYPE html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"></head>'
-        . '<body style="margin:0;padding:0;background:#f4f6f2;font-family:Arial,Helvetica,sans-serif;color:#12201a;">'
-        . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f4f6f2;padding:24px 12px;"><tr><td align="center">'
-        . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:620px;background:#ffffff;border-radius:12px;overflow:hidden;border:1px solid #e2e8e3;">'
-        . '<tr><td style="background:#0d3b26;padding:26px 28px;color:#ffffff;">'
-        . '<div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#d4a017;font-weight:bold;">' . $school . '</div>'
+        . '<body style="margin:0;padding:0;background:#f2f5fc;font-family:Arial,Helvetica,sans-serif;color:#0b1840;">'
+        . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#f2f5fc;padding:24px 12px;"><tr><td align="center">'
+        . '<table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="max-width:620px;background:#ffffff;border-radius:12px;overflow:hidden;border:1px solid #e2e5ee;">'
+        . '<tr><td style="background:#142863;padding:26px 28px;color:#ffffff;">'
+        . '<div style="font-size:13px;letter-spacing:.12em;text-transform:uppercase;color:#feb916;font-weight:bold;">' . $school . '</div>'
         . '<div style="font-size:22px;font-weight:bold;margin-top:6px;">' . e($title) . '</div>'
         . '</td></tr>'
         . '<tr><td style="padding:26px 28px;">'
         . '<p style="margin:0 0 18px;font-size:15px;line-height:1.65;">' . $intro . '</p>'
         . $rowsHtml
-        . ($footerNote !== '' ? '<p style="margin:20px 0 0;font-size:13px;line-height:1.6;color:#5c6b60;">' . $footerNote . '</p>' : '')
+        . ($footerNote !== '' ? '<p style="margin:20px 0 0;font-size:13px;line-height:1.6;color:#142863;">' . $footerNote . '</p>' : '')
         . '</td></tr>'
-        . '<tr><td style="background:#f7f5ef;padding:16px 28px;font-size:12px;line-height:1.6;color:#5c6b60;">'
+        . '<tr><td style="background:#f7f5ef;padding:16px 28px;font-size:12px;line-height:1.6;color:#142863;">'
         . 'Light High School Seguku · Seguku Hill, off Entebbe Road, Wakiso · P.O. Box 24903 Kampala<br>'
         . '+256 705 199 900 / +256 783 304 150 · lighthighschoolseguku@gmail.com'
         . '</td></tr></table></td></tr></table></body></html>';
@@ -226,8 +226,8 @@ function email_rows(array $rows): string
             continue;
         }
         $html .= '<tr>'
-            . '<td style="padding:8px 10px 8px 0;border-bottom:1px solid #eef2ee;color:#5c6b60;width:38%;vertical-align:top;">' . e((string) $label) . '</td>'
-            . '<td style="padding:8px 0;border-bottom:1px solid #eef2ee; font-weight:bold;vertical-align:top;">' . nl2br(e((string) $value)) . '</td>'
+            . '<td style="padding:8px 10px 8px 0;border-bottom:1px solid #eef1f8;color:#142863;width:38%;vertical-align:top;">' . e((string) $label) . '</td>'
+            . '<td style="padding:8px 0;border-bottom:1px solid #eef1f8; font-weight:bold;vertical-align:top;">' . nl2br(e((string) $value)) . '</td>'
             . '</tr>';
     }
     return $html . '</table>';

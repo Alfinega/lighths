@@ -5,3 +5,7 @@
 - Built and maintained by Alffy (Alfinega). Live at lighths.dev.alfinega.com (cPanel, PHP + Apache). A Vercel project named "lighths" also builds branch previews; PHP forms do not run there.
 - Content rule: every fact on the site comes from the school's own material already in the repo. Nothing about the school is invented.
 - 2026-12-18: being presented to the school by Alffy on this date.
+
+## Amendment 2026-12-21
+- Live hosting is Vercel, not cPanel (V-LHS-007). The PHP forms do not run there.
+- Client feedback 2026-12-21: the site was too dull; use the poster colours.

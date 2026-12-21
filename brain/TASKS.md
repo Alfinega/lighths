@@ -63,3 +63,11 @@
 - [x] Point "Get Directions" to Google Maps.
 - [x] Check other pages for maps: none besides contact.html.
 - [x] Check preview (V-LHS-019) and production (V-LHS-020).
+
+## 2026-12-21 (C-LHS-009)
+- [x] Poster theme, students in hero, SEO/AEO/GEO layer on branch poster-theme-seo
+- [ ] Owner's yes to merge into alffy (goes live)
+- [ ] Written permission for the two students' photo (R-LHS-012)
+- [ ] Working forms, SMTP and a private admin password (R-LHS-013)
+- [ ] School's own domain, then re-run tools/build-seo.py (R-LHS-011)
+- [ ] Google Search Console: verify and submit sitemap.xml; claim the Google Business Profile

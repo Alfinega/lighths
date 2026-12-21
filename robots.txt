@@ -1,4 +1,7 @@
+# Search engines and AI assistants may read the public pages
 User-agent: *
 Allow: /
 Disallow: /admin.php
 Disallow: /api/
+
+Sitemap: https://lighths.dev.alfinega.com/sitemap.xml

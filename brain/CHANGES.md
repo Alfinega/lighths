@@ -93,3 +93,15 @@ Files: contact.html (map section and the "Get Directions" link), css/style.css (
 Rationale: owner's embed and "utilise"; coordinator brief asked for the contact page and anywhere else the location shows.
 Risks: R-LHS-010.
 Verification: V-LHS-019 (preview), V-LHS-020 (production).
+
+## C-LHS-009 · 2026-12-21 · Poster theme, students in the hero, search and AI-answer layer
+Files: css/style.css, all 8 .html pages, admin.php and lib/bootstrap.php (colour values only), fonts/ (new), images/brand/ (new), tools/build-seo.py (new), sitemap.xml (new), llms.txt (new), robots.txt, .vercelignore
+- Theme: every green remapped to navy, gold brightened, burgundy added as the accent, all from the school's admissions poster. Headings are League Spartan; Fraunces removed. Fonts are now served from fonts/, not Google Fonts. CSS variables --green-* renamed --navy-*. A "POSTER THEME" block is appended to css/style.css.
+- Home hero: the two students cut out of the poster, in front of a gold panel, with "Admissions open now". The hero facts list was removed (same facts are in "Admissions at a glance" and the new questions).
+- Home: new "What parents ask us first" section with six questions.
+- WhatsApp link (+256 783 304 150, shown as WhatsApp on the poster) in the footer, home note and phone bar.
+- Search: canonical, social image and structured data on every page; sitemap; llms.txt. School data corrected (24903 is a P.O. box, not a postcode; region is Wakiso District, not Kampala).
+- Wording: "Evidenced subjects include" and "Subjects evidenced in" reworded.
+- Fixed a 12px sideways overflow on phones that was there before this change.
+Rationale: client said the site is too dull and asked for the poster's colours; owner asked for the students' photo and SEO, AEO and GEO (2026-12-21).
+Decisions: D-LHS-010, D-LHS-011. Risks: R-LHS-011 to R-LHS-014. Verification: V-LHS-021.

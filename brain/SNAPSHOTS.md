@@ -31,3 +31,6 @@ Before: production dpl_CAfnxYBFyDBTqhtX7HPNDF6mZnMY (alffy 39579da). After: dpl_
 
 ## S-LHS-008 · 2026-12-18 · Before and after the Google Maps embed (C-LHS-008)
 Before: production dpl_B4AmidVrwi33PUYgq88emZVTZcDL (alffy 79793ca). After: dpl_NsgwpTVVia2YG3SXn3cddwVThrLc (alffy ece39ce). To revert: promote the "before" deployment in Vercel, or revert commit ece39ce on alffy.
+
+## S-LHS-009 · 2026-12-21 · Before the poster theme (C-LHS-009)
+alffy at e7d41af (live). New work on branch poster-theme-seo, not live. To revert after merging: revert the merge commit on alffy.

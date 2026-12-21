@@ -122,3 +122,11 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - https://lighths.dev.alfinega.com/contact.html at 1366x768: Google map with the school's pin shows above the footer, footer clean. VERIFIED (cloud browser screenshots).
 - Revert path: promote dpl_B4AmidVrwi33PUYgq88emZVTZcDL in Vercel, or `git revert ece39ce` on alffy.
 - Approval: his standing words 2026-12-18 "Always put everything live", and his embed with "utilise".
+
+## V-LHS-021 · 2026-12-21 · Local checks for C-LHS-009
+- All 8 pages rendered in Chrome at 1366 and 390 wide and looked at on desktop; home also on phone. VERIFIED (screenshots, CDN files served locally).
+- No sideways overflow on home, admissions and contact at 390. VERIFIED. Others use the same rule: PARTIALLY VERIFIED.
+- Structured data parses as JSON on all 8 pages, one canonical and one h1 each; sitemap parses; script gives the same output when run twice. VERIFIED.
+- PHP syntax of admin.php and lib/bootstrap.php. VERIFIED. Dashboard and email looks: NOT VERIFIED on screen.
+- Google Rich Results Test, Search Console, WhatsApp share preview: NOT VERIFIED (need the live site).
+- Google map and TikTok feed: BLOCKED in the build environment; markup not changed.

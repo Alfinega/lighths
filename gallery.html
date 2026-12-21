@@ -5,12 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Gallery | Light High School Seguku</title>
   <meta name="description" content="Browse photos from Light High School Seguku, including sports, sing-offs, dance and drama, Pathfinder parades, Central Day and students in full school uniform." />
-  <meta name="theme-color" content="#0d3b26" />
+  <meta name="theme-color" content="#142863" />
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Light High School Seguku" />
   <meta property="og:title" content="Gallery | Light High School Seguku" />
   <meta property="og:description" content="Browse photos from Light High School Seguku, including sports, sing-offs, dance and drama, Pathfinder parades, Central Day and students in full school uniform." />
-  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:card" content="summary_large_image" />
   <meta name="twitter:title" content="Gallery | Light High School Seguku" />
   <meta name="twitter:description" content="Browse photos from Light High School Seguku, including sports, sing-offs, dance and drama, Pathfinder parades, Central Day and students in full school uniform." />
 
@@ -18,15 +18,77 @@
   <link rel="apple-touch-icon" href="images/logo.jpeg" />
 
   <!-- Fonts & Vendors -->
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="preload" href="fonts/league-spartan-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
   <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet" />
   <link href="https://cdn.jsdelivr.net/npm/aos@2.3.4/dist/aos.css" rel="stylesheet" />
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/glightbox@3.3.1/dist/css/glightbox.min.css" />
   <link rel="preload" href="images/logo-192.jpg" as="image" />
   <link href="css/style.css" rel="stylesheet" />
+  <!-- seo:start -->
+  <link rel="canonical" href="https://lighths.dev.alfinega.com/gallery.html" />
+  <meta name="robots" content="index, follow, max-image-preview:large" />
+  <meta property="og:url" content="https://lighths.dev.alfinega.com/gallery.html" />
+  <meta property="og:locale" content="en_UG" />
+  <meta property="og:image" content="https://lighths.dev.alfinega.com/images/brand/share-card.jpg" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Two Light High School Seguku students in uniform beside the words Admissions open now" />
+  <meta name="twitter:image" content="https://lighths.dev.alfinega.com/images/brand/share-card.jpg" />
+  <script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "HighSchool",
+   "@id": "https://lighths.dev.alfinega.com/#school",
+   "name": "Light High School Seguku",
+   "url": "https://lighths.dev.alfinega.com/"
+  },
+  {
+   "@type": "CollectionPage",
+   "@id": "https://lighths.dev.alfinega.com/gallery.html#page",
+   "url": "https://lighths.dev.alfinega.com/gallery.html",
+   "name": "Gallery | Light High School Seguku",
+   "description": "Browse photos from Light High School Seguku, including sports, sing-offs, dance and drama, Pathfinder parades, Central Day and students in full school uniform.",
+   "inLanguage": "en-UG",
+   "about": {
+    "@id": "https://lighths.dev.alfinega.com/#school"
+   },
+   "isPartOf": {
+    "@id": "https://lighths.dev.alfinega.com/#website"
+   }
+  },
+  {
+   "@type": "WebSite",
+   "@id": "https://lighths.dev.alfinega.com/#website",
+   "url": "https://lighths.dev.alfinega.com/",
+   "name": "Light High School Seguku",
+   "publisher": {
+    "@id": "https://lighths.dev.alfinega.com/#school"
+   }
+  },
+  {
+   "@type": "BreadcrumbList",
+   "itemListElement": [
+    {
+     "@type": "ListItem",
+     "position": 1,
+     "name": "Home",
+     "item": "https://lighths.dev.alfinega.com/"
+    },
+    {
+     "@type": "ListItem",
+     "position": 2,
+     "name": "Gallery",
+     "item": "https://lighths.dev.alfinega.com/gallery.html"
+    }
+   ]
+  }
+ ]
+}
+  </script>
+  <!-- seo:end -->
 </head>
 <body>
   <div class="page-loader" id="pageLoader" role="status">
@@ -878,7 +940,7 @@
           </div>
           <div class="footer-contact-item">
             <i class="fa-solid fa-phone"></i>
-            <span><a href="tel:+256705199900">+256 705 199 900</a><br /><a href="tel:+256783304150">+256 783 304 150</a></span>
+            <span><a href="tel:+256705199900">+256 705 199 900</a><br /><a href="tel:+256783304150">+256 783 304 150</a> (<a href="https://wa.me/256783304150" target="_blank" rel="noopener">WhatsApp</a>)</span>
           </div>
           <div class="footer-contact-item">
             <i class="fa-solid fa-envelope"></i>
@@ -896,8 +958,9 @@
   <!-- Floating controls -->
   <button id="backToTop" type="button" aria-label="Back to top"><i class="fa-solid fa-arrow-up"></i></button>
   <div class="mobile-cta" aria-label="Quick actions">
-    <a class="cta-call" href="tel:+256705199900"><i class="fa-solid fa-phone"></i> Call the School</a>
-    <a class="cta-apply" href="admissions.html#apply"><i class="fa-solid fa-pen-to-square"></i> Apply Online</a>
+    <a class="cta-call" href="tel:+256705199900"><i class="fa-solid fa-phone"></i> Call</a>
+    <a class="cta-wa" href="https://wa.me/256783304150" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i> WhatsApp</a>
+    <a class="cta-apply" href="admissions.html#apply"><i class="fa-solid fa-pen-to-square"></i> Apply</a>
   </div>
 
   <!-- Scripts -->

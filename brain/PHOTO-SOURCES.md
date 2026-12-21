@@ -192,3 +192,7 @@ Blur: groups-choir-lubowa-v3.jpg has three embroidered names blurred (Gaussian r
 - Results: TikTok Celebrations playlist captions #uceresults2024 and #UACE.
 - Prom: YouTube wgXxd0tHCP8 (Prom 2023) and rzyfc4ESZ08 (Senior Prom 2024).
 - Driving lessons note: YouTube YML89P9UvSU (New Year 2026 video).
+
+## 2026-12-21 (C-LHS-009)
+- images/brand/students-admissions.webp: two students in uniform, background removed, cropped from the school's "Admissions open now" poster supplied by the owner. No names. Permission: see R-LHS-012.
+- images/brand/share-card.jpg: link preview image made from the same photo.
