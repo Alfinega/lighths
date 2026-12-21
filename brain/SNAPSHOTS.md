@@ -34,3 +34,6 @@ Before: production dpl_B4AmidVrwi33PUYgq88emZVTZcDL (alffy 79793ca). After: dpl_
 
 ## S-LHS-009 · 2026-12-21 · Before the poster theme (C-LHS-009)
 alffy at e7d41af (live). New work on branch poster-theme-seo, not live. To revert after merging: revert the merge commit on alffy.
+
+## Amendment to S-LHS-009 · 2026-12-21
+C-LHS-009 is live: dpl_24sMMuw9JNbKaLAHR4r2UUyLGgyg (alffy 802b1b3), fast-forward merge without a pull request. To revert: promote dpl_6UMYnrBb4ZcYmqLh4EtAo8aqfTte in Vercel, or `git revert 802b1b3` on alffy.

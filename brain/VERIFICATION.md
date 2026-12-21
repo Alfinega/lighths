@@ -130,3 +130,10 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - PHP syntax of admin.php and lib/bootstrap.php. VERIFIED. Dashboard and email looks: NOT VERIFIED on screen.
 - Google Rich Results Test, Search Console, WhatsApp share preview: NOT VERIFIED (need the live site).
 - Google map and TikTok feed: BLOCKED in the build environment; markup not changed.
+
+## V-LHS-022 · 2026-12-21 · Production after merging C-LHS-009 (alffy 802b1b3)
+- Vercel production deployment dpl_24sMMuw9JNbKaLAHR4r2UUyLGgyg READY. VERIFIED.
+- https://lighths.dev.alfinega.com/ at 1366x850: poster theme, students in the hero, counters finish at 5, 4 and 2. VERIFIED (cloud browser screenshot).
+- admissions.html at 500 wide: new header and Call, WhatsApp, Apply bar. VERIFIED (screenshot).
+- images/brand/share-card.jpg, sitemap.xml and llms.txt load. VERIFIED.
+- Other six pages on production: NOT VERIFIED on screen (checked locally, V-LHS-021). Form submission: not tested, see R-LHS-013.

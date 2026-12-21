@@ -71,3 +71,6 @@
 - [ ] Working forms, SMTP and a private admin password (R-LHS-013)
 - [ ] School's own domain, then re-run tools/build-seo.py (R-LHS-011)
 - [ ] Google Search Console: verify and submit sitemap.xml; claim the Google Business Profile
+
+## Amendment 2026-12-21 (C-LHS-009)
+- [x] Owner said "GO LIVE"; merged into alffy and checked on production (V-LHS-022)
