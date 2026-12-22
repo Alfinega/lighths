@@ -40,3 +40,6 @@ C-LHS-009 is live: dpl_24sMMuw9JNbKaLAHR4r2UUyLGgyg (alffy 802b1b3), fast-forwar
 
 ## S-LHS-010 · 2026-12-22 · Before C-LHS-010
 Production is dpl_6dpK3xwN56DGkyF8E1ThpCzfGxhE (alffy 3f8b393, poster theme). C-LHS-010 is on branch lhs-recolour, not live.
+
+## S-LHS-011 · 2026-12-22 · After C-LHS-010 and C-LHS-011
+Live: dpl_8uz46T6MSn1M541u6kKTJLyaRARL (alffy 833e9f2). Before: dpl_6dpK3xwN56DGkyF8E1ThpCzfGxhE (poster theme, 3f8b393). To return: promote the "before" deployment in Vercel, or revert to 3f8b393 on alffy.

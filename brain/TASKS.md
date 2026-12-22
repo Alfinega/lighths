@@ -78,3 +78,6 @@
 ## 2026-12-22 (C-LHS-010)
 - [x] Restore the e7d41af look with poster colours, students image and hero fade (branch lhs-recolour)
 - [ ] Owner's yes to merge lhs-recolour into alffy, then production check
+
+## Amendment 2026-12-22 (C-LHS-010, C-LHS-011)
+- [x] Owner said "make live"; merged into alffy and checked on production (V-LHS-026)

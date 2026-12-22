@@ -150,3 +150,8 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 
 ## V-LHS-025 · 2026-12-22 · Local check for C-LHS-011
 - Home rendered in Chrome at 1366 (photo visible on the left, navy on the right) and 390 (photo at the top, navy at the bottom). VERIFIED (screenshots). Production: not live; merge to alffy waits for the owner's yes (auto mode blocked the earlier push).
+
+## V-LHS-026 · 2026-12-22 · Production after C-LHS-010 and C-LHS-011 (alffy 833e9f2)
+- Owner said "make live"; lhs-recolour fast-forwarded into alffy. Vercel production dpl_8uz46T6MSn1M541u6kKTJLyaRARL READY. VERIFIED.
+- https://lighths.dev.alfinega.com/ at 1366x850: Fraunces headings, navy and gold, students cut-out, photo visible on the left fading to navy on the right. VERIFIED (cloud browser screenshot; the first load showed cached CSS, the reload showed the new fade).
+- Phone view on production: NOT VERIFIED (seen locally, V-LHS-025).
