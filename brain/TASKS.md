@@ -74,3 +74,7 @@
 
 ## Amendment 2026-12-21 (C-LHS-009)
 - [x] Owner said "GO LIVE"; merged into alffy and checked on production (V-LHS-022)
+
+## 2026-12-22 (C-LHS-010)
+- [x] Restore the e7d41af look with poster colours, students image and hero fade (branch lhs-recolour)
+- [ ] Owner's yes to merge lhs-recolour into alffy, then production check

@@ -137,3 +137,9 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - admissions.html at 500 wide: new header and Call, WhatsApp, Apply bar. VERIFIED (screenshot).
 - images/brand/share-card.jpg, sitemap.xml and llms.txt load. VERIFIED.
 - Other six pages on production: NOT VERIFIED on screen (checked locally, V-LHS-021). Form submission: not tested, see R-LHS-013.
+
+## V-LHS-023 · 2026-12-22 · Local checks for C-LHS-010
+- git diff against e7d41af before recolouring: only the SEO files and images/brand differed. VERIFIED.
+- No old green or gold hex left (grep 0d3b26, d4a017). VERIFIED.
+- index, about and admissions in Chrome at 1366 and 390: navy and gold, students in the hero, fade left to right on desktop and top to bottom on phone. VERIFIED (screenshots). Fonts showed as Georgia locally because Google Fonts is blocked here: NOT VERIFIED locally.
+- Push to alffy (live) BLOCKED by the session's auto-mode safety check on 2026-12-22; pushed to branch lhs-recolour for preview instead.

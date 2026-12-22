@@ -13,3 +13,6 @@
 - css/style.css: fonts at the top, "POSTER THEME" block near the end is the current look. Colour variables are --navy-*, --gold, --burgundy.
 - tools/build-seo.py writes the block between seo:start and seo:end in each page, plus sitemap.xml and robots.txt. Do not edit those by hand. tools/ is not deployed.
 - llms.txt is hand-written; update it when fees or contacts change.
+
+## Amendment 2026-12-22 (C-LHS-010, on branch lhs-recolour)
+- The "POSTER THEME" block and fonts/ are gone. css/style.css ends with the C-LHS-010 hero block. Colour variables keep --green-* names but hold navy values.

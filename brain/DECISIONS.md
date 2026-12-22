@@ -32,3 +32,6 @@ Supersedes D-LHS-003 and the green overlay in D-LHS-007. Sampled from the poster
 
 ## D-LHS-011 (2026-12-21): Structured data is generated from visible text
 tools/build-seo.py reads titles, descriptions and FAQs from the pages, so search data cannot say something the page does not. BASE in that script holds the domain; change it (and llms.txt) and re-run when the school's own domain is ready.
+
+## D-LHS-012 (2026-12-22): Owner's look over the C-LHS-009 redesign
+Supersedes D-LHS-010 except its colours. The C-LHS-008 design (D-LHS-003 type and layout) stays; only colours follow the poster. SEO data kept because it is not visible.

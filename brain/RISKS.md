@@ -50,3 +50,9 @@ Tags make the site readable; they do not guarantee ranking, rich results or AI c
 
 ## Amendment to R-LHS-002 (2026-12-21)
 Closed: fonts are now served from the site.
+
+## Amendment to R-LHS-002 (2026-12-22)
+Reopened: C-LHS-010 restored the Google Fonts links.
+
+## R-LHS-015 (2026-12-22): Phone sideways overflow is back
+The 12px overflow at 390px (fixed in C-LHS-009) returned with the restore. Left because the owner asked for no other changes.

@@ -37,3 +37,6 @@ alffy at e7d41af (live). New work on branch poster-theme-seo, not live. To rever
 
 ## Amendment to S-LHS-009 · 2026-12-21
 C-LHS-009 is live: dpl_24sMMuw9JNbKaLAHR4r2UUyLGgyg (alffy 802b1b3), fast-forward merge without a pull request. To revert: promote dpl_6UMYnrBb4ZcYmqLh4EtAo8aqfTte in Vercel, or `git revert 802b1b3` on alffy.
+
+## S-LHS-010 · 2026-12-22 · Before C-LHS-010
+Production is dpl_6dpK3xwN56DGkyF8E1ThpCzfGxhE (alffy 3f8b393, poster theme). C-LHS-010 is on branch lhs-recolour, not live.

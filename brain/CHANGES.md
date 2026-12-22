@@ -105,3 +105,14 @@ Files: css/style.css, all 8 .html pages, admin.php and lib/bootstrap.php (colour
 - Fixed a 12px sideways overflow on phones that was there before this change.
 Rationale: client said the site is too dull and asked for the poster's colours; owner asked for the students' photo and SEO, AEO and GEO (2026-12-21).
 Decisions: D-LHS-010, D-LHS-011. Risks: R-LHS-011 to R-LHS-014. Verification: V-LHS-021.
+
+## C-LHS-010 · 2026-12-22 · Back to the C-LHS-008 look, poster colours only
+Files: all 8 .html pages, css/style.css, admin.php, lib/bootstrap.php, .vercelignore, robots.txt; fonts/ removed
+- Owner pointed at deployment lighths-h0can76qo (commit e7d41af) and asked to go back to it, change only the theme colours and the home page front image, and make the hero background fade top to bottom on phones and left to right on desktop. Fonts and everything else unchanged.
+- Every site file restored to e7d41af. This undoes all visible parts of C-LHS-009: League Spartan, the poster hero layout, "What parents ask us first", WhatsApp buttons, the phone overflow fix and the "Evidenced subjects" rewording.
+- Kept because they are not visible: SEO head tags and structured data (tools/build-seo.py re-run), sitemap.xml, llms.txt, robots.txt with sitemap, images/brand/.
+- Colours: greens turned to navy by hue (green-900 now #15275e), gold #feb916, gold-dark (eyebrows, small labels) burgundy #a3173a, cream to grey #f0f0ee. Variable names unchanged (--green-*).
+- Home hero front image: the students cut out of the poster, standing on the hero base, no frame, no caption.
+- Hero overlay fades from the text side: 90deg on desktop, 180deg below 992px.
+- Achievement years and icons on the navy band set to gold for contrast.
+Rationale: owner's message 2026-12-22. Decision: D-LHS-012. Risks: R-LHS-012, R-LHS-013 open; R-LHS-002 reopened; R-LHS-015. Verification: V-LHS-023.

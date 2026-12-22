@@ -125,47 +125,47 @@ if ($loggedIn) {
 <meta name="robots" content="noindex, nofollow">
 <title>Admissions Dashboard | Light High School Seguku</title>
 <style>
-  :root { --navy:#142863; --navy-2:#142863; --gold:#feb916; --cream:#f6f4ee; --ink:#0b1840; --muted:#142863; --line:#dfe2ec; }
+  :root { --green:#15275e; --green-2:#203e9a; --gold:#feb916; --cream:#f6f4ee; --ink:#121520; --muted:#5c606b; --line:#dfe1e6; }
   * { box-sizing:border-box; }
   body { margin:0; font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; background:var(--cream); color:var(--ink); line-height:1.5; }
-  a { color:var(--navy-2); }
-  header.bar { background:var(--navy); color:#fff; padding:16px 22px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
+  a { color:var(--green-2); }
+  header.bar { background:var(--green); color:#fff; padding:16px 22px; display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; }
   header.bar .brand { display:flex; align-items:center; gap:12px; font-weight:700; font-size:1.05rem; }
   header.bar .brand img { width:42px; height:42px; border-radius:50%; background:#fff; padding:3px; object-fit:contain; }
   header.bar .brand small { display:block; font-weight:500; color:var(--gold); font-size:.75rem; letter-spacing:.06em; text-transform:uppercase; }
   header.bar nav a { color:#fff; text-decoration:none; margin-left:16px; font-size:.9rem; opacity:.9; }
   header.bar nav a:hover { color:var(--gold); }
   main { max-width:1180px; margin:0 auto; padding:28px 18px 60px; }
-  .login-card { max-width:420px; margin:70px auto; background:#fff; border:1px solid var(--line); border-radius:14px; padding:30px; box-shadow:0 12px 32px rgba(20, 40, 99,.08); }
-  .login-card h1 { margin:0 0 6px; font-size:1.35rem; color:var(--navy); }
+  .login-card { max-width:420px; margin:70px auto; background:#fff; border:1px solid var(--line); border-radius:14px; padding:30px; box-shadow:0 12px 32px rgba(21, 39, 94,.08); }
+  .login-card h1 { margin:0 0 6px; font-size:1.35rem; color:var(--green); }
   .login-card p { margin:0 0 20px; color:var(--muted); font-size:.92rem; }
   label { display:block; font-weight:600; font-size:.88rem; margin-bottom:6px; }
   input[type=password], input[type=search] { width:100%; padding:11px 12px; border:1px solid var(--line); border-radius:8px; font-size:1rem; }
-  button, .btn { display:inline-flex; align-items:center; gap:7px; background:var(--navy); color:#fff; border:0; border-radius:8px; padding:10px 16px; font-weight:600; font-size:.9rem; cursor:pointer; text-decoration:none; }
-  button:hover, .btn:hover { background:var(--navy-2); }
-  .btn.gold { background:var(--gold); color:#0b1840; }
+  button, .btn { display:inline-flex; align-items:center; gap:7px; background:var(--green); color:#fff; border:0; border-radius:8px; padding:10px 16px; font-weight:600; font-size:.9rem; cursor:pointer; text-decoration:none; }
+  button:hover, .btn:hover { background:var(--green-2); }
+  .btn.gold { background:var(--gold); color:#121520; }
   .btn.gold:hover { background:#e9a400; color:#fff; }
-  .btn.ghost { background:#fff; color:var(--navy); border:1px solid var(--line); }
+  .btn.ghost { background:#fff; color:var(--green); border:1px solid var(--line); }
   .alert { background:#fdecea; border:1px solid #f5c2bd; color:#8a1c14; padding:10px 14px; border-radius:8px; margin-bottom:16px; font-size:.9rem; }
   .warn { background:#fff7e0; border:1px solid #f0dca0; color:#6b4e00; padding:10px 14px; border-radius:8px; margin-bottom:16px; font-size:.88rem; }
   .toolbar { display:flex; flex-wrap:wrap; gap:12px; align-items:center; justify-content:space-between; margin-bottom:18px; }
   .tabs { display:flex; gap:8px; }
   .tabs a { padding:9px 14px; border-radius:8px; background:#fff; border:1px solid var(--line); text-decoration:none; color:var(--ink); font-weight:600; font-size:.88rem; }
-  .tabs a.active { background:var(--navy); color:#fff; border-color:var(--navy); }
+  .tabs a.active { background:var(--green); color:#fff; border-color:var(--green); }
   .search { display:flex; gap:8px; flex:1; min-width:240px; max-width:440px; }
   .stats { display:flex; gap:10px; flex-wrap:wrap; margin-bottom:18px; }
   .stat { background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 16px; font-size:.84rem; color:var(--muted); }
-  .stat strong { display:block; font-size:1.35rem; color:var(--navy); line-height:1.2; }
-  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; box-shadow:0 2px 10px rgba(20, 40, 99,.04); }
+  .stat strong { display:block; font-size:1.35rem; color:var(--green); line-height:1.2; }
+  .card { background:#fff; border:1px solid var(--line); border-radius:12px; padding:18px 20px; margin-bottom:14px; box-shadow:0 2px 10px rgba(21, 39, 94,.04); }
   .card-head { display:flex; flex-wrap:wrap; gap:8px; align-items:center; justify-content:space-between; margin-bottom:10px; }
-  .ref { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-weight:700; color:var(--navy); }
+  .ref { font-family:ui-monospace,SFMono-Regular,Menlo,monospace; font-weight:700; color:var(--green); }
   .date { color:var(--muted); font-size:.82rem; }
-  .tag { display:inline-block; background:#e8ebfb; color:var(--navy); font-size:.75rem; font-weight:700; padding:2px 9px; border-radius:99px; margin-left:6px; }
+  .tag { display:inline-block; background:#e8ebf5; color:var(--green); font-size:.75rem; font-weight:700; padding:2px 9px; border-radius:99px; margin-left:6px; }
   .tag.board { background:#fdf4dc; color:#7a5b00; }
   dl { display:grid; grid-template-columns:150px 1fr; gap:4px 14px; margin:0; font-size:.89rem; }
   dt { color:var(--muted); }
   dd { margin:0; overflow-wrap:anywhere; }
-  .msg { white-space:pre-wrap; background:#f6f9fe; border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin-top:10px; font-size:.9rem; }
+  .msg { white-space:pre-wrap; background:#f6f6f8; border:1px solid var(--line); border-radius:8px; padding:12px 14px; margin-top:10px; font-size:.9rem; }
   .empty { background:#fff; border:1px dashed var(--line); border-radius:12px; padding:40px 20px; text-align:center; color:var(--muted); }
   @media (max-width:600px) { dl { grid-template-columns:1fr; } dt { margin-top:6px; } }
 </style>
