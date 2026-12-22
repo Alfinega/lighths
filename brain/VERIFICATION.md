@@ -143,3 +143,7 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - No old green or gold hex left (grep 0d3b26, d4a017). VERIFIED.
 - index, about and admissions in Chrome at 1366 and 390: navy and gold, students in the hero, fade left to right on desktop and top to bottom on phone. VERIFIED (screenshots). Fonts showed as Georgia locally because Google Fonts is blocked here: NOT VERIFIED locally.
 - Push to alffy (live) BLOCKED by the session's auto-mode safety check on 2026-12-22; pushed to branch lhs-recolour for preview instead.
+
+## V-LHS-024 · 2026-12-22 · Preview of C-LHS-010 (dpl_HpPGYwchWx1DQqr1hZa5nmQxmoYE, commit 81c3749)
+- Home at 1366x850 in the cloud browser: Fraunces and Hanken Grotesk load, navy and gold colours, students cut-out on the right, photo fades in from left to right. VERIFIED (screenshot).
+- Phone fade on the preview: NOT VERIFIED there (seen locally, V-LHS-023). Production: not live yet.
