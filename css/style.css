@@ -1986,3 +1986,21 @@ html [data-aos^="zoom"]:not(.aos-animate) { transform: translate3d(0, 14px, 0); 
 }
 /* Readable on the navy band: years and icons in gold, not the burgundy used on light backgrounds */
 .bg-green-deep .award-year, .bg-green-deep .award-icon { color: var(--gold); }
+
+/* ===== C-LHS-011 · 2026-12-22 · Hero fade reversed =====
+   Owner's correction: the photo fades from right to left on desktop and from
+   bottom to top on phones, so it shows behind the text and the hero goes
+   solid navy behind the students. The lightest point stays at .6 so the
+   white heading and text keep their contrast over the photo. */
+.hero.hero-split.has-photo {
+  background:
+    linear-gradient(270deg, rgba(11, 19, 43, .97) 0%, rgba(11, 19, 43, .9) 35%, rgba(11, 19, 43, .72) 65%, rgba(11, 19, 43, .6) 100%),
+    var(--hero-img) center / cover no-repeat;
+}
+@media (max-width: 991.98px) {
+  .hero.hero-split.has-photo {
+    background:
+      linear-gradient(0deg, rgba(11, 19, 43, .97) 0%, rgba(11, 19, 43, .9) 35%, rgba(11, 19, 43, .72) 65%, rgba(11, 19, 43, .6) 100%),
+      var(--hero-img) center / cover no-repeat;
+  }
+}

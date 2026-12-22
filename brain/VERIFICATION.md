@@ -147,3 +147,6 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 ## V-LHS-024 · 2026-12-22 · Preview of C-LHS-010 (dpl_HpPGYwchWx1DQqr1hZa5nmQxmoYE, commit 81c3749)
 - Home at 1366x850 in the cloud browser: Fraunces and Hanken Grotesk load, navy and gold colours, students cut-out on the right, photo fades in from left to right. VERIFIED (screenshot).
 - Phone fade on the preview: NOT VERIFIED there (seen locally, V-LHS-023). Production: not live yet.
+
+## V-LHS-025 · 2026-12-22 · Local check for C-LHS-011
+- Home rendered in Chrome at 1366 (photo visible on the left, navy on the right) and 390 (photo at the top, navy at the bottom). VERIFIED (screenshots). Production: not live; merge to alffy waits for the owner's yes (auto mode blocked the earlier push).

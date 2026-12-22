@@ -116,3 +116,9 @@ Files: all 8 .html pages, css/style.css, admin.php, lib/bootstrap.php, .vercelig
 - Hero overlay fades from the text side: 90deg on desktop, 180deg below 992px.
 - Achievement years and icons on the navy band set to gold for contrast.
 Rationale: owner's message 2026-12-22. Decision: D-LHS-012. Risks: R-LHS-012, R-LHS-013 open; R-LHS-002 reopened; R-LHS-015. Verification: V-LHS-023.
+
+## C-LHS-011 · 2026-12-22 · Hero fade reversed
+Files: css/style.css (block appended at the end)
+- Owner corrected C-LHS-010: the hero photo should fade bottom to top on phones and right to left on desktop. Overlay now 270deg on desktop and 0deg below 992px: photo shows behind the text, solid navy behind the students.
+- The overlay never goes below .6 opacity, so the white text stays readable over the photo.
+Rationale: owner's message 2026-12-22 "sorry i meant bottom to top and right to left". Verification: V-LHS-025.
