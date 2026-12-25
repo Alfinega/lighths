@@ -94,3 +94,6 @@
 - [x] Owner ran setup.sh; certificate installed; real test application passed
 - [ ] Owner signs in to /admin; owner's yes to merge forms-dashboard into alffy
 - [ ] Delete test application LHS-APP-2026-E424CE before handover
+
+## Amendment 2026-12-25 (live)
+- [x] forms-dashboard merged into alffy and checked on production (V-LHS-032)

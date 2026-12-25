@@ -181,3 +181,9 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - Test application LHS-APP-2026-E424CE (made-up details, owner's Gmail) sent through the Vercel preview: saved in PostgreSQL on the hosting; confirmation in the Gmail inbox, not spam; alert in the lighths@ mailbox. VERIFIED.
 - WhatsApp to parent and school: skipped, not connected yet. BLOCKED on Meta setup.
 - /admin sign-in page loads through Vercel. VERIFIED. Signing in on the hosting: NOT VERIFIED (only the owner has the password).
+
+## V-LHS-032 · 2026-12-25 · Production after C-LHS-012 and C-LHS-013 (alffy 30f548d)
+- Owner said "push it"; fast-forwarded into alffy. Vercel dpl_4qe3RJPaccZMHZCrqFPZpe19DkL1 READY. Hosting copy ~/lighths-site moved to alffy, same commit. VERIFIED.
+- On https://lighths.dev.alfinega.com: home and admissions 200, api/health.php database true, /admin sign-in page 200, an empty application is refused, server code and brain files are not readable (403/404). VERIFIED.
+- Full application with emails: passed on the preview (V-LHS-031), not repeated on production. Dashboard sign-in and contact form on production: NOT VERIFIED.
+- Where PHP runs: on the Namecheap hosting, reached through Vercel (D-LHS-013). The owner asked for PHP "on vercel"; the database there has no network port, so PHP on Vercel could not reach it. Explained to the owner.
