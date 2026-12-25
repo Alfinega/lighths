@@ -170,3 +170,8 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 ## V-LHS-029 · 2026-12-25 · C-LHS-013
 - lighths-api: folder deleted, 0 records left in the DNS zone, api.alfinega.com still answers 200. VERIFIED. Still listed in cPanel > Domains: FAILED to remove from here.
 - setup.sh rehearsal on the hosting reached the real cPanel by mistake (/tmp cannot run the stand-in). cPanel refused create_user because the name equalled the database name; nothing changed. FAILED, then fixed: the database user is now alfiicyt_lhsapp.
+
+## V-LHS-030 · 2026-12-25 · Database step of setup.sh run on the hosting (owner asked)
+- Database user alfiicyt_lhsapp made with a random password that stays in ~/lighths-private/config.php (mode 600, folder 700). Tables created on PostgreSQL 10. health.php answers 200, database true. VERIFIED.
+- Script stopped at the mailbox step, as intended: it needs passwords the owner types. Mailboxes, dashboard login, certificate: still to do by the owner.
+- cPanel Terminal is off until SSH is enabled in Manage Shell (login shell is noshell). VERIFIED.

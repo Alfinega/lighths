@@ -12,6 +12,8 @@ The website stays on Vercel. This folder runs on the Namecheap hosting, next to 
 - Database: `alfiicyt_lighths`.
 
 ## Set up (once, in cPanel > Terminal)
+Terminal is hidden until SSH is on: cPanel > Exclusive for Namecheap Customers > Manage Shell. Then it is under Advanced.
+
     bash ~/lighths-site/server/bin/setup.sh
 Later: `setup.sh login` for a new dashboard login or password, `setup.sh whatsapp` to connect WhatsApp.
 
