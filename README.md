@@ -1,6 +1,6 @@
 # Light High School Seguku — School Website
 
-A complete, responsive static website for **Light High School Seguku** (Seguku Hill, off Entebbe Road, Wakiso, Uganda), with a working online admissions application and contact form built for plain **cPanel / shared hosting (PHP + Apache)**.
+A complete, responsive static website for **Light High School Seguku** (Seguku Hill, off Entebbe Road, Wakiso, Uganda). The admissions and contact forms run on PHP and PostgreSQL (section 2).
 
 No build step, no database and no Composer required. Upload the files and the site runs.
 
@@ -22,7 +22,6 @@ No build step, no database and no Composer required. Upload the files and the si
 | `css/style.css`, `js/main.js` | Site styling and interactions (incl. form submission) |
 | `images/logo.jpeg`, `images/gallery/` | School crest and authentic school archive photos |
 
-**Requirements:** any standard cPanel hosting account with PHP **7.4 or newer** (PHP 8.x recommended) and the standard `openssl` and `mbstring` extensions. That is all.
 
 ---
 

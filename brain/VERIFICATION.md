@@ -160,3 +160,9 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - Real PostgreSQL 16, a test mail server and a stand-in for WhatsApp. 20 checks: valid and invalid applications, spam trap, WhatsApp failure still saves, login lock-out, status, notes, resend, search, CSV formula guard, enquiries, CSRF, sign-out, rate limit. VERIFIED (all passed).
 - Dashboard seen at 1200 and 390 wide. VERIFIED.
 - Real email delivery, real WhatsApp, PostgreSQL 10 on the hosting: NOT VERIFIED yet.
+
+## V-LHS-028 · 2026-12-25 · Hosting checks and setup rehearsal for C-LHS-012
+- PHP on the hosting answers at api.alfinega.com/lighths: dashboard 200, health 503 "database false" (setup not run yet), folder listing blocked. VERIFIED (requests from the server itself, certificate check off).
+- No valid certificate for api.alfinega.com and the plan has no AutoSSL. FAILED for live use until setup.sh ssl is run (Let's Encrypt, acme.sh 3.1.8 pinned by commit).
+- setup.sh rehearsed with a stand-in for cPanel and a real local PostgreSQL. VERIFIED. The certificate step and real cPanel calls: NOT VERIFIED.
+- A repeat run of the 21 checks failed "rate limit" only because the limiter remembered the first run; all pass on a clean database.

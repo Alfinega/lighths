@@ -88,3 +88,4 @@
 - [ ] Real test application on the hosting, then merge forms-dashboard into alffy
 - [ ] WhatsApp: Meta account, dedicated number, two templates, setup.sh whatsapp
 - [ ] Delete lighths-api.alfinega.com in cPanel
+- Certificate: setup.sh also gets it (step 4). The live merge waits for it.

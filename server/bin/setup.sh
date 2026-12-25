@@ -3,6 +3,7 @@
 #   bash ~/lighths-site/server/bin/setup.sh            first installation
 #   bash ~/lighths-site/server/bin/setup.sh login      new dashboard login or new password
 #   bash ~/lighths-site/server/bin/setup.sh whatsapp   connect WhatsApp
+#   bash ~/lighths-site/server/bin/setup.sh ssl        security certificate only
 # Passwords are typed here, stay on this hosting account, and are never printed.
 set -euo pipefail
 umask 077
@@ -50,9 +51,27 @@ whatsapp() {
   echo "Saved. Send one test application to check it."
 }
 
+# Free Let's Encrypt certificate for api.alfinega.com, renewed by a cron job. Uses acme.sh, pinned to one release.
+ssl() {
+  local acme="$HOME/.acme.sh/acme.sh" host="api.$DOMAIN" src
+  read -rp "  Accept the Let's Encrypt terms (letsencrypt.org/repository) and get a certificate? [y/N] " YES
+  case "$YES" in y|Y) ;; *) echo "  Skipped. The form cannot go live without it."; return 0 ;; esac
+  if [ ! -x "$acme" ]; then
+    src="$(mktemp -d)"
+    git clone -q --depth 1 -b 3.1.8 https://github.com/acmesh-official/acme.sh "$src/acme"
+    [ "$(git -C "$src/acme" rev-parse HEAD)" = b97f768379c96213161ff2f8d2ae8a67dbf0411b ] || { echo "  acme.sh is not the expected version. Stopped."; return 1; }
+    (cd "$src/acme" && ./acme.sh --install --home "$HOME/.acme.sh" --no-profile >/dev/null)
+    rm -rf "$src"
+  fi
+  # Exit code 2 means the certificate is still valid.
+  "$acme" --issue --server letsencrypt -d "$host" -w "$HOME/$host" || [ $? -eq 2 ]
+  "$acme" --deploy -d "$host" --deploy-hook cpanel_uapi
+}
+
 mkdir -p "$PRIVATE/sessions"
 case "${1:-install}" in
   login) login ;;
+  ssl) ssl ;;
   whatsapp) whatsapp ;;
   install)
     echo "1. Database"
@@ -72,6 +91,8 @@ case "${1:-install}" in
     done
     echo "3. Dashboard login"
     login
+    echo "4. Security certificate"
+    ssl
     echo "Done. Dashboard: https://lighths.dev.alfinega.com/admin" ;;
-  *) echo "Use: setup.sh [login|whatsapp]"; exit 1 ;;
+  *) echo "Use: setup.sh [login|whatsapp|ssl]"; exit 1 ;;
 esac
