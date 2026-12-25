@@ -166,3 +166,7 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - No valid certificate for api.alfinega.com and the plan has no AutoSSL. FAILED for live use until setup.sh ssl is run (Let's Encrypt, acme.sh 3.1.8 pinned by commit).
 - setup.sh rehearsed with a stand-in for cPanel and a real local PostgreSQL. VERIFIED. The certificate step and real cPanel calls: NOT VERIFIED.
 - A repeat run of the 21 checks failed "rate limit" only because the limiter remembered the first run; all pass on a clean database.
+
+## V-LHS-029 · 2026-12-25 · C-LHS-013
+- lighths-api: folder deleted, 0 records left in the DNS zone, api.alfinega.com still answers 200. VERIFIED. Still listed in cPanel > Domains: FAILED to remove from here.
+- setup.sh rehearsal on the hosting reached the real cPanel by mistake (/tmp cannot run the stand-in). cPanel refused create_user because the name equalled the database name; nothing changed. FAILED, then fixed: the database user is now alfiicyt_lhsapp.

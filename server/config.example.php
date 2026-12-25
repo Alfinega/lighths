@@ -10,7 +10,7 @@ return [
 
     'db' => [
         'dsn'      => 'pgsql:host=/var/run/postgresql;dbname=alfiicyt_lighths',
-        'user'     => 'alfiicyt_lighths',
+        'user'     => 'alfiicyt_lhsapp',
         'password' => '',
     ],
 

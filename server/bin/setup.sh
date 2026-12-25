@@ -12,6 +12,7 @@ PRIVATE="$HOME/lighths-private"
 CONFIG="$PRIVATE/config.php"
 DOMAIN=alfinega.com
 DB="$(whoami)_lighths"
+DBUSER="$(whoami)_lhsapp" # cPanel refuses a user with the same name as the database
 export LHS_CONFIG="$CONFIG"
 
 # The plain "php" on this hosting is the web (CGI) build. Find a command-line build with PostgreSQL.
@@ -85,10 +86,10 @@ case "${1:-install}" in
     echo "1. Database"
     if [ -f "$CONFIG" ]; then echo "  Already set up."; else
       DBPASS="$("$PHP" -r 'echo bin2hex(random_bytes(24));')"
-      api Postgresql create_user name="$DB" password="$DBPASS"
-      printf '%s\0' db.dsn "pgsql:host=/var/run/postgresql;dbname=$DB" db.user "$DB" db.password "$DBPASS" | save
+      api Postgresql create_user name="$DBUSER" password="$DBPASS"
+      printf '%s\0' db.dsn "pgsql:host=/var/run/postgresql;dbname=$DB" db.user "$DBUSER" db.password "$DBPASS" | save
     fi
-    api Postgresql grant_all_privileges user="$DB" database="$DB"
+    api Postgresql grant_all_privileges user="$DBUSER" database="$DB"
     "$PHP" "$HERE/bin/admin.php" migrate
     echo "2. Mailboxes"
     for BOX in lighths dev.test; do
