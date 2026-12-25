@@ -16,7 +16,7 @@ The website stays on Vercel. This folder runs on the Namecheap hosting, next to 
 Later: `setup.sh login` for a new dashboard login or password, `setup.sh whatsapp` to connect WhatsApp.
 
 ## Update after a change in Git
-    cd ~/lighths-site && git pull && php server/bin/admin.php migrate
+    cd ~/lighths-site && git pull && bash server/bin/setup.sh migrate
 
 ## WhatsApp templates
 Create both in Meta's WhatsApp Manager. Category: Utility. Language: English (`en`). They must be approved before messages go out.

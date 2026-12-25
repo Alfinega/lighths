@@ -14,9 +14,16 @@ DOMAIN=alfinega.com
 DB="$(whoami)_lighths"
 export LHS_CONFIG="$CONFIG"
 
+# The plain "php" on this hosting is the web (CGI) build. Find a command-line build with PostgreSQL.
+PHP=""
+for P in /opt/alt/php85/usr/bin/php /opt/alt/php84/usr/bin/php /opt/alt/php83/usr/bin/php /usr/local/bin/php "$(command -v php || true)"; do
+  if [ -x "$P" ] && [ "$("$P" -r 'echo PHP_SAPI, extension_loaded("pdo_pgsql") ? "+pg" : "";' 2>/dev/null)" = "cli+pg" ]; then PHP="$P"; break; fi
+done
+[ -n "$PHP" ] || { echo "No command-line PHP with PostgreSQL found. Nothing was changed."; exit 1; }
+
 # Change values in config.php: pairs of path and value come in on standard input, NUL separated.
 save() {
-  php -r '
+  "$PHP" -r '
     $f = getenv("LHS_CONFIG"); $c = is_file($f) ? require $f : [];
     $in = explode("\0", stream_get_contents(fopen("php://stdin", "r")));
     for ($i = 0; $i + 1 < count($in); $i += 2) { [$a, $b] = explode(".", $in[$i]); $c[$a][$b] = $in[$i + 1]; }
@@ -33,14 +40,14 @@ ask_secret() {
 }
 api() {
   local out; out="$(uapi --output=json "$@")"
-  printf '%s' "$out" | php -r '$r = json_decode(stream_get_contents(fopen("php://stdin", "r")), true)["result"] ?? []; if (empty($r["status"])) { echo "  cPanel said: " . implode(" ", $r["errors"] ?? ["no answer"]) . "\n"; exit(1); }'
+  printf '%s' "$out" | "$PHP" -r '$r = json_decode(stream_get_contents(fopen("php://stdin", "r")), true)["result"] ?? []; if (empty($r["status"])) { echo "  cPanel said: " . implode(" ", $r["errors"] ?? ["no answer"]) . "\n"; exit(1); }'
 }
-enc() { printf '%s' "$1" | php -r 'echo rawurlencode(stream_get_contents(fopen("php://stdin", "r")));'; }
+enc() { printf '%s' "$1" | "$PHP" -r 'echo rawurlencode(stream_get_contents(fopen("php://stdin", "r")));'; }
 
 login() {
   read -rp "Dashboard email [lighths@$DOMAIN]: " EMAIL; EMAIL="${EMAIL:-lighths@$DOMAIN}"
   ask_secret "Dashboard password (10 characters or more)"
-  printf '%s' "$SECRET" | php "$HERE/bin/admin.php" user "$EMAIL"
+  printf '%s' "$SECRET" | "$PHP" "$HERE/bin/admin.php" user "$EMAIL"
 }
 whatsapp() {
   echo "From Meta > WhatsApp > API Setup. The templates to create are in server/README.md."
@@ -70,18 +77,19 @@ ssl() {
 
 mkdir -p "$PRIVATE/sessions"
 case "${1:-install}" in
+  migrate) "$PHP" "$HERE/bin/admin.php" migrate ;;
   login) login ;;
   ssl) ssl ;;
   whatsapp) whatsapp ;;
   install)
     echo "1. Database"
     if [ -f "$CONFIG" ]; then echo "  Already set up."; else
-      DBPASS="$(php -r 'echo bin2hex(random_bytes(24));')"
+      DBPASS="$("$PHP" -r 'echo bin2hex(random_bytes(24));')"
       api Postgresql create_user name="$DB" password="$DBPASS"
-      api Postgresql grant_all_privileges user="$DB" database="$DB"
       printf '%s\0' db.dsn "pgsql:host=/var/run/postgresql;dbname=$DB" db.user "$DB" db.password "$DBPASS" | save
     fi
-    php "$HERE/bin/admin.php" migrate
+    api Postgresql grant_all_privileges user="$DB" database="$DB"
+    "$PHP" "$HERE/bin/admin.php" migrate
     echo "2. Mailboxes"
     for BOX in lighths dev.test; do
       if uapi --output=json Email list_pops | grep -q "\"$BOX@$DOMAIN\""; then echo "  $BOX@$DOMAIN exists already."; continue; fi
@@ -94,5 +102,5 @@ case "${1:-install}" in
     echo "4. Security certificate"
     ssl
     echo "Done. Dashboard: https://lighths.dev.alfinega.com/admin" ;;
-  *) echo "Use: setup.sh [login|whatsapp|ssl]"; exit 1 ;;
+  *) echo "Use: setup.sh [login|whatsapp|ssl|migrate]"; exit 1 ;;
 esac

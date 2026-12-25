@@ -130,3 +130,9 @@ Files: server/ (new; api, lib, admin.php and config.php moved in and rewritten),
 - Dashboard at /admin: email and password login, search, filters, status, notes, delivery log with "Send again", enquiries, CSV.
 - Form wording: WhatsApp number hint, and consent now names phone, email and WhatsApp.
 Rationale: owner's request 2026-12-25. Decisions: D-LHS-013 to 015. Risks: R-LHS-016 to 019. Verification: V-LHS-027.
+
+## C-LHS-013 · 2026-12-25 · lighths-api removed as far as possible; setup.sh fixed for this hosting
+Files: server/bin/setup.sh, server/README.md
+- Owner asked to delete lighths-api.alfinega.com and its files. Deleted: folder ~/lighths-app (only empty folders) and its 21 DNS records. The entry in cPanel > Domains remains: UAPI has no delete call and the host blocks cpapi2 inside the account.
+- setup.sh used the default "php", which is the CGI build here and does not support -r. It now finds a command-line build with PostgreSQL, and re-running after a failed grant works. New: setup.sh migrate.
+Risk update: R-LHS-019 stays open only for the cPanel list entry. Verification: V-LHS-029.
