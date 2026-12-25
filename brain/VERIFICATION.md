@@ -175,3 +175,9 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - Database user alfiicyt_lhsapp made with a random password that stays in ~/lighths-private/config.php (mode 600, folder 700). Tables created on PostgreSQL 10. health.php answers 200, database true. VERIFIED.
 - Script stopped at the mailbox step, as intended: it needs passwords the owner types. Mailboxes, dashboard login, certificate: still to do by the owner.
 - cPanel Terminal is off until SSH is enabled in Manage Shell (login shell is noshell). VERIFIED.
+
+## V-LHS-031 · 2026-12-25 · First real end-to-end test of C-LHS-012 (preview dpl_4A1z9ZZ87ZbWK9uQopseEhMiGVCU)
+- Owner ran setup.sh: both mailboxes and the dashboard login made. The certificate step failed (/tmp cannot run programs), was fixed, and was finished from here after the owner accepted the terms: Let's Encrypt for api.alfinega.com, valid to 2027-03-25, renewal by cron. VERIFIED.
+- Test application LHS-APP-2026-E424CE (made-up details, owner's Gmail) sent through the Vercel preview: saved in PostgreSQL on the hosting; confirmation in the Gmail inbox, not spam; alert in the lighths@ mailbox. VERIFIED.
+- WhatsApp to parent and school: skipped, not connected yet. BLOCKED on Meta setup.
+- /admin sign-in page loads through Vercel. VERIFIED. Signing in on the hosting: NOT VERIFIED (only the owner has the password).

@@ -89,3 +89,8 @@
 - [ ] WhatsApp: Meta account, dedicated number, two templates, setup.sh whatsapp
 - [ ] Delete lighths-api.alfinega.com in cPanel
 - Certificate: setup.sh also gets it (step 4). The live merge waits for it.
+
+## Amendment 2026-12-25 (after V-LHS-031)
+- [x] Owner ran setup.sh; certificate installed; real test application passed
+- [ ] Owner signs in to /admin; owner's yes to merge forms-dashboard into alffy
+- [ ] Delete test application LHS-APP-2026-E424CE before handover
