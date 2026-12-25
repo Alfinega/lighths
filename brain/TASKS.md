@@ -81,3 +81,10 @@
 
 ## Amendment 2026-12-22 (C-LHS-010, C-LHS-011)
 - [x] Owner said "make live"; merged into alffy and checked on production (V-LHS-026)
+
+## 2026-12-25 (C-LHS-012)
+- [x] Build and test the form backend and dashboard; create the database and api.alfinega.com
+- [ ] Owner runs setup.sh in cPanel > Terminal (database user, mailboxes, dashboard login)
+- [ ] Real test application on the hosting, then merge forms-dashboard into alffy
+- [ ] WhatsApp: Meta account, dedicated number, two templates, setup.sh whatsapp
+- [ ] Delete lighths-api.alfinega.com in cPanel

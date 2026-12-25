@@ -35,3 +35,12 @@ tools/build-seo.py reads titles, descriptions and FAQs from the pages, so search
 
 ## D-LHS-012 (2026-12-22): Owner's look over the C-LHS-009 redesign
 Supersedes D-LHS-010 except its colours. The C-LHS-008 design (D-LHS-003 type and layout) stays; only colours follow the poster. SEO data kept because it is not visible.
+
+## D-LHS-013 (2026-12-25): PHP and database on Namecheap, site on Vercel
+The owner wants PHP, PostgreSQL on his own hosting (not Neon), and the site kept on Vercel. The hosting's PostgreSQL has no network port, so Vercel cannot reach it. Vercel passes the form and dashboard requests to PHP that runs beside the database. The owner chose api.alfinega.com/lighths as the address.
+
+## D-LHS-014 (2026-12-25): No secrets in Vercel or Git; the owner types passwords himself
+setup.sh makes the database password on the server and asks the owner for the mailbox and dashboard passwords. Email goes through the hosting's own mail server, so no SMTP password is stored.
+
+## D-LHS-015 (2026-12-25): An application is saved first, then messages go out
+A failed email or WhatsApp never loses an application. Each attempt is logged and can be sent again from the dashboard. Email stays optional on the form because many parents have only a phone.

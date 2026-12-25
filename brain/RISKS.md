@@ -56,3 +56,15 @@ Reopened: C-LHS-010 restored the Google Fonts links.
 
 ## R-LHS-015 (2026-12-22): Phone sideways overflow is back
 The 12px overflow at 390px (fixed in C-LHS-009) returned with the restore. Left because the owner asked for no other changes.
+
+## R-LHS-016 (2026-12-25): WhatsApp needs Meta's approval
+Needs a Meta business account, a dedicated number, two approved templates and a token. Until then WhatsApp is logged as "Not sent".
+
+## R-LHS-017 (2026-12-25): Personal data of minors
+The database holds names, birth dates and parents' contacts. Agree with the school who has a login, how long records are kept, and who backs them up.
+
+## R-LHS-018 (2026-12-25): PostgreSQL 10 is old and backups are manual
+The host runs version 10.23, which no longer gets fixes from the PostgreSQL project. Ask Namecheap about their upgrade plan.
+
+## R-LHS-019 (2026-12-25): Unused address lighths-api.alfinega.com
+Made before the owner chose api.alfinega.com. It points to an empty folder. The tools here cannot delete it; remove it in cPanel > Domains.

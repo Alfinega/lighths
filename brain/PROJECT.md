@@ -9,3 +9,6 @@
 ## Amendment 2026-12-21
 - Live hosting is Vercel, not cPanel (V-LHS-007). The PHP forms do not run there.
 - Client feedback 2026-12-21: the site was too dull; use the poster colours.
+
+## Amendment 2026-12-25
+- The site stays on Vercel. Forms, dashboard, PostgreSQL and email run on the owner's Namecheap hosting at api.alfinega.com/lighths (C-LHS-012). See server/README.md.

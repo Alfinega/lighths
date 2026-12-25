@@ -91,4 +91,4 @@ with open("sitemap.xml", "w") as f:
         f.write(f"  <url><loc>{BASE}/{'' if p == 'index' else p + '.html'}</loc><lastmod>{today}</lastmod></url>\n")
     f.write("</urlset>\n")
 with open("robots.txt", "w") as f:
-    f.write(f"# Search engines and AI assistants may read the public pages\nUser-agent: *\nAllow: /\nDisallow: /admin.php\nDisallow: /api/\n\nSitemap: {BASE}/sitemap.xml\n")
+    f.write(f"# Search engines and AI assistants may read the public pages\nUser-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/\n\nSitemap: {BASE}/sitemap.xml\n")

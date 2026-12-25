@@ -43,3 +43,4 @@ Production is dpl_6dpK3xwN56DGkyF8E1ThpCzfGxhE (alffy 3f8b393, poster theme). C-
 
 ## S-LHS-011 · 2026-12-22 · After C-LHS-010 and C-LHS-011
 Live: dpl_8uz46T6MSn1M541u6kKTJLyaRARL (alffy 833e9f2). Before: dpl_6dpK3xwN56DGkyF8E1ThpCzfGxhE (poster theme, 3f8b393). To return: promote the "before" deployment in Vercel, or revert to 3f8b393 on alffy.
+- 2026-12-25: C-LHS-012 on branch forms-dashboard; live is still alffy f863e01.

@@ -1,0 +1,77 @@
+#!/bin/bash
+# One-time setup on the cPanel hosting. Run it yourself in cPanel > Terminal:
+#   bash ~/lighths-site/server/bin/setup.sh            first installation
+#   bash ~/lighths-site/server/bin/setup.sh login      new dashboard login or new password
+#   bash ~/lighths-site/server/bin/setup.sh whatsapp   connect WhatsApp
+# Passwords are typed here, stay on this hosting account, and are never printed.
+set -euo pipefail
+umask 077
+HERE="$(cd "$(dirname "$0")/.." && pwd)"
+PRIVATE="$HOME/lighths-private"
+CONFIG="$PRIVATE/config.php"
+DOMAIN=alfinega.com
+DB="$(whoami)_lighths"
+export LHS_CONFIG="$CONFIG"
+
+# Change values in config.php: pairs of path and value come in on standard input, NUL separated.
+save() {
+  php -r '
+    $f = getenv("LHS_CONFIG"); $c = is_file($f) ? require $f : [];
+    $in = explode("\0", stream_get_contents(fopen("php://stdin", "r")));
+    for ($i = 0; $i + 1 < count($in); $i += 2) { [$a, $b] = explode(".", $in[$i]); $c[$a][$b] = $in[$i + 1]; }
+    file_put_contents($f, "<?php\nreturn " . var_export($c, true) . ";\n", LOCK_EX); chmod($f, 0600);'
+}
+# Read a password twice without showing it. Result in $SECRET.
+ask_secret() {
+  while true; do
+    read -rsp "$1: " SECRET; echo
+    read -rsp "Same again: " AGAIN; echo
+    [ "$SECRET" = "$AGAIN" ] && [ "${#SECRET}" -ge 10 ] && return
+    echo "They differ, or are shorter than 10 characters. Try again."
+  done
+}
+api() {
+  local out; out="$(uapi --output=json "$@")"
+  printf '%s' "$out" | php -r '$r = json_decode(stream_get_contents(fopen("php://stdin", "r")), true)["result"] ?? []; if (empty($r["status"])) { echo "  cPanel said: " . implode(" ", $r["errors"] ?? ["no answer"]) . "\n"; exit(1); }'
+}
+enc() { printf '%s' "$1" | php -r 'echo rawurlencode(stream_get_contents(fopen("php://stdin", "r")));'; }
+
+login() {
+  read -rp "Dashboard email [lighths@$DOMAIN]: " EMAIL; EMAIL="${EMAIL:-lighths@$DOMAIN}"
+  ask_secret "Dashboard password (10 characters or more)"
+  printf '%s' "$SECRET" | php "$HERE/bin/admin.php" user "$EMAIL"
+}
+whatsapp() {
+  echo "From Meta > WhatsApp > API Setup. The templates to create are in server/README.md."
+  read -rp "Phone number ID of the school's WhatsApp number: " PHONE_ID
+  read -rsp "Permanent access token: " TOKEN; echo
+  read -rp "School admin's own WhatsApp number (gets the alerts): " ADMIN
+  printf '%s\0' whatsapp.phone_number_id "$PHONE_ID" whatsapp.token "$TOKEN" whatsapp.admin_number "$ADMIN" | save
+  echo "Saved. Send one test application to check it."
+}
+
+mkdir -p "$PRIVATE/sessions"
+case "${1:-install}" in
+  login) login ;;
+  whatsapp) whatsapp ;;
+  install)
+    echo "1. Database"
+    if [ -f "$CONFIG" ]; then echo "  Already set up."; else
+      DBPASS="$(php -r 'echo bin2hex(random_bytes(24));')"
+      api Postgresql create_user name="$DB" password="$DBPASS"
+      api Postgresql grant_all_privileges user="$DB" database="$DB"
+      printf '%s\0' db.dsn "pgsql:host=/var/run/postgresql;dbname=$DB" db.user "$DB" db.password "$DBPASS" | save
+    fi
+    php "$HERE/bin/admin.php" migrate
+    echo "2. Mailboxes"
+    for BOX in lighths dev.test; do
+      if uapi --output=json Email list_pops | grep -q "\"$BOX@$DOMAIN\""; then echo "  $BOX@$DOMAIN exists already."; continue; fi
+      ask_secret "Choose a password for $BOX@$DOMAIN"
+      if api Email add_pop email="$BOX" domain="$DOMAIN" password="$(enc "$SECRET")" quota=1024; then echo "  $BOX@$DOMAIN created."
+      else echo "  Not created. Run this command again with a stronger password."; fi
+    done
+    echo "3. Dashboard login"
+    login
+    echo "Done. Dashboard: https://lighths.dev.alfinega.com/admin" ;;
+  *) echo "Use: setup.sh [login|whatsapp]"; exit 1 ;;
+esac

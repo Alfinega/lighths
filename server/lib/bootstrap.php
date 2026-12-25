@@ -1,7 +1,6 @@
 <?php
 /**
- * Shared helpers for the Light High School Seguku website.
- * Works on any standard cPanel / PHP 7.4+ hosting account.
+ * Shared helpers for the Light High School Seguku forms and dashboard (PHP 8+, PostgreSQL).
  */
 
 declare(strict_types=1);
@@ -12,24 +11,18 @@ require_once __DIR__ . '/PHPMailer/src/SMTP.php';
 
 use PHPMailer\PHPMailer\PHPMailer;
 use PHPMailer\PHPMailer\SMTP;
-use PHPMailer\PHPMailer\Exception as MailException;
 
 function lhs_config(): array
 {
     static $config = null;
     if ($config === null) {
-        $config = require __DIR__ . '/../config.php';
+        $defaults = require __DIR__ . '/../config.example.php';
+        $file = getenv('LHS_CONFIG') ?: dirname(__DIR__, 3) . '/lighths-private/config.php';
+        $own = is_file($file) ? require $file : [];
+        $config = array_replace_recursive($defaults, is_array($own) ? $own : []);
+        $config['installed'] = is_file($file);
     }
     return $config;
-}
-
-function lhs_data_dir(): string
-{
-    $dir = __DIR__ . '/../data';
-    if (!is_dir($dir)) {
-        @mkdir($dir, 0750, true);
-    }
-    return $dir;
 }
 
 function json_response(array $payload, int $status = 200): void
@@ -86,41 +79,49 @@ function valid_phone(string $phone): bool
     return strlen($digits) >= 7 && strlen($digits) <= 15;
 }
 
+/**
+ * The website on Vercel passes requests on to this server, so the visitor's address
+ * arrives in X-Forwarded-For. It is only used for rate limits, never for access.
+ */
 function client_ip(): string
 {
-    return (string) ($_SERVER['REMOTE_ADDR'] ?? 'unknown');
+    $forwarded = trim(explode(',', (string) ($_SERVER['HTTP_X_FORWARDED_FOR'] ?? ''))[0]);
+    return filter_var($forwarded, FILTER_VALIDATE_IP) ? $forwarded : (string) ($_SERVER['REMOTE_ADDR'] ?? 'unknown');
 }
 
-/** Basic per-IP rate limit stored in the protected data directory. */
-function rate_limit_exceeded(int $limit): bool
+function db(): PDO
 {
-    if ($limit <= 0) {
-        return false;
+    static $pdo = null;
+    if ($pdo === null) {
+        $c = lhs_config()['db'];
+        $pdo = new PDO($c['dsn'], $c['user'], $c['password'], [
+            PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION,
+            PDO::ATTR_DEFAULT_FETCH_MODE => PDO::FETCH_ASSOC,
+        ]);
+        $pdo->exec("SET TIME ZONE 'Africa/Kampala'");
     }
-    $file = lhs_data_dir() . '/.rate_' . sha1(client_ip()) . '.json';
-    $now = time();
-    $stamps = [];
-    if (is_file($file)) {
-        $decoded = json_decode((string) @file_get_contents($file), true);
-        if (is_array($decoded)) {
-            $stamps = array_values(array_filter($decoded, static function ($t) use ($now) {
-                return is_int($t) && $t > $now - 600;
-            }));
-        }
-    }
-    if (count($stamps) >= $limit) {
+    return $pdo;
+}
+
+/** Run a prepared statement. */
+function q(string $sql, array $params = []): PDOStatement
+{
+    $s = db()->prepare($sql);
+    $s->execute($params);
+    return $s;
+}
+
+/** Count one event in a bucket; true when the bucket is over its limit. Buckets are hashed. */
+function rate_limited(string $bucket, int $limit, int $seconds): bool
+{
+    $key = hash('sha256', $bucket);
+    q("DELETE FROM rate_events WHERE created_at < now() - interval '1 day'");
+    $n = (int) q("SELECT count(*) FROM rate_events WHERE bucket = ? AND created_at > now() - make_interval(secs => ?)", [$key, $seconds])->fetchColumn();
+    if ($n >= $limit) {
         return true;
     }
-    $stamps[] = $now;
-    @file_put_contents($file, json_encode($stamps), LOCK_EX);
+    q('INSERT INTO rate_events (bucket) VALUES (?)', [$key]);
     return false;
-}
-
-function append_record(string $filename, array $record): bool
-{
-    $path = lhs_data_dir() . '/' . $filename;
-    $line = json_encode($record, JSON_UNESCAPED_UNICODE | JSON_UNESCAPED_SLASHES) . PHP_EOL;
-    return file_put_contents($path, $line, FILE_APPEND | LOCK_EX) !== false;
 }
 
 function make_reference(string $prefix): string
@@ -128,69 +129,41 @@ function make_reference(string $prefix): string
     return $prefix . '-' . date('Y') . '-' . strtoupper(bin2hex(random_bytes(3)));
 }
 
-function smtp_is_configured(): bool
-{
-    $smtp = lhs_config()['smtp'] ?? [];
-    return !empty($smtp['host']) && !empty($smtp['username']) && !empty($smtp['password']);
-}
-
-/**
- * Send an HTML email through the configured SMTP server.
- * Returns ['sent' => bool, 'error' => string].
- */
+/** Send an HTML email. Returns ['sent' => bool, 'error' => string]. */
 function send_school_mail(string $to, string $toName, string $subject, string $html, string $text, string $replyTo = '', string $replyToName = ''): array
 {
-    $config = lhs_config();
-
-    if (!smtp_is_configured()) {
-        error_log('[LHS website] SMTP is not configured in config.php — email not sent: ' . $subject);
-        return ['sent' => false, 'error' => 'SMTP is not configured'];
-    }
-
-    $smtp = $config['smtp'];
+    $c = lhs_config()['mail'];
     $mail = new PHPMailer(true);
-
     try {
-        $mail->isSMTP();
-        $mail->Host       = (string) $smtp['host'];
-        $mail->Port       = (int) ($smtp['port'] ?? 587);
-        $mail->SMTPAuth   = true;
-        $mail->Username   = (string) $smtp['username'];
-        $mail->Password   = (string) $smtp['password'];
-        $secure           = strtolower((string) ($smtp['secure'] ?? ''));
-        if ($secure === 'ssl' || $secure === 'smtps') {
-            $mail->SMTPSecure = PHPMailer::ENCRYPTION_SMTPS;
-        } elseif ($secure === 'tls' || $secure === 'starttls') {
-            $mail->SMTPSecure = PHPMailer::ENCRYPTION_STARTTLS;
+        if ($c['transport'] === 'smtp') {
+            $mail->isSMTP();
+            $mail->Host = (string) $c['smtp_host'];
+            $mail->Port = (int) $c['smtp_port'];
+            $mail->SMTPAuth = $c['smtp_user'] !== '';
+            $mail->Username = (string) $c['smtp_user'];
+            $mail->Password = (string) $c['smtp_password'];
+            $mail->SMTPSecure = ['ssl' => PHPMailer::ENCRYPTION_SMTPS, 'tls' => PHPMailer::ENCRYPTION_STARTTLS][$c['smtp_secure']] ?? '';
+            $mail->SMTPAutoTLS = $mail->SMTPSecure !== '';
+            $mail->SMTPDebug = SMTP::DEBUG_OFF;
+            $mail->Timeout = 15;
         } else {
-            $mail->SMTPSecure = '';
-            $mail->SMTPAutoTLS = false;
+            $mail->isSendmail();
         }
-        $mail->SMTPDebug  = SMTP::DEBUG_OFF;
-        $mail->CharSet    = 'UTF-8';
-        $mail->Timeout    = 20;
-
-        $fromEmail = (string) ($smtp['from_email'] ?: $smtp['username']);
-        $fromName  = (string) ($smtp['from_name'] ?? $config['school_name']);
-        $mail->setFrom($fromEmail, $fromName);
-
+        $mail->CharSet = 'UTF-8';
+        $mail->setFrom((string) $c['from_email'], (string) $c['from_name']);
+        $mail->Sender = (string) $c['from_email'];
         $mail->addAddress($to, $toName);
-        if ($replyTo !== '' && valid_email($replyTo)) {
-            $mail->addReplyTo($replyTo, $replyToName !== '' ? $replyToName : $replyTo);
+        if (valid_email($replyTo)) {
+            $mail->addReplyTo($replyTo, $replyToName);
         }
-
         $mail->isHTML(true);
         $mail->Subject = $subject;
-        $mail->Body    = $html;
+        $mail->Body = $html;
         $mail->AltBody = $text;
-
         $mail->send();
         return ['sent' => true, 'error' => ''];
-    } catch (MailException $e) {
-        error_log('[LHS website] Mail error: ' . $mail->ErrorInfo);
-        return ['sent' => false, 'error' => $mail->ErrorInfo ?: $e->getMessage()];
     } catch (\Throwable $e) {
-        error_log('[LHS website] Mail error: ' . $e->getMessage());
+        error_log('[LHS] Mail error: ' . $e->getMessage());
         return ['sent' => false, 'error' => $e->getMessage()];
     }
 }
@@ -232,3 +205,6 @@ function email_rows(array $rows): string
     }
     return $html . '</table>';
 }
+
+require_once __DIR__ . '/notify.php';
+date_default_timezone_set('Africa/Kampala');

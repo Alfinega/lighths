@@ -16,3 +16,9 @@
 
 ## Amendment 2026-12-22 (C-LHS-010, on branch lhs-recolour)
 - The "POSTER THEME" block and fonts/ are gone. css/style.css ends with the C-LHS-010 hero block. Colour variables keep --green-* names but hold navy values.
+
+## Amendment 2026-12-25 (C-LHS-012)
+- Visitor > Vercel (static pages) > vercel.json passes /api/* and /admin to https://api.alfinega.com/lighths > PHP on the hosting > PostgreSQL 10 through a local socket.
+- server/public (web), server/lib (bootstrap, notify, PHPMailer), server/db/schema.sql, server/bin/setup.sh and admin.php (command line). The old root api/, lib/, admin.php, config.php and data/ are gone.
+- On the hosting: ~/lighths-site (Git copy), ~/api.alfinega.com/lighths (link to server/public), ~/lighths-private/config.php (secrets, not in Git).
+- Tables: applications, application_log, notifications, messages, admins, rate_events.

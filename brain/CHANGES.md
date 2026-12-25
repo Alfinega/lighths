@@ -122,3 +122,11 @@ Files: css/style.css (block appended at the end)
 - Owner corrected C-LHS-010: the hero photo should fade bottom to top on phones and right to left on desktop. Overlay now 270deg on desktop and 0deg below 992px: photo shows behind the text, solid navy behind the students.
 - The overlay never goes below .6 opacity, so the white text stays readable over the photo.
 Rationale: owner's message 2026-12-22 "sorry i meant bottom to top and right to left". Verification: V-LHS-025.
+
+## C-LHS-012 · 2026-12-25 · Working application form, PostgreSQL, dashboard, email and WhatsApp
+Files: server/ (new; api, lib, admin.php and config.php moved in and rewritten), vercel.json (new), admissions.html, .vercelignore, robots.txt, tools/build-seo.py, README.md; data/ removed
+- Hosting: database alfiicyt_lighths and address api.alfinega.com created.
+- Applications and enquiries are saved in PostgreSQL. The parent and the school each get an email and a WhatsApp message.
+- Dashboard at /admin: email and password login, search, filters, status, notes, delivery log with "Send again", enquiries, CSV.
+- Form wording: WhatsApp number hint, and consent now names phone, email and WhatsApp.
+Rationale: owner's request 2026-12-25. Decisions: D-LHS-013 to 015. Risks: R-LHS-016 to 019. Verification: V-LHS-027.

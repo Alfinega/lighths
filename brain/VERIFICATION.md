@@ -155,3 +155,8 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - Owner said "make live"; lhs-recolour fast-forwarded into alffy. Vercel production dpl_8uz46T6MSn1M541u6kKTJLyaRARL READY. VERIFIED.
 - https://lighths.dev.alfinega.com/ at 1366x850: Fraunces headings, navy and gold, students cut-out, photo visible on the left fading to navy on the right. VERIFIED (cloud browser screenshot; the first load showed cached CSS, the reload showed the new fade).
 - Phone view on production: NOT VERIFIED (seen locally, V-LHS-025).
+
+## V-LHS-027 · 2026-12-25 · Local test of C-LHS-012
+- Real PostgreSQL 16, a test mail server and a stand-in for WhatsApp. 20 checks: valid and invalid applications, spam trap, WhatsApp failure still saves, login lock-out, status, notes, resend, search, CSV formula guard, enquiries, CSRF, sign-out, rate limit. VERIFIED (all passed).
+- Dashboard seen at 1200 and 390 wide. VERIFIED.
+- Real email delivery, real WhatsApp, PostgreSQL 10 on the hosting: NOT VERIFIED yet.
