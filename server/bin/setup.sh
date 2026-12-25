@@ -65,10 +65,10 @@ ssl() {
   read -rp "  Accept the Let's Encrypt terms (letsencrypt.org/repository) and get a certificate? [y/N] " YES
   case "$YES" in y|Y) ;; *) echo "  Skipped. The form cannot go live without it."; return 0 ;; esac
   if [ ! -x "$acme" ]; then
-    src="$(mktemp -d)"
-    git clone -q --depth 1 -b 3.1.8 https://github.com/acmesh-official/acme.sh "$src/acme"
+    src="$(mktemp -d "$PRIVATE/acme.XXXXXX")" # not /tmp: programs cannot run there
+    git -c advice.detachedHead=false clone -q --depth 1 -b 3.1.8 https://github.com/acmesh-official/acme.sh "$src/acme"
     [ "$(git -C "$src/acme" rev-parse HEAD)" = b97f768379c96213161ff2f8d2ae8a67dbf0411b ] || { echo "  acme.sh is not the expected version. Stopped."; return 1; }
-    (cd "$src/acme" && ./acme.sh --install --home "$HOME/.acme.sh" --no-profile >/dev/null)
+    (cd "$src/acme" && bash ./acme.sh --install --home "$HOME/.acme.sh" --no-profile >/dev/null)
     rm -rf "$src"
   fi
   # Exit code 2 means the certificate is still valid.
