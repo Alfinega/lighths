@@ -97,3 +97,6 @@
 
 ## Amendment 2026-12-25 (live)
 - [x] forms-dashboard merged into alffy and checked on production (V-LHS-032)
+
+## Amendment 2026-12-26 (C-LHS-014)
+- [x] Desktop menu hover fixed and published

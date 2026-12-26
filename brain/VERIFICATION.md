@@ -187,3 +187,7 @@ Preview: dpl_FAuqfyxvqFTQzrAc7GhKQFXjVjXe (branch `photos-2`, commit ed8d9fa), r
 - On https://lighths.dev.alfinega.com: home and admissions 200, api/health.php database true, /admin sign-in page 200, an empty application is refused, server code and brain files are not readable (403/404). VERIFIED.
 - Full application with emails: passed on the preview (V-LHS-031), not repeated on production. Dashboard sign-in and contact form on production: NOT VERIFIED.
 - Where PHP runs: on the Namecheap hosting, reached through Vercel (D-LHS-013). The owner asked for PHP "on vercel"; the database there has no network port, so PHP on Vercel could not reach it. Explained to the owner.
+
+## V-LHS-033 · 2026-12-26 · Local test of C-LHS-014
+- Slow mouse movement from each menu name to its first and last item, then a click, on home and gallery (12 cases). Before: all FAILED. After: all passed. VERIFIED.
+- Also passed: switching menus, closing after leaving, keyboard Enter and Escape, no sideways overflow on desktop, phone tap menu. VERIFIED. Tested in Chrome only.

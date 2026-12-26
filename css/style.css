@@ -2004,3 +2004,36 @@ html [data-aos^="zoom"]:not(.aos-animate) { transform: translate3d(0, 14px, 0); 
       var(--hero-img) center / cover no-repeat;
   }
 }
+
+/* ===== C-LHS-014 · 2026-12-26 · Menus that stay open while you reach them =====
+   Desktop: the menu closes a quarter of a second after the mouse leaves, and an
+   invisible strip covers the gap between the menu name and its list. */
+@media (min-width: 992px) {
+  #mainNav .nav-item.dropdown > .dropdown-menu {
+    display: block;
+    visibility: hidden;
+    opacity: 0;
+    transition: opacity .15s ease .25s, visibility 0s linear .4s;
+  }
+  #mainNav .nav-item.dropdown > .dropdown-menu::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: -16px;
+    height: 16px;
+  }
+  #mainNav .nav-item.dropdown:hover > .dropdown-menu,
+  #mainNav .nav-item.dropdown > .dropdown-menu.show {
+    visibility: visible;
+    opacity: 1;
+    animation: none;
+    transition: opacity .12s ease, visibility 0s;
+  }
+  /* Moving to another menu name closes the previous menu at once */
+  #mainNav .navbar-nav:has(> .dropdown:hover) > .dropdown:not(:hover) > .dropdown-menu {
+    visibility: hidden;
+    opacity: 0;
+    transition: none;
+  }
+}

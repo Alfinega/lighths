@@ -136,3 +136,9 @@ Files: server/bin/setup.sh, server/README.md
 - Owner asked to delete lighths-api.alfinega.com and its files. Deleted: folder ~/lighths-app (only empty folders) and its 21 DNS records. The entry in cPanel > Domains remains: UAPI has no delete call and the host blocks cpapi2 inside the account.
 - setup.sh used the default "php", which is the CGI build here and does not support -r. It now finds a command-line build with PostgreSQL, and re-running after a failed grant works. New: setup.sh migrate.
 Risk update: R-LHS-019 stays open only for the cPanel list entry. Verification: V-LHS-029.
+
+## C-LHS-014 · 2026-12-26 · Desktop menus no longer close before the visitor reaches them
+Files: css/style.css (block appended at the end)
+- Cause: a gap of a few pixels between the menu name and its list, and no delay before closing.
+- Fix: an invisible strip covers the gap, and the menu stays open for a quarter of a second after the mouse leaves. Moving to another menu name closes the previous one at once. Phones unchanged.
+Rationale: owner's report 2026-12-26. Verification: V-LHS-033.
